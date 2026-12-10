@@ -6,7 +6,7 @@ Copyright 2026 Michael Ntamoulakis.
 
 The technical documentation of Sigoura is licensed under the **Creative Commons Attribution 4.0 International licence (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
 
-**Covered files:** `README.md`, `README.el.md`, `ROADMAP.md`, `ROADMAP.el.md`, `CHANGELOG.md`, `CHANGELOG.el.md`, `CONTRIBUTING.md`, `CONTRIBUTING.el.md`, `SECURITY.md`, `SECURITY.el.md`, `BRANDING.md`, `BRANDING.el.md`, `LICENSE-DOCS.md`, `app/README.md` and `packages/sigoura_engine/README.md`.
+**Covered files:** `README.md`, `README.en.md`, `ROADMAP.md`, `ROADMAP.el.md`, `CHANGELOG.md`, `CHANGELOG.el.md`, `CONTRIBUTING.md`, `CONTRIBUTING.el.md`, `SECURITY.md`, `SECURITY.el.md`, `BRANDING.md`, `BRANDING.el.md`, `LICENSE-DOCS.md`, `app/README.md` and `packages/sigoura_engine/README.md`.
 
 **Not covered:**
 
@@ -36,7 +36,7 @@ Copyright 2026 Michael Ntamoulakis.
 
 Η τεχνική τεκμηρίωση του Σίγουρα; διατίθεται με την **άδεια Creative Commons Αναφορά Δημιουργού 4.0 Διεθνής (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
 
-**Καλύπτει τα αρχεία:** `README.md`, `README.el.md`, `ROADMAP.md`, `ROADMAP.el.md`, `CHANGELOG.md`, `CHANGELOG.el.md`, `CONTRIBUTING.md`, `CONTRIBUTING.el.md`, `SECURITY.md`, `SECURITY.el.md`, `BRANDING.md`, `BRANDING.el.md`, `LICENSE-DOCS.md`, `app/README.md` και `packages/sigoura_engine/README.md`.
+**Καλύπτει τα αρχεία:** `README.md`, `README.en.md`, `ROADMAP.md`, `ROADMAP.el.md`, `CHANGELOG.md`, `CHANGELOG.el.md`, `CONTRIBUTING.md`, `CONTRIBUTING.el.md`, `SECURITY.md`, `SECURITY.el.md`, `BRANDING.md`, `BRANDING.el.md`, `LICENSE-DOCS.md`, `app/README.md` και `packages/sigoura_engine/README.md`.
 
 **Δεν καλύπτει:**
 

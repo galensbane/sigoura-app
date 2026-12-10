@@ -4,133 +4,133 @@
   <img src="media/branding/Sigoura_Wordmark_EL_Light.png" alt="Σίγουρα;" width="340">
 </picture>
 <h3>Πριν πατήσεις, έλεγξε.</h3>
-<p><em>Before you tap, check.</em></p>
-<p><strong>English</strong> &nbsp;|&nbsp; <a href="README.el.md">Ελληνικά</a></p>
-<p><a href="#overview">Overview</a> &middot; <a href="#how-it-works">How it works</a> &middot; <a href="#screenshots">Screenshots</a> &middot; <a href="#promotional-video">Video</a> &middot; <a href="#important-limitations">Limitations</a> &middot; <a href="#open-source-and-licensing">Licensing</a> &middot; <a href="docs/MAKING_OF.md">Making of</a></p>
+<p><strong>Ελληνικά</strong> &nbsp;|&nbsp; <a href="README.en.md">English</a></p>
+<p><a href="#σχετικά-με-την-εφαρμογή">Σχετικά</a> &middot; <a href="#πώς-λειτουργεί">Πώς λειτουργεί</a> &middot; <a href="#στιγμιότυπα">Στιγμιότυπα</a> &middot; <a href="#βίντεο-παρουσίασης">Βίντεο</a> &middot; <a href="#περιορισμοί-της-εφαρμογής">Περιορισμοί</a> &middot; <a href="#ανοικτός-κώδικας-και-άδειες-χρήσης">Άδειες</a> &middot; <a href="docs/MAKING_OF.el.md">Making of</a></p>
 </div>
 
-## Overview
+## Σχετικά με την εφαρμογή
 
-<img src="media/branding/Sigoura_App_Icon_1024.png" alt="Sigoura app icon" width="96" align="right">
+<img src="media/branding/Sigoura_App_Icon_1024.png" alt="Εικονίδιο της εφαρμογής Σίγουρα;" width="96" align="right">
 
-**Sigoura (Σίγουρα;)** is a free, non-commercial mobile app that helps you recognize warning signs of scams in suspicious messages, emails, links and sender addresses before you decide what to do. It works offline, on your device.
+Το **Σίγουρα; (Sigoura)** είναι μια δωρεάν, μη εμπορική εφαρμογή για κινητά που σας βοηθά να εντοπίζετε προειδοποιητικές ενδείξεις απάτης σε ύποπτα μηνύματα, email, συνδέσμους και διευθύνσεις αποστολέων πριν αποφασίσετε πώς θα αντιδράσετε. Λειτουργεί εξ ολοκλήρου στη συσκευή σας, χωρίς σύνδεση στο διαδίκτυο.
 
-It is designed first for Greek-speaking users, including people who are not comfortable with technology. It highlights known warning signs, explains them in plain language and suggests what to do next.
+Απευθύνεται κυρίως στο ελληνόφωνο κοινό, με ιδιαίτερη έμφαση στην ευκολία χρήσης, ακόμη και για όσους δεν είναι εξοικειωμένοι με την τεχνολογία.
 
-No accounts. No advertisements. No subscriptions. No paid features.
+Αναγνωρίζει γνωστές ενδείξεις πιθανής απάτης, τις εξηγεί με απλά λόγια και σας καθοδηγεί στα επόμενα βήματα.
+
+Χωρίς λογαριασμούς. Χωρίς διαφημίσεις. Χωρίς συνδρομές. Χωρίς επί πληρωμή λειτουργίες.
 
 > [!NOTE]
-> Sigoura is an educational assistant. It is not a guarantee against fraud, and it is not a security-certified product.
+> Το Σίγουρα; είναι ενημερωτικό εργαλείο υποστήριξης. Δεν αποτελεί εγγύηση προστασίας από απάτες ούτε πιστοποιημένο προϊόν ασφάλειας.
 
-## Main capabilities
+## Βασικές δυνατότητες
 
-| Capability | What it means for you |
+| Δυνατότητα | Τι προσφέρει |
 | --- | --- |
-| Manual entry and paste | You decide what is checked and when. The app never reads your clipboard on its own. |
-| Link and impersonation checks | Looks for deceptive web addresses, misleading link structures and look-alike characters. |
-| Message checks | Looks for known patterns such as pressure to act fast, requests for codes or passwords, and suspicious payment requests, in Greek, Greeklish and English. |
-| Sender address check | Looks for warning signs in an email sender address, alone or with the message. It does not confirm who sent the email. |
-| Official address recognition | Compares links and sender domains with a local list of official addresses of organizations that people in Greece commonly deal with. |
-| Clear results | Three result levels with plain-language guidance. |
-| Bilingual, accessible design | Greek first, with English. Designed for large text sizes and screen readers, with light and dark appearance. |
+| Χειροκίνητη εισαγωγή και επικόλληση | Εσείς επιλέγετε τι θα ελεγχθεί και πότε. Η εφαρμογή δεν διαβάζει ποτέ αυτόματα το πρόχειρο της συσκευής. |
+| Έλεγχος συνδέσμων και παραπλανητικών διευθύνσεων | Εντοπίζει παραπλανητικές διευθύνσεις ιστοσελίδων, ύποπτη δομή συνδέσμων και οπτικά παρόμοιους χαρακτήρες. |
+| Έλεγχος περιεχομένου μηνύματος | Αναγνωρίζει συνηθισμένα μοτίβα εξαπάτησης, όπως τεχνητή πίεση χρόνου, αιτήματα για κωδικούς και ύποπτες κινήσεις πληρωμής, σε ελληνικά, Greeklish και αγγλικά. |
+| Έλεγχος διεύθυνσης αποστολέα | Εξετάζει τη διεύθυνση email του αποστολέα είτε μεμονωμένα είτε σε συνδυασμό με το μήνυμα. Δεν επαληθεύει την πραγματική ταυτότητα του αποστολέα. |
+| Αναγνώριση επίσημων διευθύνσεων | Αντιπαραβάλλει συνδέσμους και τομείς (domains) αποστολέων με τοπικό κατάλογο επίσημων διευθύνσεων φορέων που δραστηριοποιούνται στην Ελλάδα. |
+| Κατανοητά αποτελέσματα | Τρία σαφή επίπεδα αξιολόγησης με πρακτικές οδηγίες σε απλή γλώσσα. |
+| Προσβασιμότητα και δύο γλώσσες | Διαθέσιμη στα ελληνικά και στα αγγλικά. Υποστηρίζει μεγαλύτερα μεγέθη γραμματοσειράς και αναγνώστες οθόνης, σε φωτεινή και σκοτεινή εμφάνιση. |
 
-## How it works
+## Πώς λειτουργεί
 
-1. Copy the suspicious message or email text **without opening its links**. For an email, you can also copy the sender address.
-2. Open Sigoura and paste the content into the matching field, or type it in.
-3. Start the check, then read the warning signs and the suggested next steps.
-4. Confirm any unexpected request through official contact details that you find yourself, not those in the message.
+1. Αντιγράψτε το ύποπτο μήνυμα ή το κείμενο του email **χωρίς να πατήσετε κανέναν σύνδεσμο**. Αν πρόκειται για email, μπορείτε να αντιγράψετε και τη διεύθυνση του αποστολέα.
+2. Ανοίξτε το Σίγουρα; και επικολλήστε ή πληκτρολογήστε το περιεχόμενο στο αντίστοιχο πεδίο.
+3. Ξεκινήστε τον έλεγχο για να δείτε τις ενδείξεις που εντοπίστηκαν και τις προτεινόμενες ενέργειες.
+4. Για κάθε απρόσμενο αίτημα, επικοινωνήστε με τον φορέα αποκλειστικά μέσω επίσημων στοιχείων που θα αναζητήσετε οι ίδιοι και όχι μέσω των στοιχείων που περιέχει το μήνυμα.
 
-The result is one of three levels:
+Το αποτέλεσμα κατατάσσεται σε ένα από τρία επίπεδα:
 
-| Result | What it means |
+| Αποτέλεσμα | Σημασία |
 | --- | --- |
-| **High risk** | Strong warning signs were found. |
-| **Caution** | Some warning signs, or something the app could not check fully. |
-| **No indicators detected** | No known warning signs were found in the checks that were completed. **This does not mean the message is safe.** |
+| **Υψηλός κίνδυνος** | Εντοπίστηκαν ισχυρές ενδείξεις πιθανής απάτης. |
+| **Προσοχή** | Εντοπίστηκαν ορισμένες ενδείξεις ή στοιχεία που δεν μπορούν να επαληθευτούν πλήρως εκτός σύνδεσης. |
+| **Δεν εντοπίστηκαν ενδείξεις** | Δεν βρέθηκαν γνωστές ενδείξεις απάτης στους ελέγχους που ολοκληρώθηκαν. **Αυτό δεν σημαίνει ότι το μήνυμα είναι ασφαλές.** |
 
-## Offline and privacy-first
+## Ιδιωτικότητα και λειτουργία εκτός σύνδεσης
 
-- Checks run on your device, using predefined rules and reference data that ship with the app.
-- The app has no servers, no accounts, no analytics and does not use artificial intelligence to analyze content.
-- What you check is not intentionally saved or sent anywhere.
-- These are commitments about the app itself. Your phone's operating system, keyboard, clipboard and backups work outside the app's control.
+- Όλοι οι έλεγχοι εκτελούνται τοπικά στη συσκευή σας, βάσει προκαθορισμένων κανόνων και δεδομένων αναφοράς που ενσωματώνονται στην εφαρμογή.
+- Η εφαρμογή δεν χρησιμοποιεί διακομιστές, λογαριασμούς χρηστών ή υπηρεσίες καταγραφής στατιστικών και δεν αναλύει περιεχόμενο με τεχνητή νοημοσύνη.
+- Το περιεχόμενο που ελέγχετε δεν αποθηκεύεται σκόπιμα ούτε αποστέλλεται πουθενά.
+- Οι παραπάνω δεσμεύσεις αφορούν την ίδια την εφαρμογή. Το λειτουργικό σύστημα της συσκευής, το πληκτρολόγιο, το πρόχειρο και τα αντίγραφα ασφαλείας λειτουργούν ανεξάρτητα και εκτός του ελέγχου της.
 
-## Screenshots
+## Στιγμιότυπα
 
 <p align="center">
-  <img src="media/screenshots/03_EL_Dark_message-and-sender.png" alt="Greek, dark appearance: a synthetic message and sender address ready to be checked" width="200">
-  <img src="media/screenshots/04_EL_Dark_high-risk_top.png" alt="Greek, dark appearance: a high risk result with guidance" width="200">
-  <img src="media/screenshots/08_EL_Dark_caution_top.png" alt="Greek, dark appearance: a caution result" width="200">
+  <img src="media/screenshots/03_EL_Dark_message-and-sender.png" alt="Κύρια οθόνη ελέγχου με συνθετικό μήνυμα και διεύθυνση αποστολέα" width="200">
+  <img src="media/screenshots/04_EL_Dark_high-risk_top.png" alt="Αποτέλεσμα «Υψηλός κίνδυνος» με οδηγίες" width="200">
 <br>
-  <img src="media/screenshots/10_EL_Dark_no-indicators_top.png" alt="Greek, dark appearance: a no indicators detected result, stating that this does not mean the message is safe" width="200">
-  <img src="media/screenshots/03_EN_Dark_message-and-sender.png" alt="English: the main input screen with a synthetic message and sender address" width="200">
-  <img src="media/screenshots/04_EN_Dark_high-risk_top.png" alt="English: a high risk result with guidance" width="200">
+  <img src="media/screenshots/08_EL_Dark_caution_top.png" alt="Αποτέλεσμα «Προσοχή»" width="200">
+  <img src="media/screenshots/10_EL_Dark_no-indicators_top.png" alt="Αποτέλεσμα «Δεν εντοπίστηκαν ενδείξεις» με επισήμανση ότι αυτό δεν εγγυάται ασφάλεια" width="200">
 </p>
 
-<sub>Screenshots use synthetic example content and come from a pre-release build. They will be replaced with captures of the final release.</sub>
+<sub>Τα στιγμιότυπα περιέχουν συνθετικά παραδείγματα και προέρχονται από έκδοση ανάπτυξης. Θα αντικατασταθούν με στιγμιότυπα της τελικής έκδοσης.</sub>
 
-## Promotional video
+## Βίντεο παρουσίασης
 
-A 30-second promotional video in Greek.
+Σύντομη παρουσίαση 30 δευτερολέπτων στα ελληνικά.
 
 <p align="center">
-  <a href="media/promo/Sigoura_Promo_EL_v2.mp4">
-    <img src="media/promo/Sigoura_Promo_EL_v2_poster.jpg" alt="Sigoura promotional video (Greek, 30 seconds). Select to open the video file." width="240">
+  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4">
+    <img src="media/promo/Sigoura_Promo_EL_v2_poster.jpg" alt="Βίντεο παρουσίασης του Σίγουρα; (30 δευτερόλεπτα)" width="240">
   </a>
   <br>
-  <a href="media/promo/Sigoura_Promo_EL_v2.mp4">Open the video (MP4, Greek, 30 s)</a>
+  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4">Προβολή ή λήψη του βίντεο (MP4, 30 δευτ.)</a>
 </p>
 
-## Important limitations
+## Περιορισμοί της εφαρμογής
 
-Sigoura helps you notice known warning signs. It cannot certify that a message, sender or link is safe.
+Το Σίγουρα; σας βοηθά να εντοπίζετε γνωστές προειδοποιητικές ενδείξεις. Δεν μπορεί να πιστοποιήσει ότι ένα μήνυμα, ένας αποστολέας ή ένας σύνδεσμος είναι ασφαλής.
 
-- It does not open, visit or scan websites, and it does not follow shortened links.
-- It does not confirm who sent an email or SMS, and it does not read full email headers.
-- It does not check images, QR codes, voice messages or attachments.
-- A new or carefully written scam may not be detected, and a genuine message may be flagged.
-- Recognizing an official address does not prove a message is genuine, and an unknown address is not proof of fraud.
-- It is designed for Greek, Greeklish and English. Text in other languages may not produce a warning.
-- Reference data covers specific addresses only and can become outdated.
+- Δεν ανοίγει, δεν επισκέπτεται και δεν σαρώνει ιστοσελίδες, ούτε ακολουθεί συντομευμένους συνδέσμους.
+- Δεν επαληθεύει την πραγματική ταυτότητα αποστολέα σε email ή SMS και δεν αναλύει πλήρεις κεφαλίδες μηνυμάτων email.
+- Δεν ελέγχει εικόνες, κωδικούς QR, ηχητικά μηνύματα ή συνημμένα αρχεία.
+- Μια νέα ή καλογραμμένη απάτη ενδέχεται να μην εντοπιστεί, ενώ ένα γνήσιο μήνυμα μπορεί να εμφανίσει προειδοποίηση.
+- Η αναγνώριση μιας επίσημης διεύθυνσης δεν αποδεικνύει ότι το μήνυμα είναι γνήσιο, όπως και μια άγνωστη διεύθυνση δεν αποτελεί από μόνη της απόδειξη απάτης.
+- Έχει σχεδιαστεί για ελληνικά, Greeklish και αγγλικά· κείμενα σε άλλες γλώσσες ενδέχεται να μην εμφανίσουν προειδοποίηση.
+- Τα ενσωματωμένα δεδομένα αναφοράς καλύπτουν συγκεκριμένες διευθύνσεις και με την πάροδο του χρόνου μπορεί να μην περιλαμβάνουν νεότερες αλλαγές.
 
-**No result proves that a message is safe.** When in doubt, contact the organization through details you find yourself.
+**Κανένα αποτέλεσμα δεν αποδεικνύει ότι ένα μήνυμα είναι ασφαλές.** Σε περίπτωση αμφιβολίας, επικοινωνήστε απευθείας με τον φορέα μέσω επίσημων στοιχείων που θα βρείτε οι ίδιοι.
 
-## Platform availability
+## Διαθεσιμότητα
 
-Sigoura has not been released yet. It is planned first for **iPhone, in Greece**. An Android version will follow separately, after its own checks. This page will link to the official release once it is available.
+Η πρώτη έκδοση του Σίγουρα; αφορά συσκευές iPhone, με αρχική διάθεση στην Ελλάδα.
 
-## Open source and licensing
+Η έκδοση για Android θα ακολουθήσει σε μεταγενέστερο χρόνο.
 
-Different materials in this repository are under different terms:
+## Ανοικτός κώδικας και άδειες χρήσης
 
-| Material | Terms |
+Τα επιμέρους μέρη αυτού του αποθετηρίου διατίθενται με διαφορετικούς όρους:
+
+| Υλικό | Όροι διάθεσης |
 | --- | --- |
-| Project code and the authored detection ruleset | [Apache License 2.0](LICENSE) |
-| Public technical documentation | [CC BY 4.0](LICENSE-DOCS.md) |
-| *The Making of Sigoura* | All rights reserved. |
-| Names, logo, wordmark, app icon, screenshots and promotional media | Not licensed under Apache 2.0 or CC BY 4.0. See [Branding](BRANDING.md). |
-| Registry and sender reference datasets | Redistribution terms have not yet been established (`NOASSERTION`). See [NOTICE](NOTICE). |
-| Third-party material | Its own licences. See [NOTICE](NOTICE). |
+| Κώδικας του έργου και κανόνες ανάλυσης | [Apache License 2.0](LICENSE) |
+| Δημόσια τεχνική τεκμηρίωση | [CC BY 4.0](LICENSE-DOCS.md) |
+| *The Making of Sigoura* | Με επιφύλαξη παντός δικαιώματος. |
+| Ονομασίες, λογότυπο, εικονίδιο εφαρμογής, στιγμιότυπα και υλικό παρουσίασης | Δεν παραχωρούνται υπό τις άδειες Apache 2.0 ή CC BY 4.0. Δείτε την [Ταυτότητα του έργου](BRANDING.el.md). |
+| Σύνολα δεδομένων αναφοράς (φορείς και αποστολείς) | Οι όροι αναδιανομής δεν έχουν ακόμη καθοριστεί (`NOASSERTION`). Δείτε το [NOTICE](NOTICE). |
+| Λογισμικό και δεδομένα τρίτων | Διέπονται από τις αντίστοιχες άδειές τους. Δείτε το [NOTICE](NOTICE). |
 
-The application and detection-engine source code will be added to this repository in a later step.
+Το αποθετήριο περιλαμβάνει προς το παρόν την τεκμηρίωση και το υλικό παρουσίασης του έργου. Ο πηγαίος κώδικας της εφαρμογής και του μηχανισμού ανάλυσης δεν περιλαμβάνεται ακόμη και θα προστεθεί με την επίσημη δημοσίευση του κώδικα.
 
-## Official website, support and security
+## Επικοινωνία, υποστήριξη και ασφάλεια
 
-- **Website:** to be announced.
-- **Support and security contact:** [mntamoulakis.dev@gmail.com](mailto:mntamoulakis.dev@gmail.com)
-- Please report suspected vulnerabilities privately, as described in [Security](SECURITY.md). Use synthetic examples only; never real messages, addresses, codes or personal data.
-- Contributions: [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
+- **Υποστήριξη και θέματα ασφάλειας:** [mntamoulakis.dev@gmail.com](mailto:mntamoulakis.dev@gmail.com)
+- Πιθανές ευπάθειες ασφάλειας θα πρέπει να αναφέρονται ιδιωτικά, σύμφωνα με τις οδηγίες στη σελίδα [Ασφάλεια](SECURITY.el.md). Χρησιμοποιείτε αποκλειστικά συνθετικά παραδείγματα — ποτέ πραγματικά μηνύματα, διευθύνσεις, κωδικούς ή προσωπικά δεδομένα.
+- Συμμετοχή στο έργο: [Συνεισφορά](CONTRIBUTING.el.md) · [Μελλοντική ανάπτυξη](ROADMAP.el.md)
 
-## How Sigoura was made
+## Πώς δημιουργήθηκε
 
-Sigoura was developed with the assistance of artificial intelligence. The application itself does not use artificial intelligence to analyze content. Checks are performed locally using predefined rules.
+Το Σίγουρα; αναπτύχθηκε με τη βοήθεια της τεχνητής νοημοσύνης. Η ίδια η εφαρμογή δεν χρησιμοποιεί τεχνητή νοημοσύνη για την ανάλυση του περιεχομένου. Οι έλεγχοι πραγματοποιούνται τοπικά, βάσει καθορισμένων κανόνων.
 
-Read [The Making of Sigoura](docs/MAKING_OF.md), the story behind the project.
+Διαβάστε την ιστορία πίσω από το έργο στο [The Making of Sigoura](docs/MAKING_OF.el.md).
 
-## Author
+## Δημιουργός
 
-Created by **Michael Ntamoulakis**.
+Δημιουργός: **Michael Ntamoulakis**.
 Copyright 2026 Michael Ntamoulakis.
 
 ---
