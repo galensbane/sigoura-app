@@ -1,0 +1,43 @@
+Sigoura (Σίγουρα;)
+Copyright 2026 Michael Ntamoulakis
+Publisher and author: Michael Ntamoulakis
+
+This file records licensing boundaries and attributions for the material in
+this repository. It is a staging version: the application and engine source
+code, and its third-party notices, will be added with the source export.
+
+1. Project code and authored detection ruleset
+   Apache License 2.0 (see LICENSE). No source code is included in this
+   repository yet.
+
+2. Public technical documentation
+   Creative Commons Attribution 4.0 International (CC BY 4.0), as described
+   in LICENSE-DOCS.md.
+   Attribution: "Sigoura documentation by Michael Ntamoulakis, licensed
+   under CC BY 4.0."
+
+3. The Making of Sigoura (docs/MAKING_OF.md, docs/MAKING_OF.el.md)
+   Copyright 2026 Michael Ntamoulakis. All rights reserved. Not licensed
+   under Apache 2.0 or CC BY 4.0.
+
+4. Names, brand identity and media (media/)
+   The names "Sigoura" and "Σίγουρα;", the logo, wordmark, app icon,
+   screenshots and promotional media are not licensed under Apache 2.0 or
+   CC BY 4.0. See BRANDING.md. No trademark registration is claimed.
+   Promotional media may contain third-party components (for example
+   typefaces and music) that remain subject to their own terms.
+
+5. Reference datasets
+   The organization (registry) and sender reference datasets are not
+   covered by Apache 2.0 or CC BY 4.0. Redistribution terms have not yet
+   been established (NOASSERTION). No dataset is included in this
+   repository.
+
+6. Third-party material
+   Third-party software and data keep their own licences. Their notices
+   will be added together with the source export.
+
+Sigoura is independent. It is not affiliated with or endorsed by the
+organizations whose addresses appear in its reference data.
+
+Contact: mntamoulakis.dev@gmail.com
