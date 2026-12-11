@@ -15,6 +15,9 @@
   --violet-line: #8068a2;
   --limits-paper: #efedf0;
   --limits-line: #665d70;
+  --caution-paper: #fff4e5;
+  --caution-line: #b45309;
+  --caution-ink: #6c3400;
   --focus: #6b36cb;
   --sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
   --serif: Georgia, "Noto Serif", serif;
@@ -39,6 +42,9 @@
     --violet-line: #8068a2;
     --limits-paper: #2b2830;
     --limits-line: #b8aebf;
+    --caution-paper: #3a2408;
+    --caution-line: #fbbf24;
+    --caution-ink: #fef3c7;
     --focus: #e1beff;
   }
 }
@@ -403,6 +409,14 @@ a:hover { text-decoration-thickness: .14em; }
 @media (max-width: 23rem) {
   .media-shots { grid-template-columns: 1fr; }
 }
+/* Safe-copy guidance (the app's Caution colours) and the planned version 2 note. */
+.safety-callout { max-inline-size: 62rem; margin-block-start: 2rem; padding: 1.1rem 1.25rem; border: 1px solid var(--caution-line); border-inline-start-width: .4rem; border-radius: 1rem; background: var(--caution-paper); color: var(--caution-ink); }
+.safety-callout h3 { display: flex; align-items: center; gap: .55rem; margin: 0 0 .5rem; color: var(--caution-ink); font-size: 1.15rem; }
+.safety-callout .icon { width: 1.5rem; height: 1.5rem; color: var(--caution-line); }
+.safety-callout p { color: var(--caution-ink); }
+.safety-callout p + p { margin-block-start: .45rem; }
+.planned-note { max-inline-size: 62rem; margin-block-start: 1.8rem; padding: 1rem 1.2rem; background: var(--limits-paper); border-inline-start: .2rem solid var(--limits-line); border-radius: 0 .85rem .85rem 0; color: var(--ink); }
+@media (forced-colors: active) { .safety-callout, .planned-note { border-color: CanvasText; } }
 /* Three risk outcomes side by side; video in its own section below. */
 .media-shots-three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-inline-size: 62rem; margin-block-start: 2.2rem; }
 .media-video-solo { max-inline-size: 22rem; margin-block-start: 2.2rem; }
