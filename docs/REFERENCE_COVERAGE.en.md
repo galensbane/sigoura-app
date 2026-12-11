@@ -13,7 +13,7 @@ This document lists the organizations, hostnames and sender domains in the app's
 
 ## What coverage means
 
-- **Destination recognition.** The hostname is the part of a link before the first slash, without the scheme or path. When a link's hostname exactly matches one of the hostnames listed below, the app recognizes it as an official hostname of the organization. The link's path does not affect recognition, and other subdomains of the same name are not recognized.
+- **Destination recognition.** The hostname is the name of the website in a link, for example `www.example.com` in `https://www.example.com/login`. It does not include the scheme, any user information before an `@`, the port or the path. When a link's hostname exactly matches one of the hostnames listed below, the app recognizes it as an official hostname of the organization. The link's path does not affect recognition, and other subdomains of the same name are not recognized.
 - **Impersonation detection.** The app compares other hostnames with the registry hostnames and the organizations' names to find hostnames that misleadingly resemble official ones. Of the 238 hostnames, 157 are used in all similarity checks, 76 (marked ¹) are compared only as complete hostnames, and 5 (marked ²) are recognized but not used as comparison targets.
 - **Documented sender domains.** These are email domains that the organization itself publishes on its own pages. They are used when checking a sender address. They do not prove that a particular message was really sent by the organization or that the sender is authorized.
 
