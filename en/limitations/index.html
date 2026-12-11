@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="What Sigoura checks, what it does not check and its known blind spots.">
+  <title>Detection limitations — Sigoura</title>
+  <link rel="alternate" hreflang="el" href="../../limitations/index.html">
+  <link rel="canonical" href="https://galensbane.github.io/sigoura-app/en/limitations/">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-row">
+      <a class="wordmark" href="../../en/index.html">Sigoura</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul><li><a href="../../en/index.html#how">How it works</a></li><li><a href="../../en/index.html#privacy">Privacy</a></li><li><a href="../../en/index.html#availability">Availability</a></li><li><a href="../../en/support/index.html">Support</a></li></ul>
+      </nav>
+      <nav aria-label="Language">
+        <ul class="language">
+          <li><a href="../../limitations/index.html" hreflang="el" lang="el" aria-label="Ελληνικά">EL</a></li>
+          <li><a href="../../en/limitations/index.html" hreflang="en" aria-current="page" aria-label="English">EN</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="wrap page-head">
+      <p class="section-label">Detection limitations</p>
+      <h1>Detection limitations</h1>
+      
+    </div>    <div class="wrap doc">
+<p>No offline tool can recognize every scam. This page explains what Sigoura checks, what it does not check and its known blind spots.</p><p class="subtle">The texts below are the same as those shown in the app.</p><section class="legal-doc" id="detectionLimitations" aria-labelledby="detectionLimitations-title">
+<h2 id="detectionLimitations-title">Detection Limitations</h2>
+<p class="subtle">Offline technical boundaries, blind spots, and possible false results</p>
+<p class="legal-status">Version 1.0 · Effective from the first official release of version 1.0.</p>
+<h3>1. In plain words</h3>
+<p>Sigoura is designed primarily to identify indications of scams in messages, links and sender email addresses, particularly when someone impersonates a bank, public authority, company or familiar service.</p>
+<p>It does not check every website on the internet, inspect website content or assess the accuracy of news. Checks are performed offline and do not certify the safety or authenticity of a message or link.</p>
+<ul><li>A new or carefully written scam may go undetected.</li><li>A legitimate message may be shown as &quot;Caution&quot; or &quot;High risk&quot;.</li><li>&quot;No indicators detected&quot; does not mean the message is guaranteed safe.</li><li>Always verify suspicious requests through official contact details you find yourself.</li></ul>
+<h3>2. What the App does not do</h3>
+<p>It does not open websites or check certificates, malware or hacked websites. It does not check domain ownership or age (DNS, WHOIS), follow shortened links or redirects, or consult online threat lists. It does not verify SMS or email senders (headers, SPF, DKIM, DMARC). It does not check images, QR codes, voice messages or attachments. It uses no artificial intelligence or cloud services; rules change only with a new version.</p>
+<h3>3. Known blind spots</h3>
+<p>Offline checks have these known limits:</p>
+<ul><li>1. Compromised legitimate websites: Recognizing an official address does not mean safety.</li><li>2. Unknown addresses: Most legitimate websites are not in the reference list and are shown as &quot;Caution&quot;. That alone does not mean fraud.</li><li>3. New or personal scams: Scams without links or with new wording may be missed.</li><li>4. Phone number only: Cannot be checked offline.</li><li>5. Outdated data: If you do not update the App, its data become outdated. Versions and data age are shown in the App.</li><li>6. Languages: The App is designed for Greek, Greeklish and English. Recognition of other languages is limited. Text in other languages written in Latin characters is not always recognized and may not produce a warning. &quot;No indicators detected&quot; does not mean that the message is safe.</li><li>7. False positives: Genuine alerts, news and educational messages that quote a scam may be flagged.</li><li>8. Shortened links: The final destination cannot be seen. A short link with a bank name or urgent wording is shown as &quot;High risk&quot;, even in legitimate messages.</li><li>9. Reference list: It contains specific exact addresses and does not cover all organizations or all their addresses. For some organizations look-alike detection is partial.</li><li>10. Requests to reply with a code: A message asking you to reply with an OTP code that links to a recognized address can show &quot;No indicators detected&quot;.</li><li>11. Negative wording: Words such as &quot;don&#x27;t&quot; or &quot;not&quot; near a warning phrase can sometimes hide that warning, even when they refer to something else.</li></ul>
+<h3>4. Sender address check</h3>
+<p>Only the format and domain are checked, offline. The display name and the part before the &quot;@&quot; are only compared with organization names in the list; the display name is also checked for a different address.</p>
+<ul><li>The address may be forged, and this cannot be detected offline. For this reason a sender-only check never gives &quot;No indicators detected&quot;.</li><li>A &quot;documented&quot; domain means only that the organization publishes email addresses at it. It does not confirm the sender.</li><li>Few domains are documented. Absence from the list, or use of a public email service, does not mean fraud.</li><li>Abbreviations may not be recognized. Several addresses, unusual formats, full headers and gov.gr addresses are shown as &quot;Caution&quot;. Addresses inside the message text are not checked as senders.</li></ul>
+</section>
+      <nav class="related" aria-label="Related pages"><ul><li><a href="../index.html#limits">Home page</a></li><li><a href="../terms/index.html">Terms</a></li></ul></nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>
+        <a class="wordmark" href="../../en/index.html">Sigoura</a>
+        <p class="footer-tagline">Before you tap, check.</p>
+        <p class="footer-copyright">Publisher and author: Michael Ntamoulakis · © 2026</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links"><li><a href="../../en/index.html#project">The project</a></li><li><a href="../../en/making-of/index.html">The Making of Sigoura</a></li><li><a href="../../en/official/index.html">Official distribution</a></li><li><a href="../../en/support/index.html">Support and security</a></li><li><a href="../../en/privacy/index.html">App privacy</a></li><li><a href="../../en/limitations/index.html">Detection limitations</a></li><li><a href="../../en/terms/index.html">Terms</a></li><li><a href="../../en/licences/index.html">Licences and notices</a></li><li><a href="../../en/website-privacy/index.html">Website privacy</a></li></ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="475" viewBox="0 0 600 475" fill="none">
+  <style>
+    svg {
+      --paper: #fffcf4; --ink: #32204f; --orbit: #8d73c3; --grid: #d3c4ef;
+      --halo: #e6daf7; --shadow: #ceb9ee; --sender: #bca3ed; --link: #d9c8f6;
+      --accent: #6240aa; --button: #4a2b80; --pause: #fff8f0; --spark: #6d4ba8;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #eee3fb; --ink: #2a1b40; --orbit: #a28bc9; --grid: #513969;
+        --halo: #422e5b; --shadow: #271a39; --sender: #9673d4; --link: #b99be9;
+        --accent: #6740a2; --button: #2e194d; --pause: #f5eaff; --spark: #d4b8ff;
+      }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.2" fill="var(--grid)"/>
+    </pattern>
+  </defs>
+  <path d="M22 22h556v430H22z" fill="url(#dots)"/>
+  <circle cx="300" cy="235" r="150" fill="var(--halo)"/>
+  <circle cx="300" cy="235" r="178" stroke="var(--grid)" stroke-width="1.5"/>
+  <path d="M83 338C63 300 144 223 263 166c121-57 234-72 254-33 10 20-7 48-40 79M122 354c47 2 131-21 213-60 56-27 105-58 138-86" stroke="var(--orbit)" stroke-width="1.5" stroke-dasharray="4 7" stroke-linecap="round"/>
+  <circle cx="104" cy="326" r="5" fill="var(--halo)" stroke="var(--orbit)" stroke-width="1.5"/>
+  <circle cx="489" cy="147" r="4" fill="var(--spark)"/>
+  <path d="M122 140h32m-16-16v32m-11-27 22 22m0-22-22 22M483 338h34m-17-17v34m-10-27 20 20m0-20-20 20" stroke="var(--spark)" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M177 389h18m-9-9v18M440 83h18m-9-9v18" stroke="var(--orbit)" stroke-width="1.5" stroke-linecap="round"/>
+  <g transform="rotate(10 382 157)">
+    <rect x="311" y="131" width="163" height="68" rx="20" fill="var(--shadow)"/>
+    <rect x="305" y="123" width="163" height="68" rx="20" fill="var(--sender)" stroke="var(--ink)" stroke-width="2.6"/>
+    <circle cx="341" cy="157" r="20" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.8"/>
+    <circle cx="341" cy="153" r="4.3" stroke="var(--accent)" stroke-width="2"/>
+    <path d="M332 166c2-7 16-7 18 0m22-15h67m-67 13h43" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-8 274 231)">
+    <path d="M178 174h193a23 23 0 0 1 23 23v67a23 23 0 0 1-23 23H221l-31 24v-24h-12a23 23 0 0 1-23-23v-67a23 23 0 0 1 23-23Z" transform="translate(7 9)" fill="var(--shadow)"/>
+    <path d="M178 174h193a23 23 0 0 1 23 23v67a23 23 0 0 1-23 23H221l-31 24v-24h-12a23 23 0 0 1-23-23v-67a23 23 0 0 1 23-23Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.6" stroke-linejoin="round"/>
+    <rect x="181" y="197" width="27" height="27" rx="8" fill="var(--accent)"/>
+    <path d="M195 204v7m0 5h.1" stroke="var(--pause)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M222 211h83m-124 30h167m-167 17h120" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(-6 312 329)">
+    <rect x="224" y="313" width="173" height="52" rx="26" fill="var(--shadow)"/>
+    <rect x="218" y="305" width="173" height="52" rx="26" fill="var(--link)" stroke="var(--ink)" stroke-width="2.6"/>
+    <path d="m251 334 7-7m-13 3-3 3a5 5 0 0 0 7 7l4-4m6-4 4-4a5 5 0 0 0-7-7l-4 4m30 7h79" stroke="var(--accent)" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+  <g transform="rotate(10 429 278)">
+    <circle cx="434" cy="289" r="56" fill="var(--shadow)"/>
+    <circle cx="429" cy="278" r="56" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.6"/>
+    <circle cx="429" cy="278" r="45" fill="var(--button)"/>
+    <path d="M420 264v28m18-28v28" stroke="var(--pause)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>
