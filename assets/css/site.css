@@ -403,6 +403,12 @@ a:hover { text-decoration-thickness: .14em; }
 @media (max-width: 23rem) {
   .media-shots { grid-template-columns: 1fr; }
 }
+/* Three risk outcomes side by side; video in its own section below. */
+.media-shots-three { grid-template-columns: repeat(3, minmax(0, 1fr)); max-inline-size: 62rem; margin-block-start: 2.2rem; }
+.media-video-solo { max-inline-size: 22rem; margin-block-start: 2.2rem; }
+@media (max-width: 40rem) {
+  .media-shots-three { grid-template-columns: 1fr; max-inline-size: 20rem; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
