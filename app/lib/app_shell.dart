@@ -13,8 +13,8 @@ import 'features/analyze/main_input_screen.dart';
 import 'features/result/analysis_result_screen.dart';
 
 /// Packaged application version aligned directly with `version:` in
-/// `app/pubspec.yaml` (`1.0.0+1`, verified by automated test).
-const String kAppVersion = '1.0.0+1';
+/// `app/pubspec.yaml` (`1.0.0+2`, verified by automated test).
+const String kAppVersion = '1.0.0+2';
 
 enum _ShellStage { input, analyzing, result }
 

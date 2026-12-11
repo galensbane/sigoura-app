@@ -70,9 +70,10 @@ The result falls into one of three levels:
 ## Screenshots
 
 <p align="center">
-  <img src="media/screenshots/04_EN_Dark_high-risk_top.png" alt="High risk result with guidance" width="250">
-  <img src="media/screenshots/07_EN_Dark_caution_top.png" alt="Caution result" width="250">
-  <img src="media/screenshots/09_EN_Dark_no-indicators_top.png" alt="No indicators detected result, stating that this does not guarantee the message is safe" width="250">
+  <img src="media/screenshots/02_EN_Dark_empty-input_safe-copy-warning.png" alt="Main screen with the “Be careful before copying” warning and empty message and sender fields" width="190">
+  <img src="media/screenshots/04_EN_Dark_high-risk_top.png" alt="High risk result with guidance" width="190">
+  <img src="media/screenshots/07_EN_Dark_caution_top.png" alt="Caution result" width="190">
+  <img src="media/screenshots/09_EN_Dark_no-indicators_top.png" alt="No indicators detected result, stating that this does not guarantee the message is safe" width="190">
 </p>
 
 <sub>The screenshots contain synthetic examples and come from a pre-release build.</sub>

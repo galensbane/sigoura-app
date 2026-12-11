@@ -70,9 +70,10 @@
 ## Στιγμιότυπα
 
 <p align="center">
-  <img src="media/screenshots/04_EL_Dark_high-risk_top.png" alt="Αποτέλεσμα «Υψηλός κίνδυνος» με οδηγίες" width="250">
-  <img src="media/screenshots/08_EL_Dark_caution_top.png" alt="Αποτέλεσμα «Προσοχή»" width="250">
-  <img src="media/screenshots/10_EL_Dark_no-indicators_top.png" alt="Αποτέλεσμα «Δεν εντοπίστηκαν ενδείξεις» με επισήμανση ότι αυτό δεν εγγυάται ασφάλεια" width="250">
+  <img src="media/screenshots/01_EL_Dark_empty-input_safe-copy-warning.png" alt="Κύρια οθόνη με την προειδοποίηση «Προσοχή πριν από την αντιγραφή» και τα κενά πεδία μηνύματος και αποστολέα" width="190">
+  <img src="media/screenshots/04_EL_Dark_high-risk_top.png" alt="Αποτέλεσμα «Υψηλός κίνδυνος» με οδηγίες" width="190">
+  <img src="media/screenshots/08_EL_Dark_caution_top.png" alt="Αποτέλεσμα «Προσοχή»" width="190">
+  <img src="media/screenshots/10_EL_Dark_no-indicators_top.png" alt="Αποτέλεσμα «Δεν εντοπίστηκαν ενδείξεις» με επισήμανση ότι αυτό δεν εγγυάται ασφάλεια" width="190">
 </p>
 
 <sub>Τα στιγμιότυπα περιέχουν συνθετικά παραδείγματα και προέρχονται από έκδοση ανάπτυξης.</sub>

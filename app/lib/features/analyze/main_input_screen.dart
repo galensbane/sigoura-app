@@ -118,6 +118,9 @@ class MainInputScreen extends StatefulWidget {
   static const Key hideKeyboardButtonKey = ValueKey<String>(
     's2_hide_keyboard_button',
   );
+  static const Key safeCopyWarningKey = ValueKey<String>(
+    's2_safe_copy_warning',
+  );
 
   /// Below this visible height (logical units above the keyboard), or from
   /// 200% text size, Check stays in the scroll body under Clear and the
@@ -822,6 +825,17 @@ class MainInputScreenState extends State<MainInputScreen> {
                       visible: !keyboardVisible,
                       tagline: l10n.appTagline,
                     ),
+                    // Safe-copy warning: static, non-interactive and always
+                    // in the tree (also with the keyboard open), so the
+                    // editors after it keep their identity. Read as one
+                    // node between the tagline and the instruction.
+                    _SafeCopyWarning(
+                      key: MainInputScreen.safeCopyWarningKey,
+                      style: tokens.caution,
+                      title: l10n.safeCopyWarningTitle,
+                      body: l10n.safeCopyWarningBody,
+                    ),
+                    const SizedBox(height: 8),
                     Text(l10n.inputInstruction, style: supportingStyle),
                     const SizedBox(height: 10),
                     fieldHeader(
@@ -1068,6 +1082,72 @@ class _HeroSlot extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: SigouraTaglineHero(tagline: tagline),
+    );
+  }
+}
+
+/// Compact caution callout for the safe-copy warning: the Caution tokens and
+/// warning icon with the standard 1.5 dp caution border, an icon and title
+/// row and the body at full width; text wraps and is never truncated or
+/// scaled down. Merged into one
+/// non-interactive node so screen readers read title then body.
+class _SafeCopyWarning extends StatelessWidget {
+  const _SafeCopyWarning({
+    required this.style,
+    required this.title,
+    required this.body,
+    super.key,
+  });
+
+  final RiskTierStyle style;
+  final String title;
+  final String body;
+
+  @override
+  Widget build(BuildContext context) {
+    return MergeSemantics(
+      child: Container(
+        padding: const EdgeInsets.fromLTRB(12, 8, 12, 10),
+        decoration: BoxDecoration(
+          color: style.surface,
+          borderRadius: BorderRadius.circular(14),
+          border: Border.all(color: style.border, width: 1.5),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                ExcludeSemantics(
+                  child: Icon(style.icon, color: style.foreground, size: 22),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    title,
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w700,
+                      height: 1.35,
+                      color: style.foreground,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 2),
+            Text(
+              body,
+              style: TextStyle(
+                fontSize: 15,
+                height: 1.35,
+                color: style.foreground,
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

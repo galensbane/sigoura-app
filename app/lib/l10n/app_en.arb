@@ -49,6 +49,8 @@
   "disclaimerDeclinedHeading": "Acknowledgement needed to use Sigoura",
   "disclaimerDeclinedBody": "You did not accept the notice, so checks are not available. You can read the legal documents, return to the notice or close the app.",
   "disclaimerReturnButton": "Return to Disclaimer",
+  "safeCopyWarningTitle": "Be careful before copying",
+  "safeCopyWarningBody": "Do not tap the suspicious link. Copy the entire message without touching the link.",
   "inputInstruction": "Check a message or link, the sender's email address, or both.",
   "inputFieldSemanticsLabel": "Message or link to check",
   "inputFieldHint": "Paste or type your message here.",

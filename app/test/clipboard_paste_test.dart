@@ -16,6 +16,7 @@ import 'package:sigoura_app/features/analyze/main_input_screen.dart';
 import 'package:sigoura_app/main.dart';
 import 'package:sigoura_engine/sigoura_engine.dart';
 
+import 'real_font_layout_support.dart';
 import 'sender_test_support.dart';
 
 /// Clipboard reads complete only when the test says so.
@@ -76,6 +77,9 @@ Future<void> _pumpApp(
   );
   await tester.pumpAndSettle();
 }
+
+bool _hasFocus(WidgetTester tester, Key key) =>
+    tester.widget<TextField>(find.byKey(key)).focusNode!.hasFocus;
 
 Future<void> _tap(WidgetTester tester, Key key) async {
   await tester.ensureVisible(find.byKey(key));
@@ -177,8 +181,10 @@ void main() {
       await tester.enterText(find.byKey(_msgKey), 'Old message');
       await tester.enterText(find.byKey(_sndKey), 'old@example.com');
       // Focus is in the sender field; Paste message still targets the message.
-      await tester.tap(find.byKey(_sndKey));
-      await tester.pump();
+      // The field is scrolled into view first so the tap reaches it.
+      await _tap(tester, _sndKey);
+      expect(_hasFocus(tester, _sndKey), isTrue);
+      expect(_hasFocus(tester, _msgKey), isFalse);
 
       await _tap(tester, _pasteMsg);
       clip.reads.single.complete('  New raw message\n  line 2  ');
@@ -187,8 +193,9 @@ void main() {
       expect(_text(tester, _sndKey), 'old@example.com');
 
       // Focus in the message field; Paste sender targets only the sender.
-      await tester.tap(find.byKey(_msgKey));
-      await tester.pump();
+      await _tap(tester, _msgKey);
+      expect(_hasFocus(tester, _msgKey), isTrue);
+      expect(_hasFocus(tester, _sndKey), isFalse);
       await _tap(tester, _pasteSnd);
       clip.reads.last.complete('Name <new@example.com>');
       await tester.pumpAndSettle();
@@ -460,18 +467,15 @@ void main() {
       tester.view.devicePixelRatio = 1.0;
       tester.view.padding = const FakeViewPadding(top: 59, bottom: 34);
       addTearDown(tester.view.reset);
+      // Measured with a real font: the one-em test glyphs roughly double
+      // text width and no longer represent the fold once the safe-copy
+      // warning is shown (real_font_layout_support.dart).
+      await loadRealTestFont();
 
       for (final String locale in <String>['el', 'en']) {
-        await tester.pumpWidget(
-          SigouraApp(
-            key: UniqueKey(),
-            preferencesStore: _store(locale: locale),
-            clipboardReader: _PendingClipboard(),
-            analysisService: _IdleService(),
-          ),
-        );
-        await tester.pumpAndSettle();
+        await pumpS2WithRealFont(tester, locale: locale);
         for (final Key key in const <Key>[
+          MainInputScreen.safeCopyWarningKey,
           _pasteMsg,
           _msgKey,
           _pasteSnd,
