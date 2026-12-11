@@ -79,7 +79,7 @@ A short 30-second presentation in Greek, with synthetic examples.
 <p align="center">
   <a href="https://galensbane.github.io/sigoura-app/en/#preview"><strong>Watch the video on the official website</strong></a>
   &nbsp;·&nbsp;
-  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4?raw=true"><strong>Download video (MP4)</strong></a> · 4.6 MB
+  <a href="https://galensbane.github.io/sigoura-app/assets/media/Sigoura_Promo_EL_v2_Web.mp4"><strong>Download video (MP4)</strong></a> · 4.6 MB
 </p>
 
 ## Important limitations

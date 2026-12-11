@@ -79,7 +79,7 @@
 <p align="center">
   <a href="https://galensbane.github.io/sigoura-app/#preview"><strong>Προβολή βίντεο στην επίσημη ιστοσελίδα</strong></a>
   &nbsp;·&nbsp;
-  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4?raw=true"><strong>Λήψη βίντεο (MP4)</strong></a> · 4,6 MB
+  <a href="https://galensbane.github.io/sigoura-app/assets/media/Sigoura_Promo_EL_v2_Web.mp4"><strong>Λήψη βίντεο (MP4)</strong></a> · 4,6 MB
 </p>
 
 ## Περιορισμοί της εφαρμογής
