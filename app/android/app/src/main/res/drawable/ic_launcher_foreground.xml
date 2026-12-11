@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center the shared 64-unit mark within the 66dp adaptive-icon safe zone. -->
+    <group android:pivotX="32" android:pivotY="32"
+        android:scaleX="1.2" android:scaleY="1.2"
+        android:translateX="22" android:translateY="22">
+        <path android:fillColor="#FFFFFF"
+            android:pathData="M22,14 H42 C48,14 52,18 52,24 V36 C52,42 48,46 42,46 H28 L19,51 V45 C15,44 12,41 12,36 V24 C12,18 16,14 22,14 Z" />
+        <path android:strokeColor="@color/sigoura_launcher_navy"
+            android:strokeWidth="3.8"
+            android:strokeLineCap="round"
+            android:pathData="M26.5,25 C26.5,18 38,18 38,25 C38,29 32,29 32,33" />
+        <path android:fillColor="@color/sigoura_launcher_navy"
+            android:pathData="M32,37 A2,2 0 1 1 32,41 A2,2 0 1 1 32,37 Z" />
+    </group>
+</vector>

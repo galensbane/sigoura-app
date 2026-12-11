@@ -5,7 +5,7 @@
 </picture>
 <h3>Before you tap, check.</h3>
 <p><a href="README.md">Ελληνικά</a> &nbsp;|&nbsp; <strong>English</strong></p>
-<p><a href="#overview">Overview</a> &middot; <a href="#how-it-works">How it works</a> &middot; <a href="#screenshots">Screenshots</a> &middot; <a href="#promotional-video">Video</a> &middot; <a href="#important-limitations">Limitations</a> &middot; <a href="#open-source-and-licensing">Licensing</a> &middot; <a href="docs/MAKING_OF.md">Making of</a></p>
+<p><a href="#overview">Overview</a> &middot; <a href="#how-it-works">How it works</a> &middot; <a href="#screenshots">Screenshots</a> &middot; <a href="#promotional-video">Video</a> &middot; <a href="#important-limitations">Limitations</a> &middot; <a href="#open-source-and-licensing">Licensing</a> &middot; <a href="docs/MAKING_OF.en.md">Making of</a></p>
 </div>
 
 ## Overview
@@ -33,7 +33,7 @@ No accounts. No advertisements. No subscriptions. No paid features.
 | Sender address check | Evaluates an email sender address alone or together with the message. It does not verify the true identity of the sender. |
 | Official address recognition | Compares links and sender domains against a local list of official addresses of organizations operating in Greece. |
 | Clear results | Three assessment levels with practical guidance in plain language. |
-| Bilingual, accessible design | Available in Greek and English. Supports larger font sizes and screen readers, in light and dark appearance. |
+| Accessibility and languages | The interface is available in two languages: Greek and English. Text checks support Greek, Greeklish and English. Designed for larger font sizes and for use with screen readers, in light and dark appearance. Screen-reader use has not yet been fully verified on physical devices. |
 
 ## How it works
 
@@ -60,25 +60,26 @@ The result falls into one of three levels:
 ## Screenshots
 
 <p align="center">
-  <img src="media/screenshots/03_EN_Dark_message-and-sender.png" alt="Main input screen with a synthetic message and sender address" width="200">
-  <img src="media/screenshots/04_EN_Dark_high-risk_top.png" alt="High risk result with guidance" width="200">
-<br>
-  <img src="media/screenshots/07_EN_Dark_caution_top.png" alt="Caution result" width="200">
-  <img src="media/screenshots/09_EN_Dark_no-indicators_top.png" alt="No indicators detected result, stating that this does not guarantee the message is safe" width="200">
+  <img src="media/screenshots/04_EN_Dark_high-risk_top.png" alt="High risk result with guidance" width="250">
+  <img src="media/screenshots/07_EN_Dark_caution_top.png" alt="Caution result" width="250">
+  <img src="media/screenshots/09_EN_Dark_no-indicators_top.png" alt="No indicators detected result, stating that this does not guarantee the message is safe" width="250">
 </p>
 
-<sub>Screenshots show synthetic example content from a pre-release build and will be replaced with final release captures.</sub>
+<sub>The screenshots contain synthetic examples and come from a pre-release build.</sub>
 
 ## Promotional video
 
-A 30-second promotional video in Greek.
+A short 30-second presentation in Greek, with synthetic examples.
 
 <p align="center">
-  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4">
+  <a href="https://galensbane.github.io/sigoura-app/en/#preview">
     <img src="media/promo/Sigoura_Promo_EL_v2_poster.jpg" alt="Sigoura promotional video (Greek, 30 seconds)" width="240">
   </a>
-  <br>
-  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4">View or download the video (MP4, Greek, 30 s)</a>
+</p>
+<p align="center">
+  <a href="https://galensbane.github.io/sigoura-app/en/#preview"><strong>Watch the video on the official website</strong></a>
+  &nbsp;·&nbsp;
+  <a href="media/promo/Sigoura_Promo_EL_v2_Web.mp4?raw=true"><strong>Download video (MP4)</strong></a> · 4.6 MB
 </p>
 
 ## Important limitations
@@ -99,7 +100,7 @@ Sigoura helps you notice known warning signs. It cannot certify that a message, 
 
 The initial release of Sigoura targets iPhone users in Greece.
 
-An Android version will follow at a later stage.
+An Android version is part of the project's [roadmap](ROADMAP.en.md).
 
 ## Open source and licensing
 
@@ -110,23 +111,23 @@ Different materials in this repository are made available under different terms:
 | Project code and authored detection ruleset | [Apache License 2.0](LICENSE) |
 | Public technical documentation | [CC BY 4.0](LICENSE-DOCS.md) |
 | *The Making of Sigoura* | All rights reserved. |
-| Names, logo, wordmark, app icon, screenshots and promotional media | Not licensed under Apache 2.0 or CC BY 4.0. See [Branding](BRANDING.md). |
-| Registry and sender reference datasets | Redistribution terms have not yet been established (`NOASSERTION`). See [NOTICE](NOTICE). |
+| Names, logo, wordmark, app icon, screenshots and promotional media | Not licensed under Apache 2.0 or CC BY 4.0. See [Branding](BRANDING.en.md). |
+| Registry and sender reference datasets | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the project's compilation, with no rights in third-party names, marks or sources. See [NOTICE](NOTICE). |
 | Third-party software and data | Subject to their respective licences. See [NOTICE](NOTICE). |
 
-This repository currently hosts the project documentation and presentation material. The application and detection-engine source code is not yet included and will be added with the official source release.
+This is the project's official repository. It contains the source code of the app and the detection engine, the documentation and the presentation material.
 
 ## Contact, support and security
 
 - **Support and security contact:** [mntamoulakis.dev@gmail.com](mailto:mntamoulakis.dev@gmail.com)
-- Suspected security vulnerabilities should be reported privately, as described in [Security](SECURITY.md). Use synthetic examples only — never real messages, addresses, codes or personal data.
-- Project participation: [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
+- Suspected security vulnerabilities should be reported privately, as described in [Security](SECURITY.en.md). Use synthetic examples only — never real messages, addresses, codes or personal data.
+- Project participation: [Contributing](CONTRIBUTING.en.md) · [Roadmap](ROADMAP.en.md)
 
 ## How Sigoura was made
 
 Sigoura was developed with the assistance of artificial intelligence. The application itself does not use artificial intelligence to analyze content. Checks are performed locally using predefined rules.
 
-Read the story behind the project in [The Making of Sigoura](docs/MAKING_OF.md).
+Read the story behind the project in [The Making of Sigoura](docs/MAKING_OF.en.md).
 
 ## Author
 

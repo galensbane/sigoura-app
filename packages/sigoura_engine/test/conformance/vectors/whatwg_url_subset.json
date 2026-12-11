@@ -1,0 +1,309 @@
+{
+  "source": "https://raw.githubusercontent.com/web-platform-tests/wpt/master/url/resources/urltestdata.json",
+  "upstreamSha256": "f11f7dc444cc9dcb01fd5c1de13720cdc55e579d0f0412e760c081403e3c4684",
+  "licenseId": "BSD-3-Clause",
+  "extractedCount": 52,
+  "countsByCategory": {
+    "valid_domain": 12,
+    "valid_ipv4": 6,
+    "valid_ipv6": 2,
+    "userinfo": 8,
+    "backslash": 2,
+    "percent_host": 2,
+    "failure": 20
+  },
+  "vectors": [
+    {
+      "input": "http://example.com/././foo",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/./.foo",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/.",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/./",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/bar/..",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/bar/../",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/..bar",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/bar/../ton",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/bar/../ton/../../a",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/../../..",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/../../../ton",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://example.com/foo/%2e",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "valid_domain"
+    },
+    {
+      "input": "http://192.0x00A80001",
+      "hostname": "192.168.0.1",
+      "failure": false,
+      "category": "valid_ipv4"
+    },
+    {
+      "input": "http://127.0.0.1:10100/relative_import.html",
+      "hostname": "127.0.0.1",
+      "failure": false,
+      "category": "valid_ipv4"
+    },
+    {
+      "input": "https://0x.0x.0",
+      "hostname": "0.0.0.0",
+      "failure": false,
+      "category": "valid_ipv4"
+    },
+    {
+      "input": "https://0x.0x.0x.0x",
+      "hostname": "0.0.0.0",
+      "failure": false,
+      "category": "valid_ipv4"
+    },
+    {
+      "input": "https://00.00.00.00",
+      "hostname": "0.0.0.0",
+      "failure": false,
+      "category": "valid_ipv4"
+    },
+    {
+      "input": "https://0000000000000000000000000000000000000000177.0.0.1",
+      "hostname": "127.0.0.1",
+      "failure": false,
+      "category": "valid_ipv4"
+    },
+    {
+      "input": "http://[0:1:0:1:0:1:0:1]",
+      "hostname": "[0:1:0:1:0:1:0:1]",
+      "failure": false,
+      "category": "valid_ipv6"
+    },
+    {
+      "input": "http://[1:0:1:0:1:0:1:0]",
+      "hostname": "[1:0:1:0:1:0:1:0]",
+      "failure": false,
+      "category": "valid_ipv6"
+    },
+    {
+      "input": "https://test:@test",
+      "hostname": "test",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "https://:@test",
+      "hostname": "test",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://é@é",
+      "hostname": "xn--9ca",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://é@example.com",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://a:b@c\\",
+      "hostname": "c",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://%25DOMAIN:foobar@foodomain.com/",
+      "hostname": "foodomain.com",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://@www.example.com",
+      "hostname": "www.example.com",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://a:b@www.example.com",
+      "hostname": "www.example.com",
+      "failure": false,
+      "category": "userinfo"
+    },
+    {
+      "input": "http://example.com\\\\foo\\\\bar",
+      "hostname": "example.com",
+      "failure": false,
+      "category": "backslash"
+    },
+    {
+      "input": "http:\\\\www.google.com\\foo",
+      "hostname": "www.google.com",
+      "failure": false,
+      "category": "backslash"
+    },
+    {
+      "input": "https://%e2%98%83",
+      "hostname": "xn--n3h",
+      "failure": false,
+      "category": "percent_host"
+    },
+    {
+      "input": "https://a%C2%ADb/",
+      "hostname": "ab",
+      "failure": false,
+      "category": "percent_host"
+    },
+    {
+      "input": "http://user:pass@/",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://foo:-80/",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:/:@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://user@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:/@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "https:@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:a:b@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:/a:b@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://a:b@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http::@/www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:@:www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http:/@:www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://@:www.example.com",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "https://�",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "https://%EF%BF%BD",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://[www.google.com]/",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://a%b/",
+      "failure": true,
+      "category": "failure"
+    },
+    {
+      "input": "http://a<b",
+      "failure": true,
+      "category": "failure"
+    }
+  ]
+}

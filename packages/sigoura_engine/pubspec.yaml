@@ -1,0 +1,20 @@
+name: sigoura_engine
+description: >-
+  Platform-independent, offline-only pure Dart detection engine for the
+  Sigoura (Σίγουρα;) anti-scam risk assessment assistant.
+version: 0.6.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.1
+
+# Only verified, maintained, Dart 3 compatible, MIT-licensed, zero-transitive-dep
+# pure Dart packages justified by actual engine requirements.
+# Note: `public_suffix` (v3.0.0, 2021, Dart <3.0) was evaluated and rejected in
+# favor of an auditable in-repo PSL matcher verified against official test_psl.txt.
+dependencies:
+  punycoder: ^0.3.0
+  unorm_dart: ^0.3.3
+
+dev_dependencies:
+  test: ^1.25.0

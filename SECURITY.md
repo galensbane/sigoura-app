@@ -1,45 +1,49 @@
-# Reporting Security Issues — Sigoura (Σίγουρα;)
+# Αναφορά Ευπαθειών Ασφαλείας — Σίγουρα; (Sigoura)
 
-**English** | [Ελληνικά](SECURITY.el.md)
+**Ελληνικά** &nbsp;|&nbsp; [English](SECURITY.en.md)
 
-Sigoura is a free, non-commercial app that checks content offline, on your device. It looks for known warning signs; it does not certify that a message is safe or authenticate a sender. Reports that help protect people who use the official app are very welcome.
+Το Σίγουρα; είναι μια δωρεάν, μη εμπορική εφαρμογή που κάνει τον έλεγχο χωρίς σύνδεση, στη συσκευή σας. Αναζητά γνωστές προειδοποιητικές ενδείξεις· δεν πιστοποιεί ότι ένα μήνυμα είναι ασφαλές ούτε επιβεβαιώνει τον αποστολέα. Κάθε αναφορά που βοηθά να προστατευτούν όσοι χρησιμοποιούν την επίσημη εφαρμογή είναι ευπρόσδεκτη.
 
-## 1. What we are interested in
+## 1. Τι μας ενδιαφέρει
 
-- Network requests by the app, or storage of text you entered.
-- Crashes or excessive delay caused by crafted input.
-- Ways to bypass the checks, for example with Punycode, look-alike characters, "@" tricks or text-direction characters.
-- Inaccuracies in the bundled reference data.
-- Ways to bypass the first-launch notice.
+- Αιτήματα δικτύου από την εφαρμογή ή αποθήκευση κειμένου που εισαγάγατε.
+- Καταρρεύσεις ή υπερβολική καθυστέρηση με ειδικά διαμορφωμένη είσοδο.
+- Τρόποι παράκαμψης του ελέγχου, για παράδειγμα με Punycode, ομογλυφικά, τεχνάσματα με «@» ή χαρακτήρες κατεύθυνσης κειμένου.
+- Ανακρίβειες στα δεδομένα αναφοράς της εφαρμογής.
+- Τρόποι παράκαμψης της ενημέρωσης πρώτης χρήσης.
 
-A detection mistake (a missed scam or a false warning) is not always a security vulnerability. If it could mislead people in a harmful way, report it privately.
+Ένα λάθος στον έλεγχο (μια απάτη που δεν εντοπίστηκε ή μια λανθασμένη προειδοποίηση) δεν είναι πάντα ευπάθεια ασφαλείας. Αν όμως μπορεί να παραπλανήσει επικίνδυνα τους χρήστες, αναφέρετέ το ιδιωτικά.
 
-## 2. How to report
+## 2. Πώς να αναφέρετε
 
-Report privately by email to **mntamoulakis.dev@gmail.com**. Do not use a public issue.
+Στείλτε την αναφορά ιδιωτικά με email στο **mntamoulakis.dev@gmail.com**. Μη χρησιμοποιείτε δημόσιο ζήτημα (issue).
 
-Please include:
+Περιλάβετε:
 
-- the app version and your operating-system version;
-- a short description of the problem;
-- the steps to reproduce it.
+- την έκδοση της εφαρμογής και του λειτουργικού συστήματος·
+- μια σύντομη περιγραφή του προβλήματος·
+- τα βήματα αναπαραγωγής.
 
-Use synthetic examples only. Do not send real messages, codes, passwords, screenshots with personal data or anyone else's information, and do not open suspicious links to collect evidence.
+Χρησιμοποιήστε μόνο συνθετικά παραδείγματα. Μη στέλνετε πραγματικά μηνύματα, κωδικούς, συνθηματικά, στιγμιότυπα με προσωπικά δεδομένα ή στοιχεία άλλων προσώπων και μην ανοίγετε ύποπτους συνδέσμους για να συλλέξετε στοιχεία.
 
-## 3. What to expect
+## 3. Τι να περιμένετε
 
-The project is free and non-commercial. Reports are looked at as the project's capacity allows, without binding deadlines. With your consent, we can credit you in the release notes.
+Το έργο είναι δωρεάν και μη εμπορικό. Οι αναφορές εξετάζονται όσο το επιτρέπουν οι δυνατότητες του έργου, χωρίς δεσμευτικές προθεσμίες. Με τη συναίνεσή σας μπορούμε να σας αναφέρουμε στις σημειώσεις έκδοσης.
 
-## 4. Good-faith research
+## 4. Έρευνα καλής πίστης
 
-The app has no servers. Research on your own copy of the app, with synthetic data and without accessing third-party systems or data, is welcome, and we do not intend to take legal action against it. This statement does not authorize any action on third-party systems.
+Η εφαρμογή δεν έχει διακομιστές. Επιτρέπεται η μελέτη και δοκιμή της στο δικό σας αντίγραφο, με συνθετικά δεδομένα και χωρίς πρόσβαση σε συστήματα ή δεδομένα τρίτων. Αυτό δεν επιτρέπει ενέργειες σε συστήματα τρίτων.
 
-## 5. Suspected fake versions
+## 5. Ύποπτες πλαστές εκδόσεις
 
-If you find an app, download page or message that falsely claims to be the official Sigoura, report it to the same address. Do not install it. See [Branding](BRANDING.md) for how to recognize official channels.
+Αν βρείτε εφαρμογή, σελίδα λήψης ή μήνυμα που παρουσιάζεται ψευδώς ως το επίσημο Σίγουρα;, αναφέρετέ το στην ίδια διεύθυνση. Μην το εγκαταστήσετε. Δείτε την [Ταυτότητα του έργου](BRANDING.md) για το πώς αναγνωρίζετε τα επίσημα κανάλια.
 
-## 6. Scope
+## 6. Πεδίο εφαρμογής
 
-This policy covers the official Sigoura app and its official source code. Privacy and security statements apply to official releases, not automatically to independently modified or redistributed versions.
+Η πολιτική αυτή αφορά την επίσημη εφαρμογή Σίγουρα; και τον επίσημο πηγαίο κώδικά της. Οι δηλώσεις για ιδιωτικότητα και ασφάλεια ισχύουν για τις επίσημες εκδόσεις και όχι αυτόματα για ανεξάρτητα τροποποιημένες ή αναδιανεμημένες εκδόσεις.
 
-Sigoura is not an emergency service and cannot tell you whether a real message is safe. If you think you have been targeted by fraud, contact the organization concerned through official details you find yourself and, where appropriate, the competent authorities.
+Το Σίγουρα; δεν είναι υπηρεσία έκτακτης ανάγκης και δεν μπορεί να σας πει αν ένα πραγματικό μήνυμα είναι ασφαλές. Αν πιστεύετε ότι έχετε στοχοποιηθεί από απάτη, επικοινωνήστε με τον σχετικό φορέα μέσω επίσημων στοιχείων που βρίσκετε μόνοι σας και, όπου χρειάζεται, με τις αρμόδιες αρχές.
+
+---
+
+[← Επιστροφή στο README](README.md)

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-11-30",
+  "datasets": [
+    {
+      "datasetId": "public_suffix_list",
+      "version": "2026-11-25-snapshot",
+      "upstreamUrl": "https://publicsuffix.org/list/public_suffix_list.dat",
+      "retrievedAt": "2026-11-25",
+      "licenseId": "MPL-2.0",
+      "localPath": "data/psl/public_suffix_list.dat",
+      "sha256": "9015c5fa9b4b4953dbd47b9f7811ed1b3a577aee627f50b202dc9b491250a6c8",
+      "notes": "Unmodified official Public Suffix List data file (MPL-2.0, segregated)."
+    },
+    {
+      "datasetId": "uts39_confusables_ascii_skeleton",
+      "version": "Unicode-18.0.0",
+      "upstreamUrl": "https://www.unicode.org/Public/security/latest/confusables.txt",
+      "upstreamSha256": "6ed3ee967c9dfdf6677d563c9985182fbc50a2efb7d6059cd57b2e2ce18f5b92",
+      "retrievedAt": "2026-11-25",
+      "licenseId": "Unicode-3.0",
+      "localPath": "data/unicode/confusables_latin_greek_cyrillic.tsv",
+      "sha256": "e21f0749bd8b752b22652609e23e840adc559da903a505be4a926c39af82b9f9",
+      "notes": "Deterministic extraction of all 2,252 single-codepoint mappings to ASCII printable skeletons from Unicode 18.0.0 confusables.txt."
+    },
+    {
+      "datasetId": "sigoura_ruleset_v1",
+      "version": "1.1.1",
+      "upstreamUrl": "in-repo",
+      "retrievedAt": "2026-11-29",
+      "licenseId": "Apache-2.0",
+      "localPath": "data/rules/ruleset.v1.json",
+      "sha256": "a48668b76cdf1eb577d91b2b721491f42950df9b373fa2501b979679fc540368",
+      "notes": "Versioned Greek, Greeklish, and English bounded action-credential solicitation, narrow account-lock urgency, and whole-word institution rules (schema 1.1.0)."
+    },
+    {
+      "datasetId": "sigoura_gr_trusted_domains_v1",
+      "version": "1.3.0",
+      "upstreamUrl": "in-repo",
+      "retrievedAt": "2026-12-06",
+      "licenseId": "CC-BY-4.0",
+      "localPath": "../../app/assets/engine/gr_trusted_domains.v1.json",
+      "sha256": "c66060d4136f35e8098063b5b54b7d0052759e6fcce6d303be5d437ea6885dea",
+      "notes": "Independently curated Greek-market reference registry. Bundled in the production app. The project's compilation (selection, arrangement and descriptions), including earlier versions and derived test fixtures, is licensed under CC BY 4.0; no rights are granted in third-party names, trade marks, domain names or source pages. Redistribution risk accepted by the owner under the Gate 5 amendment (ADR-024); not a qualified legal clearance. See per-entry source records. Schema 1.2.0 separates recognition, impersonation targets and sender claims (ADR-019). Version 1.3.0 (registry Stage C, owner-accepted) adds 44 organizations and 113 independently evidenced exact hosts to the 1.2.0 mechanical migration of the approved 1.1.0 content: 89 organizations, 238 exact hosts (157 full identity targets, 76 full-host-only targets, 5 recognition-only), 125 message-claim hosts, 47 claim-eligible entries, 12 banks and no authorized subdomain suffixes. Every added host is destination-only. The 125 legacy hosts keep their owner, tier and message-claim participation."
+    }
+  ],
+  "conformanceVectors": [
+    {
+      "vectorId": "psl_official_tests",
+      "version": "2026-11-25-snapshot",
+      "upstreamUrl": "https://raw.githubusercontent.com/publicsuffix/list/main/tests/test_psl.txt",
+      "retrievedAt": "2026-11-25",
+      "licenseId": "CC0-1.0",
+      "localPath": "test/conformance/vectors/test_psl.txt",
+      "sha256": "8f50ad958916d6a8f79fba2363501475571acce752757f9126fe9d2f17dd920d"
+    },
+    {
+      "vectorId": "uts46_idna_test_v2_subset",
+      "version": "Unicode-18.0.0",
+      "upstreamUrl": "https://www.unicode.org/Public/idna/latest/IdnaTestV2.txt",
+      "upstreamSha256": "0236b75c5b20dfd857b3b5cf75509887959d6ab00d6c7bda9b7dc3df518c1fde",
+      "retrievedAt": "2026-11-25",
+      "licenseId": "Unicode-3.0",
+      "localPath": "test/conformance/vectors/idna_test_v2_subset.txt",
+      "sha256": "da8aa4a9a8d016fe1bab2422d3cea63da87e5a106e1ba27d5a91707e03ef9cbb"
+    },
+    {
+      "vectorId": "wpt_whatwg_url_subset",
+      "version": "2026-11-25-snapshot",
+      "upstreamUrl": "https://raw.githubusercontent.com/web-platform-tests/wpt/master/url/resources/urltestdata.json",
+      "upstreamSha256": "f11f7dc444cc9dcb01fd5c1de13720cdc55e579d0f0412e760c081403e3c4684",
+      "retrievedAt": "2026-11-25",
+      "licenseId": "BSD-3-Clause",
+      "localPath": "test/conformance/vectors/whatwg_url_subset.json",
+      "sha256": "eb1d79ce03866e79bad39c009357539b837de45a90ea5f85b8b8661231c60747"
+    }
+  ]
+}

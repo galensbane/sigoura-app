@@ -1,0 +1,389 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sigoura",
+  "appTagline": "Before you tap, check.",
+  "offlineBadge": "Strictly offline check",
+  "offlinePrivacyBadge": "On-device check • Offline",
+  "languageSwitchLabel": "ΕΛ",
+  "languageSwitchTooltip": "Switch language to Greek (Ελληνικά)",
+  "legalInfoTooltip": "Information, Limitations & Legal Documents",
+  "legalInfoActionLabel": "Information, Limitations & Legal Documents",
+  "backButtonTooltip": "Back",
+  "disclaimerHeading": "User information and disclaimer",
+  "disclaimerVersionUpdatedTitle": "The notice has changed",
+  "disclaimerVersionUpdatedBody": "The notice has changed (version {version}). Please read it and continue again.",
+  "@disclaimerVersionUpdatedBody": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "disclaimerSection1Title": "1. Nature of the app",
+  "disclaimerSection1Body": "Sigoura is free and open-source software, made available free of charge, without any commercial or profit-making purpose, solely as a tool for information, education and awareness about possible online scams.",
+  "disclaimerSection2Title": "2. No professional services",
+  "disclaimerSection2Body": "The app does not provide legal, financial, investment, banking or other professional advice. It is not a professional assessment or security-certification service and does not replace the advice of a qualified professional or a competent authority.",
+  "disclaimerSection3Title": "3. Limits of the results",
+  "disclaimerSection3Body": "The app may fail to recognise a scam or may wrongly flag a legitimate message, link or sender. The absence of risk indicators is not confirmation of safety or authenticity.",
+  "disclaimerSection4Title": "4. Disclaimer of warranties and liability",
+  "disclaimerSection4Body": "Use of the application is at the user's sole risk. The application is provided without warranties. The author and publisher shall not be liable for any consequences arising from its use.",
+  "disclaimerSection5Title": "5. User responsibility and limits of the check",
+  "disclaimerSection5Body": "Users must independently assess any information before taking any action or making any transaction.\n\nChecks run only on the device, without an internet connection. The app does not confirm the authenticity of senders, does not check websites in real time and uses reference data that may not be up to date.\n\nVerify any suspicious request through official contact details you have found independently. Do not disclose OTP codes, PINs or passwords.",
+  "disclaimerSection6Title": "6. Independence from third parties",
+  "disclaimerSection6Body": "The app is independent and is not affiliated with, does not represent, and is not certified or officially endorsed by the banks, public authorities, businesses or other organisations mentioned in it.",
+  "disclaimerSection7Title": "7. Privacy",
+  "disclaimerSection7Body": "The app does not intentionally store or send the messages, links and sender addresses you check.",
+  "disclaimerLegalAvailability": "The detailed Terms of Use, Privacy Policy, software licences and the app's limitations are available within the app.",
+  "disclaimerContinueStatement": "By continuing, you confirm that you have read and understood this notice and the app's limitations.",
+  "disclaimerReadLegalButton": "Read the terms, privacy and limitations",
+  "disclaimerAcceptButton": "I Understand and Continue",
+  "disclaimerDeclineButton": "Decline",
+  "disclaimerVersionCaption": "Disclaimer version: {version}",
+  "@disclaimerVersionCaption": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "disclaimerDeclinedHeading": "Acknowledgement needed to use Sigoura",
+  "disclaimerDeclinedBody": "You did not accept the notice, so checks are not available. You can read the legal documents, return to the notice or close the app.",
+  "disclaimerReturnButton": "Return to Disclaimer",
+  "inputInstruction": "Check a message or link, the sender's email address, or both.",
+  "inputFieldSemanticsLabel": "Message or link to check",
+  "inputFieldHint": "Paste or type your message here.",
+  "pasteMessageButtonLabel": "Paste message",
+  "pasteSenderButtonLabel": "Paste sender",
+  "pasteMessageHint": "Pastes the clipboard into the message field.",
+  "pasteSenderHint": "Pastes the clipboard into the sender field.",
+  "clearButtonLabel": "Clear",
+  "checkMessageButtonLabel": "Check",
+  "checkDisabledEmptySemanticsHint": "Please paste or type a message, link or sender address to check first.",
+  "checkUnavailableSemanticsHint": "Check unavailable because bundled offline data is not ready or verified.",
+  "clipboardEmptyOrUnavailableNotice": "No text was found on the clipboard to paste.",
+  "inputPrivacyHelperNotice": "The app does not intentionally save or send the content you check.",
+  "syntheticDevDataBannerTitle": "Non-Production Synthetic Development Data",
+  "syntheticDevDataBannerBody": "This development build uses synthetic test entries for this check. Release builds use a separately verified registry.",
+  "releaseAssetsUnprovisionedTitle": "Checking disabled — production registry pending",
+  "releaseAssetsUnprovisionedBody": "This release configuration excludes synthetic development data and fails closed until the primary-source-verified Greek domain registry is provisioned.",
+  "engineInitLoadingNotice": "Verifying bundled offline rules…",
+  "shellReviewDisclaimerButton": "Review the user disclaimer",
+  "shellFooterStatus": "App: {appVersion} • Disclaimer: {disclaimerVersion} • Registry: {registryStatus}",
+  "@shellFooterStatus": {
+    "placeholders": {
+      "appVersion": {
+        "type": "String"
+      },
+      "disclaimerVersion": {
+        "type": "String"
+      },
+      "registryStatus": {
+        "type": "String"
+      }
+    }
+  },
+  "analyzingHeading": "Checking on your device…",
+  "analyzingSubtext": "This check runs strictly offline.",
+  "cancelAnalysisButton": "Cancel",
+  "resultScreenTitle": "Check Result",
+  "resultOfflineBadge": "Offline Check",
+  "riskHighLabel": "High risk",
+  "riskHighImmediateWarning": "Strong warning signs of potential fraud were detected. Do not tap any links or share codes or personal details.",
+  "riskCautionLabel": "Caution",
+  "riskCautionImmediateWarning": "Some details need attention or cannot be verified offline. Verify independently before acting.",
+  "riskNoIndicatorsLabel": "No indicators detected",
+  "riskNoIndicatorsCaveat": "This does not mean the message is guaranteed safe.",
+  "riskNoIndicatorsSupportingBody": "Completed offline checks did not find known fraud indicators.",
+  "incompleteHighRiskTitle": "Incomplete check — Strong risk signs already found",
+  "incompleteHighRiskBody": "Only part of the message was checked before truncation or interruption, and strong warning signs of potential fraud were already detected.",
+  "incompleteTimedOutTitle": "Check timed out",
+  "incompleteTimedOutBody": "Analysis exceeded its time limit and stopped safely. Do not assume this message is safe.",
+  "incompleteErrorTitle": "Check could not complete",
+  "incompleteErrorBody": "A problem prevented full analysis. Do not assume this message is safe — verify independently.",
+  "incompletePartialTitle": "Partial check",
+  "incompletePartialBody": "Because the message was very long or contained many links, only the first portion was checked.",
+  "resultNextStepsHeading": "What to do next",
+  "highRiskNextStep1": "Do not tap any links or download files.",
+  "highRiskNextStep2": "Never send or share one-time codes (OTP), PINs, passwords or card details, and never enter them through the link.",
+  "highRiskNextStep3": "If the message mentions a bank or service, open its official app or website yourself, or call using an official number you look up yourself (such as the back of your card) — never a number inside the message.",
+  "highRiskNextStep4": "If unsure, ask a trusted person or delete the message.",
+  "cautionNextStep1": "Pause before tapping any link or replying.",
+  "cautionNextStep2": "Check whether the request is genuine by opening the official app or website yourself or calling an independently verified official number. If it concerns a bank, do not follow the link or enter details through it.",
+  "cautionNextStep3": "Never send or share one-time codes (OTP), PINs, or passwords in response to a message or call, even if the sender appears familiar.",
+  "noIndicatorsNextStep2": "New scam techniques or compromised legitimate websites may not be detected offline.",
+  "noIndicatorsNextStep3": "Always verify unexpected requests involving money or personal information through official channels, and never share OTPs or PINs.",
+  "resultExplanationHeading": "Why did I get this result?",
+  "observedSectionHeading": "What was observed in the message",
+  "heuristicSectionHeading": "Potential fraud indicators",
+  "unavailableSectionHeading": "What cannot be verified offline",
+  "emptyObservedCompleted": "No specific structural observations were recorded during the completed offline check.",
+  "emptyHeuristicCompleted": "No known wording or combined risk patterns were identified during the completed offline check.",
+  "emptyObservedPartial": "No specific structural observations were recorded within the checked portion of the message (partial check).",
+  "emptyHeuristicPartial": "No known risk patterns were identified within the checked portion of the message (partial check).",
+  "emptyObservedIncomplete": "No observations are available because the check could not be completed.",
+  "emptyHeuristicIncomplete": "No risk indicators are available because the check could not be completed.",
+  "resultConciseWarning": "Advisory offline result only — not a security certification or guarantee of protection against fraud. Always verify independently through official channels.",
+  "resultScopeNotice": "The check focuses on known indications of scams and impersonation. It does not cover every website on the internet or certify website safety.",
+  "clearNewCheckButton": "New check",
+  "statusCompletedCheck": "Completed check",
+  "statusPartialCheck": "Partial check",
+  "statusIncompleteCheck": "Incomplete check",
+  "metadataUnverifiedData": "Unverified data",
+  "registryFreshnessUnavailable": "Registry freshness: Unavailable",
+  "registryFreshnessVerifiedDate": "Oldest registry verification: {oldestDate}",
+  "@registryFreshnessVerifiedDate": {
+    "placeholders": {
+      "oldestDate": {
+        "type": "String"
+      }
+    }
+  },
+  "registryStaleReminderBanner": "Some offline reference entries were verified more than 180 days ago (oldest verification: {oldestDate}). Please check whether an app update is available.",
+  "@registryStaleReminderBanner": {
+    "placeholders": {
+      "oldestDate": {
+        "type": "String"
+      }
+    }
+  },
+  "resultVersionFooter": "App: {appVersion} • Engine: {engineVersion} • Ruleset: {rulesetVersion} • Registry: {registryVersion} • Status: {checkStatus}",
+  "@resultVersionFooter": {
+    "placeholders": {
+      "appVersion": {
+        "type": "String"
+      },
+      "engineVersion": {
+        "type": "String"
+      },
+      "rulesetVersion": {
+        "type": "String"
+      },
+      "registryVersion": {
+        "type": "String"
+      },
+      "checkStatus": {
+        "type": "String"
+      }
+    }
+  },
+  "evUrlExecutableScheme": "A link starts with an unusual command or data format instead of a normal web address.",
+  "evUrlHiddenUnicodeChars": "A link contains invisible special characters that can change how a web address looks on screen.",
+  "evUrlUserinfoSpoof": "A link contains the \"@\" symbol, which can make the beginning of the address read differently from the rest of the link.",
+  "evUrlBackslashAuthoritySpoof": "A link contains a backslash (\"\\\") inside the web address, a format browsers may interpret differently from how it looks.",
+  "evUrlBackslashAmbiguity": "A link contains a backslash (\"\\\"), an unusual address format that different browsers may handle inconsistently.",
+  "evUrlUnicodeSeparator": "A link contains special symbols that look like dots or slashes instead of standard web address punctuation.",
+  "evUrlPercentEncodedHost": "The website name in a link contains encoded characters (\"%\"), which is unusual in a normal web address.",
+  "evUrlMalformedOrUnsupported": "A link has an incomplete, oversized, or unsupported web address format.",
+  "evUrlNonStandardPort": "A link includes an unusual connection number right after the website name.",
+  "evUrlNumericOrIpHost": "A link uses a sequence of numbers instead of a normal website name.",
+  "evUrlUnsupportedOrInvalidIdna": "A website name contains invalid or unclear special characters.",
+  "evUrlHomoglyphMixedScript": "A website name mixes look-alike letters from different alphabets (such as Greek, Latin, or Cyrillic).",
+  "evUrlShortenerOpaque": "A shortened link appears in the message; the target web address is not visible from the link text itself.",
+  "evRegistryHostMatchedNotProof": "The website name in the link matches a listed address for \"{organization}\" in our offline reference list. This does NOT verify who sent the message, the page's live content, or that the message is safe.",
+  "@evRegistryHostMatchedNotProof": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evRegistryHostMatchedNotProofFallback": "The website name in the link matches a listed organization in our offline reference list. This does NOT verify who sent the message, the page's live content, or that the message is safe.",
+  "evUrlHomoglyphBrandSpoof": "The website name contains characters that look very similar to a listed address for \"{organization}\", but it is a different web address.",
+  "@evUrlHomoglyphBrandSpoof": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evUrlHomoglyphBrandSpoofFallback": "The website name contains characters that look very similar to a listed organization, but it is a different web address.",
+  "evUrlMisleadingBrandSubdomain": "A name or address matching \"{organization}\" appears at the start of the link, but sits under a different main website name.",
+  "@evUrlMisleadingBrandSubdomain": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evUrlMisleadingBrandSubdomainFallback": "A name or address matching a listed organization appears at the start of the link, but sits under a different main website name.",
+  "evUrlUnknownDomain": "The website name is not in the app's reference list. Being unlisted does not by itself mean fraud, but requires independent verification.",
+  "evProseHiddenUnicodeChars": "The message text contains invisible formatting characters.",
+  "evUrlLookAlikeDomain": "The website name is spelled very similarly to a listed address for \"{organization}\".",
+  "@evUrlLookAlikeDomain": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evUrlLookAlikeDomainFallback": "The website name is spelled very similarly to a listed organization.",
+  "evUrlBrandNameWithSensitiveTerm": "The website name combines the name of \"{organization}\" with a word suggesting login, security, or payment, but is not among its listed addresses.",
+  "@evUrlBrandNameWithSensitiveTerm": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evUrlBrandNameWithSensitiveTermFallback": "The website name combines the name of a listed organization with a word suggesting login, security, or payment, but is not among its listed addresses.",
+  "evUrlBrandNameInUnlistedDomain": "The website name contains the name of \"{organization}\", but is not among its listed addresses. This does not by itself mean fraud, but requires independent verification.",
+  "@evUrlBrandNameInUnlistedDomain": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evUrlBrandNameInUnlistedDomainFallback": "The website name contains the name of a listed organization, but is not among its listed addresses. This does not by itself mean fraud, but requires independent verification.",
+  "evUrlLookAlikeDomainCorroborated": "A similarly spelled website name appears alongside action-prompting wording or an organization reference — a pattern commonly seen in deceptive messages.",
+  "evSeOtpOrCredentialSolicitation": "The text contains wording asking you to enter or send a one-time code (OTP), PIN, password, or card details.",
+  "evSeManipulativeUrgency": "The text contains urgent deadline or consequence phrasing (such as account lock, fines, or immediate cancellation).",
+  "evSeSuspiciousPaymentDemand": "The text contains payment-demand phrasing (such as customs or delivery fees, IBAN bank transfer, gift cards, or cryptocurrency).",
+  "evSeRemoteAccessLure": "The text refers to installing or using software that allows remote control of your device.",
+  "evCompoundCredentialHarvesting": "High-risk indicator combination: wording requesting codes or card details paired with urgency, an organization reference, or an unverified link. Legitimate organizations do not ask you to share OTPs or PINs.",
+  "evCompoundSuspiciousPaymentScam": "High-risk indicator combination: payment-demand wording paired with urgency, an organization reference, or an unverified link.",
+  "evCompoundRemoteAccessScam": "High-risk indicator combination: prompt for remote-control software paired with an organization reference or urgency.",
+  "evCompoundObscuredDestination": "High-risk indicator combination: a shortened link, whose final destination cannot be seen, paired with a bank reference or pressuring wording. This is not proof of fraud — even informational messages can match.",
+  "evBrandImpersonationDomainMismatch": "The text references a known organization with action-prompting wording, while the website name in the link does not match that organization's listed addresses.",
+  "evBrandDomainMismatchUncorroborated": "The text mentions a known organization alongside a link whose website name is not among that organization's listed addresses.",
+  "offlineUnavailableChecks": "Checks run strictly offline: the app does not open websites, follow links, check when a web address was created, detect compromised legitimate sites, or verify sender identity.",
+  "evUrlShortenerCannotResolveOffline": "Offline checks cannot see what final address a shortened link redirects to.",
+  "evRegistryEntryStaleCaution": "Reference data for \"{organization}\" was last verified {ageDays} days ago. Please check whether an app update is available.",
+  "@evRegistryEntryStaleCaution": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      },
+      "ageDays": {
+        "type": "String"
+      }
+    }
+  },
+  "evRegistryEntryStaleCautionFallback": "Reference data for a listed organization is older than the freshness threshold. Please check whether an app update is available.",
+  "evPartialAnalysisTruncated": "The text exceeded the {maxChars}-character limit. Only the first portion of the message was checked.",
+  "@evPartialAnalysisTruncated": {
+    "placeholders": {
+      "maxChars": {
+        "type": "String"
+      }
+    }
+  },
+  "evPartialAnalysisTruncatedFallback": "The text exceeded the maximum character limit. Only the first portion of the message was checked.",
+  "evPartialAnalysisUrlCap": "The message contained more than {maxUrls} links. Only the first {maxUrls} links were checked.",
+  "@evPartialAnalysisUrlCap": {
+    "placeholders": {
+      "maxUrls": {
+        "type": "String"
+      }
+    }
+  },
+  "evPartialAnalysisUrlCapFallback": "The message contained too many links. Only the first links were checked.",
+  "evInputEmptyOrUnsupported": "No readable text was provided to check.",
+  "evInputUnsupportedBinaryOrControl": "The input contains unreadable characters that cannot be reliably checked offline.",
+  "evInputUnsupportedLanguage": "The text appears to use a language or alphabet outside supported coverage (Greek, Greeklish, English).",
+  "evInputTooShortOrAmbiguous": "The text is too short for a reliable offline check. If the message is unexpected, verify independently.",
+  "evAnalysisTimedOutPartial": "The check exceeded its time limit and stopped before completion.",
+  "evAnalysisCancelledPartial": "The check was cancelled before completion.",
+  "evEngineInternalErrorFallback": "An internal problem occurred during the check. Analysis did not complete — do not assume the message is safe.",
+  "evAssetIntegrityError": "Bundled offline rules or reference data failed verification. The check could not run — please update or reinstall the app.",
+  "analysisNotImplementedNotice": "Analysis is not available in this foundation build.",
+  "evUnknownKeySafeFallback": "A point requiring caution was noted during the offline check. Please verify independently through official channels.",
+  "legalHubTitle": "Information, Limitations & Legal",
+  "legalHubIntro": "All documents below are available completely offline on your device, with no external links or web browser.",
+  "legalDocLimitationsTitle": "Detection Limitations",
+  "legalDocLimitationsSubtitle": "Offline technical boundaries, blind spots, and possible false results",
+  "legalDocDisclaimerTitle": "User Disclaimer",
+  "legalDocDisclaimerSubtitle": "The first-launch notice and the notices shown on results",
+  "legalDocTermsTitle": "Terms of Use",
+  "legalDocTermsSubtitle": "Nature of the app, permitted personal use, and non-affiliation notice",
+  "legalDocPrivacyTitle": "Privacy Policy",
+  "legalDocPrivacySubtitle": "On-device processing, what is stored and limits outside the app",
+  "legalDocLiabilityTitle": "Limitation of Liability",
+  "legalDocLiabilitySubtitle": "Limits of liability and warranties, independent verification, and availability of the app.",
+  "legalDocLicensesTitle": "Licences & Notices",
+  "legalDocLicensesSubtitle": "Code licence, name, component versions and third-party data",
+  "legalViewThirdPartyLicensesButton": "View third-party licences",
+  "legalDocSecurityTitle": "Reporting Security Issues",
+  "legalDocSecuritySubtitle": "How to report a security issue privately, using synthetic examples only",
+  "senderFieldLabel": "Sender email address (optional)",
+  "senderFieldHelper": "Copy the full address, not just the name.",
+  "senderIncompleteTitle": "Sender check incomplete",
+  "senderIncompleteHighRiskBody": "The sender check did not finish, and strong warning signs of potential fraud were already found.",
+  "senderOnlyCautionImmediateWarning": "Some details of the sender need attention or cannot be verified offline. Verify independently before acting.",
+  "senderOnlyHighRiskNextStep1": "Do not tap links or open attachments in the email, and do not reply to it.",
+  "senderOnlyHighRiskNextStep2": "Never send or share one-time codes (OTP), PINs, passwords, or card details in response to an email.",
+  "senderOnlyHighRiskNextStep3": "If the email mentions a bank or service, open its official app or website yourself, or call an official number you look up yourself.",
+  "senderOnlyHighRiskNextStep4": "If unsure, ask a trusted person or delete the email.",
+  "senderOnlyCautionNextStep1": "Pause before tapping any link in the email or replying.",
+  "senderOnlyCautionNextStep2": "Check whether the email is genuine by opening the official app or website yourself or calling an independently verified official number.",
+  "senderOnlyCautionNextStep3": "Never send or share one-time codes (OTP), PINs, or passwords in response to an email, even if the sender appears familiar.",
+  "observedSectionHeadingNeutral": "What was observed",
+  "evSenderUnlisted": "This address is not in the reference list. That alone does not mean fraud.",
+  "evSenderWebsiteOnly": "The domain matches a listed website of \"{organization}\". This does not prove it sent the email.",
+  "@evSenderWebsiteOnly": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evSenderWebsiteOnlyFallback": "The domain matches a listed website of an organization. This does not prove it sent the email.",
+  "evSenderDocumentedDomain": "\"{organization}\" publishes email addresses at this domain. A sender can be forged.",
+  "@evSenderDocumentedDomain": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evSenderDocumentedDomainFallback": "A listed organization publishes email addresses at this domain. A sender can be forged.",
+  "evSenderClaimMismatch": "\"{organization}\" is mentioned, but the address does not match its known domains.",
+  "@evSenderClaimMismatch": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evSenderClaimMismatchFallback": "A listed organization is mentioned, but the address does not match its known domains.",
+  "evSenderLookAlike": "The sender's domain resembles that of \"{organization}\", but is different.",
+  "@evSenderLookAlike": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evSenderLookAlikeFallback": "The sender's domain resembles that of a listed organization, but is different.",
+  "evSenderCompoundSameOrganization": "High-risk combination: the sender's domain resembles that of \"{organization}\", the organization the sender appears to be, but is different.",
+  "@evSenderCompoundSameOrganization": {
+    "placeholders": {
+      "organization": {
+        "type": "String"
+      }
+    }
+  },
+  "evSenderCompoundSameOrganizationFallback": "High-risk combination: the sender's domain resembles that of the organization the sender appears to be, but is different.",
+  "evSenderCompoundMessageSignals": "High-risk combination: a sender domain resembling a listed organization appears together with pressure, payment, code or remote-access wording in the text.",
+  "evSenderConflictingName": "The sender's name contains a different email address.",
+  "evSenderUnreadable": "The address could not be checked reliably.",
+  "evSenderReferenceUnavailable": "Sender reference data is unavailable. The sender check is incomplete.",
+  "evSenderReferenceStale": "The reference information for this sender domain is out of date, so it is not treated as documented.",
+  "evSenderCheckIncomplete": "The sender check did not finish. Do not assume the sender is safe.",
+  "evSenderForgeryDisclosure": "A displayed address can be forged. This check does not confirm who sent the email.",
+  "evSenderHiddenChars": "The sender's domain contains invisible special characters that can change how it looks on screen.",
+  "evSenderMixedScript": "The sender's domain mixes look-alike letters from different alphabets (such as Greek, Latin, or Cyrillic).",
+  "evSenderUnusualSeparator": "The sender's domain contains special symbols that look like dots instead of standard punctuation.",
+  "evSenderGenericWarning": "The sender's domain shows warning signs. Verify independently before acting.",
+  "messageFieldVisibleLabel": "Message or link",
+  "senderFieldVisibleLabel": "Sender email",
+  "senderFieldOptionalQualifier": "Optional",
+  "infoButtonLabel": "Info",
+  "hideKeyboardButtonLabel": "Hide",
+  "hideKeyboardSemanticsLabel": "Hide keyboard",
+  "pastePendingNotice": "Waiting to paste…",
+  "resultScopeSemanticsLabel": "Scope and completion",
+  "resultScopeMessage": "Check scope: message or link",
+  "resultScopeSender": "Check scope: sender email address",
+  "resultScopeBoth": "Check scope: message and sender email address"
+}

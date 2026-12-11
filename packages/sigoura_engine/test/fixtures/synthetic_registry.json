@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "1.1.0",
+  "registryVersion": "0.1.0-synthetic-test-fixture",
+  "country": "GR-SYNTH",
+  "generatedAt": "2026-11-25",
+  "disclaimer": "100% synthetic test fixture for Phase 1B engine validation only. Not a production registry.",
+  "entries": [
+    {
+      "id": "synth-gov-portal",
+      "category": "government",
+      "displayNameEl": "Συνθετική Πύλη Δημοσίου (synthgov.gr)",
+      "displayNameEn": "Synthetic Public Portal (synthgov.gr)",
+      "exactHosts": ["synthgov.gr", "www.synthgov.gr"],
+      "authorizedSubdomainSuffixes": ["synthgov.gr"],
+      "protectedBrandTokens": ["synthgov", "synthgov.gr", "συνθετικη πυλη"],
+      "verifiedAt": "2026-11-01",
+      "verificationSources": [
+        {
+          "title": "Synthetic Phase 1B Primary Source Fixture",
+          "url": "https://www.synthgov.gr",
+          "verifiedAt": "2026-11-01",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synth-exact-bank",
+      "category": "banking",
+      "displayNameEl": "Συνθετική Τράπεζα (hellasbank.gr)",
+      "displayNameEn": "Synthetic Bank (hellasbank.gr)",
+      "exactHosts": ["hellasbank.gr", "www.hellasbank.gr", "ebanking.hellasbank.gr"],
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": ["hellasbank", "συνθετικη τραπεζα"],
+      "verifiedAt": "2026-11-10",
+      "verificationSources": [
+        {
+          "title": "Synthetic Bank Fixture Source",
+          "url": "https://www.hellasbank.gr",
+          "verifiedAt": "2026-11-10",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synth-short-brand",
+      "category": "courier",
+      "displayNameEl": "Συνθετική Εταιρεία (abx.gr)",
+      "displayNameEn": "Synthetic Short Brand (abx.gr)",
+      "exactHosts": ["abx.gr", "www.abx.gr"],
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": ["abx courier"],
+      "verifiedAt": "2026-11-15",
+      "verificationSources": [
+        {
+          "title": "Synthetic Short Brand Fixture Source",
+          "url": "https://www.abx.gr",
+          "verifiedAt": "2026-11-15",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synth-stale-utility",
+      "category": "utility",
+      "displayNameEl": "Συνθετικός Πάροχος (oldutility.gr)",
+      "displayNameEn": "Synthetic Stale Utility (oldutility.gr)",
+      "exactHosts": ["oldutility.gr", "www.oldutility.gr"],
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": ["oldutility"],
+      "verifiedAt": "2025-01-15",
+      "verificationSources": [
+        {
+          "title": "Synthetic Stale Fixture Source",
+          "url": "https://www.oldutility.gr",
+          "verifiedAt": "2025-01-15",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    }
+  ]
+}

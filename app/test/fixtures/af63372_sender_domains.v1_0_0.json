@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "1.0.0",
+  "registryVersion": "1.1.0",
+  "generatedAt": "2026-12-02",
+  "entries": [
+    {
+      "organizationId": "bank-of-greece",
+      "emailDomains": [
+        {
+          "domain": "bankofgreece.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Φόρμα Επικοινωνίας | Τράπεζα της Ελλάδος",
+              "url": "https://www.bankofgreece.gr/xristika/forma-epikoinwnias",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "e-efka",
+      "emailDomains": [
+        {
+          "domain": "efka.gov.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Γραφείο Υπευθύνου Προστασίας Δεδομένων (DPO) | e-ΕΦΚΑ",
+              "url": "https://www.e-efka.gov.gr/el/yperesies-e-ephka/epikoinonia-dioikisi-efka-kentrikes-ipiresies/grapheio-ypeythynoy-prostasias-dedomenon-dpo",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "eurobank",
+      "emailDomains": [
+        {
+          "domain": "eurobank.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Επικοινωνία | Eurobank",
+              "url": "https://www.eurobank.gr/el/tilefona-epikoinonias",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "national-bank-of-greece",
+      "emailDomains": [
+        {
+          "domain": "nbg.gr",
+          "evidence": "stated_sender",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Όλα όσα χρειάζεστε για την ασφάλεια των συναλλαγών σας",
+              "url": "https://www.nbg.gr/el/footer/ola-osa-xreiazeste-gia-tin-asfaleia-twn-sunallagwn-sas",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "piraeus-bank",
+      "emailDomains": [
+        {
+          "domain": "piraeusbank.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Τρόποι Επικοινωνίας | Τράπεζα Πειραιώς",
+              "url": "https://www.piraeusbank.gr/el/support/tropoi-epikoinwnias",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

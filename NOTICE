@@ -3,12 +3,13 @@ Copyright 2026 Michael Ntamoulakis
 Publisher and author: Michael Ntamoulakis
 
 This file records licensing boundaries and attributions for the material in
-this repository. It is a staging version: the application and engine source
-code, and its third-party notices, will be added with the source export.
+this repository: the application and engine source code, the reference data,
+the documentation and the presentation material.
 
 1. Project code and authored detection ruleset
-   Apache License 2.0 (see LICENSE). No source code is included in this
-   repository yet.
+   Apache License 2.0 (see LICENSE): the source code in app/ and
+   packages/sigoura_engine/ and the detection ruleset, except the
+   third-party material and the reference data listed in items 5 and 6.
 
 2. Public technical documentation
    Creative Commons Attribution 4.0 International (CC BY 4.0), as described
@@ -16,26 +17,91 @@ code, and its third-party notices, will be added with the source export.
    Attribution: "Sigoura documentation by Michael Ntamoulakis, licensed
    under CC BY 4.0."
 
-3. The Making of Sigoura (docs/MAKING_OF.md, docs/MAKING_OF.el.md)
+3. The Making of Sigoura (docs/MAKING_OF.md, docs/MAKING_OF.en.md)
    Copyright 2026 Michael Ntamoulakis. All rights reserved. Not licensed
    under Apache 2.0 or CC BY 4.0.
 
 4. Names, brand identity and media (media/)
    The names "Sigoura" and "Σίγουρα;", the logo, wordmark, app icon,
    screenshots and promotional media are not licensed under Apache 2.0 or
-   CC BY 4.0. See BRANDING.md. No trademark registration is claimed.
-   Promotional media may contain third-party components (for example
-   typefaces and music) that remain subject to their own terms.
+   CC BY 4.0. See BRANDING.md (Greek) or BRANDING.en.md (English). No
+   trademark registration is claimed.
+   Some of these files include third-party elements that remain subject to
+   their own terms: the promotional video contains music and rendered
+   typefaces, and the app screenshots show icons from the Material Icons
+   font by Google, licensed under the Creative Commons Attribution 4.0
+   International licence (https://creativecommons.org/licenses/by/4.0/).
 
 5. Reference datasets
-   The organization (registry) and sender reference datasets are not
-   covered by Apache 2.0 or CC BY 4.0. Redistribution terms have not yet
-   been established (NOASSERTION). No dataset is included in this
-   repository.
+   The project's compilation of the organization (registry) and sender
+   reference data, including earlier versions and test fixtures derived from
+   them: compilation © 2026 Michael Ntamoulakis, licensed under the Creative
+   Commons Attribution 4.0 International licence (CC BY 4.0,
+   https://creativecommons.org/licenses/by/4.0/). The licence covers only the
+   project's own selection, arrangement and descriptions. It grants no rights
+   in third-party names, trade marks, domain names or source pages, which
+   remain with their holders. The Apache License 2.0 does not apply to the
+   datasets.
+   Locations: app/assets/engine/gr_trusted_domains.v1.json (organization
+   reference list 1.3.0), app/assets/sender/gr_sender_domains.v1.json
+   (sender reference data 1.1.0), and the registry and sender fixtures in
+   app/test/fixtures/ and packages/sigoura_engine/test/fixtures/.
 
-6. Third-party material
-   Third-party software and data keep their own licences. Their notices
-   will be added together with the source export.
+6. Third-party software and data
+   Third-party software and data keep their own licences. Exact versions,
+   upstream URLs, retrieval dates and SHA-256 hashes are recorded in
+   packages/sigoura_engine/data/DATASETS_MANIFEST.json. Full licence texts
+   that are not included with the files themselves are in the LICENSES/
+   folder.
+
+   1. Public Suffix List (PSL)
+      Source: https://publicsuffix.org/list/public_suffix_list.dat
+      License: Mozilla Public License, Version 2.0 (MPL-2.0)
+      Location: packages/sigoura_engine/data/psl/public_suffix_list.dat and
+                app/assets/engine/public_suffix_list.dat (identical, unmodified)
+      Snapshot: VERSION 2026-11-25_10-02-46_UTC,
+                COMMIT 8727c5c7a529cca5c232adc45acc7b7e26742b57
+      The unmodified Public Suffix List data file, with its MPL-2.0 header,
+      remains governed by MPL-2.0.
+      Full license text: https://www.mozilla.org/en-US/MPL/2.0/
+
+   2. Unicode Security Mechanisms Data (UTS #39 confusables.txt — Unicode 18.0.0)
+      Source: https://www.unicode.org/Public/security/latest/confusables.txt
+      Copyright: © 1991-2026 Unicode, Inc.
+      License: Unicode License v3 (Unicode-3.0), see LICENSES/Unicode-3.0.txt
+      Location: packages/sigoura_engine/data/unicode/confusables_latin_greek_cyrillic.tsv
+                and app/assets/engine/confusables_latin_greek_cyrillic.tsv
+
+   3. Web Platform Tests (WPT) WHATWG URL Conformance Subset (Test Vectors Only)
+      Source: https://github.com/web-platform-tests/wpt (url/resources/urltestdata.json)
+      Copyright: © web-platform-tests contributors
+      License: BSD 3-Clause License (BSD-3-Clause),
+               see LICENSES/BSD-3-Clause-web-platform-tests.md
+      Location: packages/sigoura_engine/test/conformance/vectors/whatwg_url_subset.json
+
+   4. Dart & Flutter Packages (shipped in the App)
+      - Flutter SDK and engine, flutter_localizations, Dart SDK: BSD-3-Clause,
+        together with the licences of the third-party components they include
+        (reproduced in full in the build-generated NOTICES file).
+      - intl, characters, collection, meta, path: BSD-3-Clause
+      - vector_math: BSD-3-Clause; includes code under the zlib licence
+      - material_color_utilities, clock: Apache License 2.0
+      - punycoder: MIT License
+      - unorm_dart: MIT License
+      - Material Icons font (MaterialIcons-Regular.otf, supplied with the Flutter
+        SDK): Creative Commons Attribution 4.0 International (CC-BY-4.0)
+      Inside the App, the full licence text of every package listed above (from
+      each package's own LICENSE file) and the notices for items 1, 2 and the
+      Material Icons font are shown offline on the third-party licence page
+      reached from "Licences & Notices".
+
+   5. Engine Conformance Test Vectors (Test Data Only; Not Shipped in the App)
+      - Public Suffix List tests (test_psl.txt): CC0-1.0
+        Location: packages/sigoura_engine/test/conformance/vectors/test_psl.txt
+      - UTS #46 IdnaTestV2 subset (Unicode 18.0.0): Unicode License v3
+        (Unicode-3.0), © 1991-2026 Unicode, Inc., see LICENSES/Unicode-3.0.txt
+        Location: packages/sigoura_engine/test/conformance/vectors/idna_test_v2_subset.txt
+      (The WHATWG URL subset is listed in item 3.)
 
 Sigoura is independent. It is not affiliated with or endorsed by the
 organizations whose addresses appear in its reference data.

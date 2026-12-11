@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetVersion": "1.1.0",
+  "registryVersion": "1.3.0",
+  "generatedAt": "2026-12-07",
+  "entries": [
+    {
+      "organizationId": "aegean-airlines",
+      "emailDomains": [
+        {
+          "domain": "aegeanair.com",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "AEGEAN Group privacy notice publishes DPO/privacy addresses",
+              "url": "https://en.aegeanair.com/privacy-notice/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            },
+            {
+              "title": "AEGEAN imprint publishes a general organizational contact on aegeanair.com",
+              "url": "https://en.aegeanair.com/imprint/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "aegean-motorway",
+      "emailDomains": [
+        {
+          "domain": "aegeanmotorway.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "Aegean Motorway home page publishes its customer-care address",
+              "url": "https://www.aegeanmotorway.gr/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "athens-airport",
+      "emailDomains": [
+        {
+          "domain": "aia.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "AIA 2025 annual financial report publishes an aia.gr contact address",
+              "url": "https://media.aia.gr/assets/aiaportal/media/root/investors/financial%20information/financial%20reports/2025/2025annualfinancialreport_gr_1.pdf",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "bank-of-greece",
+      "emailDomains": [
+        {
+          "domain": "bankofgreece.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Φόρμα Επικοινωνίας | Τράπεζα της Ελλάδος",
+              "url": "https://www.bankofgreece.gr/xristika/forma-epikoinwnias",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "bank-of-thessaly",
+      "emailDomains": [
+        {
+          "domain": "bankofthessaly.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "Bank of Thessaly home page publishes its contact address",
+              "url": "https://www.bankofthessaly.gr/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "e-efka",
+      "emailDomains": [
+        {
+          "domain": "efka.gov.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Γραφείο Υπευθύνου Προστασίας Δεδομένων (DPO) | e-ΕΦΚΑ",
+              "url": "https://www.e-efka.gov.gr/el/yperesies-e-ephka/epikoinonia-dioikisi-efka-kentrikes-ipiresies/grapheio-ypeythynoy-prostasias-dedomenon-dpo",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "efood",
+      "emailDomains": [
+        {
+          "domain": "e-food.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "efood terms of use (April 2026) publish an e-food.gr enquiries address",
+              "url": "https://www.e-food.gr/site-assets/documents/efood/efood-terms-of-use-el-april-2026.pdf",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "eurobank",
+      "emailDomains": [
+        {
+          "domain": "eurobank.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Επικοινωνία | Eurobank",
+              "url": "https://www.eurobank.gr/el/tilefona-epikoinonias",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "fysiko-aerio",
+      "emailDomains": [
+        {
+          "domain": "fysikoaerioellados.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "Fysiko Aerio support page publishes a customer-service address",
+              "url": "https://fysikoaerioellados.gr/el/support/aitima-parapompis-pros-diaheiristi-ilektriko-reyma",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "idika",
+      "emailDomains": [
+        {
+          "domain": "idika.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "IDIKA home page publishes its DPO address",
+              "url": "https://www.idika.gr/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            },
+            {
+              "title": "IDIKA (now ΗΔΥΚΑ Μ.Α.Ε.) contact page publishes its help desk on idika.gr",
+              "url": "https://www.idika.gr/epikoinonia-me-tin-idika-ae/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "national-bank-of-greece",
+      "emailDomains": [
+        {
+          "domain": "nbg.gr",
+          "evidence": "stated_sender",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Όλα όσα χρειάζεστε για την ασφάλεια των συναλλαγών σας",
+              "url": "https://www.nbg.gr/el/footer/ola-osa-xreiazeste-gia-tin-asfaleia-twn-sunallagwn-sas",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "piraeus-bank",
+      "emailDomains": [
+        {
+          "domain": "piraeusbank.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-02",
+          "sources": [
+            {
+              "title": "Τρόποι Επικοινωνίας | Τράπεζα Πειραιώς",
+              "url": "https://www.piraeusbank.gr/el/support/tropoi-epikoinwnias",
+              "verifiedAt": "2026-12-02",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "wolt",
+      "emailDomains": [
+        {
+          "domain": "wolt.com",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "Wolt Greek terms publish the support address",
+              "url": "https://explore.wolt.com/el/grc/terms",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organizationId": "xe",
+      "emailDomains": [
+        {
+          "domain": "xe.gr",
+          "evidence": "published_contact",
+          "verifiedAt": "2026-12-07",
+          "sources": [
+            {
+              "title": "XE support publishes its help address",
+              "url": "https://support.xe.gr/en/article/contact-us-taxx9w/",
+              "verifiedAt": "2026-12-07",
+              "sourceType": "primary_official"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

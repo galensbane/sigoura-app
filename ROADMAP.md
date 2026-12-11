@@ -1,89 +1,91 @@
-# Sigoura — Product Roadmap
+# Σίγουρα; — Πορεία εξέλιξης του προϊόντος
 
-**[English](ROADMAP.md) | [Ελληνικά](ROADMAP.el.md)**
+**Ελληνικά** &nbsp;|&nbsp; [English](ROADMAP.en.md)
 
-> **A focused first release. A responsible path forward.**
+> **Μια εστιασμένη πρώτη έκδοση. Μια υπεύθυνη πορεία εξέλιξης.**
 >
-> Before you tap, check.
+> Πριν πατήσεις, έλεγξε.
 
-## Our direction
+## Η κατεύθυνσή μας
 
-Sigoura (Σίγουρα;) is a free, non-commercial mobile scam-awareness assistant designed to help people recognize warning signs before acting on suspicious messages, emails and links.
+Το Σίγουρα; (Sigoura) είναι μια δωρεάν, μη εμπορική εφαρμογή που βοηθά τους ανθρώπους να αναγνωρίζουν προειδοποιητικά σημάδια πιθανής ηλεκτρονικής απάτης πριν ενεργήσουν βάσει ύποπτων μηνυμάτων, email και συνδέσμων.
 
-The roadmap reflects a commitment to building a useful, accessible and maintainable product rather than accumulating features. Privacy, clarity and responsible risk communication guide its evolution.
+Η πορεία εξέλιξής του βασίζεται στη δέσμευση για ένα χρήσιμο, προσβάσιμο και συντηρήσιμο προϊόν, αντί για τη διαρκή προσθήκη λειτουργιών. Η ιδιωτικότητα, η σαφήνεια και η υπεύθυνη επικοινωνία του κινδύνου καθορίζουν την εξέλιξή του.
 
-This document describes product direction, not a delivery schedule. Version 1 is under development and validation; availability depends on the applicable release requirements being met. Future capabilities are candidates, not commitments.
+Το παρόν έγγραφο περιγράφει την κατεύθυνση του προϊόντος, όχι ένα χρονοδιάγραμμα παράδοσης. Οι μελλοντικές δυνατότητες αποτελούν υποψήφιες κατευθύνσεις και όχι δεσμεύσεις.
 
-## Version 1 — The Foundation
+## Έκδοση 1 — Η βάση του προϊόντος
 
-**Offline. Private. Accessible.**
+**Χωρίς σύνδεση. Με σεβασμό στην ιδιωτικότητα. Προσβάσιμο.**
 
-The first version focuses on a simple everyday workflow: copy suspicious content, paste it into Sigoura, review the warning signs and consider the suggested next steps.
+Η πρώτη έκδοση επικεντρώνεται σε μια απλή καθημερινή διαδικασία: αντιγράφουμε το ύποπτο περιεχόμενο, το επικολλάμε στο Σίγουρα;, εξετάζουμε τις προειδοποιητικές ενδείξεις και λαμβάνουμε υπόψη τις προτεινόμενες επόμενες ενέργειες.
 
-### Core capabilities
+### Βασικές δυνατότητες
 
-- Manual entry and user-initiated paste of messages and links.
-- Optional email sender address assessment, independently or together with the message.
-- On-device analysis of known warning signs using defined rules, with emphasis on suspicious links, domain impersonation and relevant message context.
-- Local, versioned reference data listing documented addresses of organizations commonly encountered by people in Greece, and the email domains some of them publish, with primary-source references.
-- Scoped analysis of Greek, Greeklish and English text.
-- Clear risk classifications and practical, plain-language guidance.
-- Greek-first interface with English localization, system-adaptive light and dark themes, and a design that supports large text and screen readers.
+- Χειροκίνητη εισαγωγή και επικόλληση μηνυμάτων και συνδέσμων με πρωτοβουλία του χρήστη.
+- Προαιρετικός έλεγχος διεύθυνσης αποστολέα email, ανεξάρτητα ή σε συνδυασμό με το μήνυμα.
+- Ανάλυση γνωστών προειδοποιητικών ενδείξεων στη συσκευή, βάσει καθορισμένων κανόνων, με έμφαση στους ύποπτους συνδέσμους, τις παραπλανητικές διευθύνσεις και το σχετικό περιεχόμενο του μηνύματος.
+- Τοπικά δεδομένα αναφοράς με αριθμό έκδοσης, με τεκμηριωμένες διευθύνσεις φορέων που συναντούν συχνά οι άνθρωποι στην Ελλάδα και τα email domains που δημοσιεύουν ορισμένοι από αυτούς, με παραπομπές σε πρωτογενείς πηγές.
+- Ανάλυση συγκεκριμένων γλωσσικών μοτίβων στα Ελληνικά, τα Greeklish και τα Αγγλικά.
+- Σαφείς διαβαθμίσεις κινδύνου και πρακτική καθοδήγηση σε απλή γλώσσα.
+- Ελληνικό περιβάλλον με αγγλική έκδοση, φωτεινό και σκοτεινό θέμα σύμφωνα με τις ρυθμίσεις της συσκευής και σχεδιασμό για μεγάλο κείμενο και για χρήση με αναγνώστες οθόνης (η λειτουργία με αναγνώστες οθόνης δεν έχει ακόμη επαληθευτεί πλήρως).
 
-### Deliberate design choices
+### Συνειδητές σχεδιαστικές επιλογές
 
-Version 1 does not require a backend, runtime AI, accounts or an internet connection for analysis. Submitted content is not intentionally stored or transmitted by Sigoura. The application does not open or visit submitted links.
+Η πρώτη έκδοση δεν απαιτεί backend υποδομή, τεχνητή νοημοσύνη κατά τη λειτουργία, λογαριασμούς ή σύνδεση στο διαδίκτυο για την ανάλυση. Το περιεχόμενο που υποβάλλεται δεν αποθηκεύεται ούτε μεταδίδεται σκόπιμα από το Σίγουρα;. Η εφαρμογή δεν ανοίγει ούτε επισκέπτεται τους συνδέσμους που υποβάλλονται για έλεγχο.
 
-The absence of detected indicators does not establish safety. A documented email domain does not authenticate a sender, establish that a mailbox exists or prove authorization to send email. Recognizing an official address does not prove that a message is genuine, and unknown domains are not, by themselves, evidence of fraud. Sigoura looks for known signs of scams and impersonation; it does not check every website on the internet, judge website content or fact-check news. It is designed for Greek, Greeklish and English, and text in other languages may not produce a warning. Offline analysis has limited coverage and may produce false positives and false negatives.
+Η απουσία ενδείξεων δεν επιβεβαιώνει την ασφάλεια. Ένα τεκμηριωμένο email domain δεν πιστοποιεί την αυθεντικότητα του αποστολέα, την ύπαρξη ενός γραμματοκιβωτίου ή την εξουσιοδότηση αποστολής email. Η αναγνώριση μιας επίσημης διεύθυνσης δεν αποδεικνύει ότι ένα μήνυμα είναι γνήσιο και ένα άγνωστο domain δεν αποτελεί από μόνο του ένδειξη απάτης. Το Σίγουρα; αναζητά γνωστές ενδείξεις απάτης και πλαστοπροσωπίας· δεν ελέγχει όλες τις ιστοσελίδες του διαδικτύου, δεν αξιολογεί το περιεχόμενό τους και δεν ελέγχει την εγκυρότητα ειδήσεων. Έχει σχεδιαστεί για Ελληνικά, Greeklish και Αγγλικά και κείμενα σε άλλες γλώσσες μπορεί να μην εμφανίσουν προειδοποίηση. Η ανάλυση χωρίς σύνδεση έχει περιορισμένη κάλυψη και μπορεί να δώσει ψευδώς θετικά ή ψευδώς αρνητικά αποτελέσματα.
 
-### Platform availability
+### Διαθεσιμότητα ανά πλατφόρμα
 
-| Platform | Release direction | Minimum OS target |
+| Πλατφόρμα | Σειρά διάθεσης | Ελάχιστη έκδοση λειτουργικού-στόχος |
 | --- | --- | --- |
-| iOS | First public mobile release, subject to validation and approval | iOS 16 |
-| Android | Follows iOS publication, subject to its own validation and approval | Android 8 (API 26) |
+| iOS | Πρώτη δημόσια έκδοση, για iPhone, με αρχική διάθεση στην Ελλάδα, μετά την απαιτούμενη επικύρωση και έγκριση | iOS 16 |
+| Android | Ακολουθεί τη δημοσίευση στο iOS, μετά τη δική του επικύρωση και έγκριση | Android 8 (API 26) |
 
-Both platforms require appropriate physical-device, privacy, security, accessibility, licensing, legal and store-compliance checks. The planned order does not imply a release date or that either platform has already passed these requirements.
+Και οι δύο πλατφόρμες απαιτούν κατάλληλους ελέγχους σε πραγματικές συσκευές, καθώς και ελέγχους ιδιωτικότητας, ασφάλειας, προσβασιμότητας, αδειοδότησης, νομικής συμμόρφωσης και απαιτήσεων των καταστημάτων εφαρμογών. Η σειρά διάθεσης δεν αποτελεί δέσμευση ημερομηνίας ούτε σημαίνει ότι οι απαιτήσεις αυτές έχουν ήδη εκπληρωθεί.
 
-## Continuous Improvement — A Sustainable Product
+## Συνεχής βελτίωση — Ένα βιώσιμο προϊόν
 
-The first release is a foundation to maintain, not a finished product to abandon.
+Η πρώτη έκδοση αποτελεί μια βάση που χρειάζεται συντήρηση, όχι ένα προϊόν που εγκαταλείπεται μετά τη δημοσίευση.
 
-Ongoing priorities include maintaining the accuracy and freshness of local reference datasets, addressing confirmed defects, protecting existing behaviour against regressions, improving clarity and accessibility, and maintaining platform compatibility.
+Στις διαρκείς προτεραιότητες περιλαμβάνονται η ακρίβεια και η επικαιρότητα των τοπικών δεδομένων αναφοράς, η διόρθωση επιβεβαιωμένων προβλημάτων, η προστασία από νέες δυσλειτουργίες σε ήδη υπάρχουσες δυνατότητες, η βελτίωση της σαφήνειας και της προσβασιμότητας και η διατήρηση της συμβατότητας με τις πλατφόρμες.
 
-Changes will be evaluated against their practical benefit, reliability, privacy impact and maintenance cost. Feedback can inform priorities without requiring the collection of message content or the introduction of telemetry.
+Οι αλλαγές θα αξιολογούνται με βάση το πρακτικό όφελος, την αξιοπιστία, τις επιπτώσεις στην ιδιωτικότητα και το κόστος συντήρησης. Τα σχόλια των χρηστών μπορούν να καθοδηγούν τις προτεραιότητες, χωρίς να απαιτείται συλλογή του περιεχομένου των μηνυμάτων τους ή εισαγωγή τηλεμετρίας.
 
-## Version 2 — Beyond the Foundation
+## Έκδοση 2 — Πέρα από τη βάση
 
-**Potential capabilities, not promised features.**
+**Πιθανές δυνατότητες, όχι υποσχέσεις.**
 
-Some capabilities were deliberately excluded from Version 1 because they require further engineering, validation and, where applicable, legal and privacy assessment.
+Ορισμένες δυνατότητες αποκλείστηκαν συνειδητά από την πρώτη έκδοση, επειδή απαιτούν πρόσθετη ανάπτυξη, επικύρωση και, όπου χρειάζεται, νομική αξιολόγηση και αξιολόγηση ιδιωτικότητας.
 
-| Candidate | Potential user benefit | Why it was deferred |
+| Υποψήφια δυνατότητα | Πιθανό όφελος για τον χρήστη | Γιατί μετατέθηκε |
 | --- | --- | --- |
-| Android system sharing | Send selected content to Sigoura directly from compatible apps. | Native integration, untrusted input handling and lifecycle validation. |
-| iOS Share Extension | Check selected content without manually copying and pasting it into the main app. | Extension lifecycle and resource constraints, privacy boundaries and device validation. |
-| Full email header analysis | Provide more context about a suspicious email. | Reliable parsing and interpretation of complex, potentially incomplete or untrusted header data. |
-| EML and MIME/HTML processing | Support additional email formats and structured message content. | Safe processing of untrusted data, greater parsing complexity and resource requirements. |
-| SPF, DKIM and DMARC assessment | Help explain available email authentication evidence. | Reliable interpretation and verification may require evidence or network access that is unavailable offline. |
-| Optional online domain intelligence | Offer additional information that offline reference datasets cannot provide. | External dependencies, data freshness, privacy, security, legal obligations and ongoing operating costs. |
+| Διαμοιρασμός στο Android | Απευθείας αποστολή επιλεγμένου περιεχομένου στο Σίγουρα; από συμβατές εφαρμογές. | Ενσωμάτωση με την πλατφόρμα, διαχείριση μη έμπιστου περιεχομένου και επικύρωση του κύκλου ζωής. |
+| iOS Share Extension | Έλεγχος επιλεγμένου περιεχομένου χωρίς χειροκίνητη αντιγραφή και επικόλληση στην κύρια εφαρμογή. | Περιορισμοί πόρων και κύκλου ζωής της επέκτασης, όρια ιδιωτικότητας και επικύρωση σε συσκευές. |
+| Ανάλυση πλήρων email headers | Πρόσθετο πλαίσιο για την αξιολόγηση ενός ύποπτου email. | Αξιόπιστη επεξεργασία και ερμηνεία σύνθετων, ενδεχομένως ελλιπών ή μη έμπιστων δεδομένων. |
+| Επεξεργασία EML και MIME/HTML | Υποστήριξη πρόσθετων μορφών email και δομημένου περιεχομένου. | Ασφαλής επεξεργασία μη έμπιστων δεδομένων, αυξημένη πολυπλοκότητα και απαιτήσεις πόρων. |
+| Αξιολόγηση SPF, DKIM και DMARC | Επεξήγηση των διαθέσιμων στοιχείων πιστοποίησης email. | Η αξιόπιστη ερμηνεία και επαλήθευση μπορεί να απαιτεί στοιχεία ή πρόσβαση στο δίκτυο που δεν είναι διαθέσιμα offline. |
+| Προαιρετικές διαδικτυακές πληροφορίες για domains | Πρόσθετες πληροφορίες που δεν μπορούν να παρέχουν τα τοπικά δεδομένα αναφοράς. | Εξωτερικές εξαρτήσεις, επικαιρότητα δεδομένων, ιδιωτικότητα, ασφάλεια, νομικές υποχρεώσεις και διαρκές κόστος λειτουργίας. |
 
-System sharing is deferred, not implemented in Version 1 or established as production-ready. No future feature should be understood as already validated or available.
+Ο διαμοιρασμός περιεχομένου μετατίθεται για μελλοντική εξέταση. Δεν υλοποιείται στην πρώτη έκδοση και δεν έχει επικυρωθεί ως έτοιμος για παραγωγική χρήση. Καμία μελλοντική δυνατότητα δεν πρέπει να θεωρείται ήδη επικυρωμένη ή διαθέσιμη.
 
-Optional online intelligence, if pursued, would require a separately assessed, explicitly opt-in design with transparent data handling. It would not be a silent background service or a feature of Version 1.
+Εάν εξεταστεί η αξιοποίηση προαιρετικών διαδικτυακών πληροφοριών, θα απαιτηθεί ξεχωριστή αξιολόγηση και σχεδιασμός με ρητή επιλογή ενεργοποίησης από τον χρήστη και διαφανή διαχείριση των δεδομένων. Δεν θα αποτελεί αθέατη υπηρεσία παρασκηνίου ούτε δυνατότητα της πρώτης έκδοσης.
 
-## How future capabilities will be selected
+## Πώς θα επιλεγούν οι μελλοντικές δυνατότητες
 
-Version 2 is adoption-driven. A candidate will be considered based on demonstrated user needs, meaningful usability improvements, technical feasibility, privacy and security implications, legal and licensing requirements, and sustainable maintenance costs.
+Η εξέλιξη προς τη δεύτερη έκδοση θα καθοριστεί από την πραγματική χρήση του προϊόντος. Κάθε υποψήφια δυνατότητα θα αξιολογηθεί με βάση τις αποδεδειγμένες ανάγκες των χρηστών, τις ουσιαστικές βελτιώσεις στη χρηστικότητα, την τεχνική σκοπιμότητα, τις επιπτώσεις στην ιδιωτικότητα και την ασφάλεια, τις νομικές και αδειοδοτικές απαιτήσεις και το βιώσιμο κόστος συντήρησης.
 
-Not all candidates may be implemented. Their order and scope may change as the product evolves. There are no committed delivery dates.
+Ενδέχεται να μην υλοποιηθούν όλες οι δυνατότητες. Η σειρά και το εύρος τους μπορούν να αλλάξουν καθώς εξελίσσεται το προϊόν. Δεν υπάρχουν δεσμευτικές ημερομηνίες παράδοσης.
 
-## What will not change
+## Τι δεν θα αλλάξει
 
-Sigoura remains committed to being free and non-commercial, without advertisements, user accounts, subscriptions, paid features or monetization. Accessibility, respect for privacy, honest communication of limitations and human accountability remain fundamental principles.
+Το Σίγουρα; παραμένει προσηλωμένο στον δωρεάν και μη εμπορικό χαρακτήρα του, χωρίς διαφημίσεις, λογαριασμούς χρηστών, συνδρομές, λειτουργίες επί πληρωμή ή εμπορική εκμετάλλευση. Η προσβασιμότητα, ο σεβασμός στην ιδιωτικότητα, η ειλικρινής επικοινωνία των περιορισμών και η ανθρώπινη ευθύνη παραμένουν θεμελιώδεις αρχές.
 
-The application is an educational and advisory tool, not a guarantee against fraud or a security certification. Users should independently verify unexpected requests through official contact details they obtain themselves.
+Η εφαρμογή αποτελεί ενημερωτικό και συμβουλευτικό εργαλείο, όχι εγγύηση προστασίας από απάτες ή πιστοποίηση ασφάλειας. Οι χρήστες πρέπει να επαληθεύουν ανεξάρτητα τα απρόσμενα αιτήματα, χρησιμοποιώντας επίσημα στοιχεία επικοινωνίας που βρίσκουν οι ίδιοι.
 
-**Built for people. Designed for privacy. Engineered with purpose.**
+**Δημιουργημένο για τους ανθρώπους. Σχεδιασμένο με σεβασμό στην ιδιωτικότητα. Αναπτυγμένο με ουσιαστικό σκοπό.**
 
-[Return to the README](README.en.md)
+---
+
+[← Επιστροφή στο README](README.md)

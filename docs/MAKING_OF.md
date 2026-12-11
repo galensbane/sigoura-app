@@ -1,102 +1,108 @@
 # The Making of Sigoura
-### The story behind Sigoura
+### Η ιστορία πίσω από το Σίγουρα;
 
 *By Michael Ntamoulakis*
 
-## How it all began
+**Ελληνικά** &nbsp;|&nbsp; [English](MAKING_OF.en.md)
 
-I believe the true value of technology lies in its ability to solve everyday problems and make people's lives a little better.
+## Πώς ξεκίνησαν όλα
 
-What happens when we receive a message that appears to come from our bank, a government service or a delivery company, but something about it makes us hesitate?
+Πιστεύω ότι η πραγματική αξία της τεχνολογίας βρίσκεται στη δυνατότητά της να προσφέρει λύσεις σε καθημερινά προβλήματα και να κάνει τη ζωή των ανθρώπων λίγο καλύτερη.
 
-For someone who works with technology every day, examining a suspicious link or a sender's address may be relatively straightforward. But that is not the case for everyone.
+Τι συμβαίνει όταν λαμβάνουμε ένα μήνυμα που φαίνεται να προέρχεται από την τράπεζά μας, μια δημόσια υπηρεσία ή μια εταιρεία ταχυμεταφορών, αλλά κάτι μας δημιουργεί αμφιβολίες;
 
-And that is how the idea for Sigoura was born.
+Για κάποιον που ασχολείται καθημερινά με την τεχνολογία, η εξέταση ενός ύποπτου συνδέσμου ή μιας διεύθυνσης αποστολέα μπορεί να είναι σχετικά απλή υπόθεση. Δεν ισχύει όμως το ίδιο για όλους.
 
-I wanted to create an application that would require no specialist knowledge, would not frighten its users and would not overwhelm them with technical information. A tool that anyone could use the moment a message made them uncertain.
+Και κάπως έτσι γεννήθηκε η ιδέα του Σίγουρα;.
 
-A little help in the moment before clicking a link.
+Ήθελα να δημιουργήσω μια εφαρμογή που δεν θα απαιτεί ειδικές γνώσεις, δεν θα τρομάζει τον χρήστη και δεν θα τον βομβαρδίζει με τεχνικές πληροφορίες. Ένα εργαλείο που θα μπορεί να χρησιμοποιήσει οποιοσδήποτε, τη στιγμή που ένα μήνυμα του δημιουργεί αμφιβολίες.
 
-## Why make it free?
+Μια μικρή βοήθεια στη στιγμή πριν πατήσει έναν σύνδεσμο.
 
-From the very beginning, I wanted Sigoura to be a free, non-commercial application.
+## Γιατί δωρεάν;
 
-No advertisements, no subscriptions, no accounts and no features locked behind a paywall.
+Από την αρχή ήθελα το Σίγουρα; να είναι μια δωρεάν, μη εμπορική εφαρμογή.
 
-I did not want someone's ability to become informed and recognise the warning signs of a potential online scam to depend on what they could afford.
+Χωρίς διαφημίσεις, χωρίς συνδρομές, χωρίς λογαριασμούς και χωρίς λειτουργίες που ξεκλειδώνουν με πληρωμή.
 
-If the application helps even one person avoid an unfortunate experience, it will have fulfilled an important part of its purpose.
+Η δυνατότητα ενός ανθρώπου να ενημερωθεί και να αναγνωρίσει ενδείξεις μιας πιθανής ηλεκτρονικής απάτης δεν θα ήθελα να εξαρτάται από την οικονομική του δυνατότητα.
 
-## Privacy was never negotiable
+Αν η εφαρμογή βοηθήσει έστω και έναν άνθρωπο να αποφύγει μια δυσάρεστη εμπειρία, τότε θα έχει εκπληρώσει ένα σημαντικό μέρος του σκοπού της.
 
-The messages we receive may contain personal information, financial details or other sensitive content.
+## Η ιδιωτικότητα δεν ήταν διαπραγματεύσιμη
 
-It would seem contradictory to create an application intended to help protect people from potential scams while asking them to send that very information to an external server.
+Τα μηνύματα που λαμβάνουμε μπορεί να περιλαμβάνουν προσωπικές πληροφορίες, οικονομικά στοιχεία ή άλλο ευαίσθητο περιεχόμενο.
 
-That is why I chose to perform all checks locally, on the user's device, without requiring an internet connection.
+Θα ήταν αντιφατικό να δημιουργήσω μια εφαρμογή που προσπαθεί να προστατεύσει τον χρήστη από μια πιθανή απάτη, ζητώντας του ταυτόχρονα να αποστείλει αυτές τις πληροφορίες σε κάποιον εξωτερικό διακομιστή.
 
-The application does not use external analysis services, does not monitor user activity and does not intentionally store the content submitted for analysis.
+Γι' αυτό επέλεξα οι έλεγχοι να πραγματοποιούνται τοπικά, στη συσκευή του χρήστη, χωρίς να απαιτείται σύνδεση στο διαδίκτυο.
 
-This approach comes with limitations. There is no access to live information about emerging threats or real-time online databases.
+Η εφαρμογή δεν χρησιμοποιεί εξωτερικές υπηρεσίες ανάλυσης, δεν παρακολουθεί τη δραστηριότητα του χρήστη και δεν αποθηκεύει σκόπιμα το περιεχόμενο που υποβάλλεται για έλεγχο.
 
-But it was a deliberate choice.
+Αυτή η επιλογή έχει και περιορισμούς. Δεν υπάρχει πρόσβαση σε ζωντανές πληροφορίες για νέες απειλές ή σε διαδικτυακές βάσεις δεδομένων σε πραγματικό χρόνο.
 
-## The challenge of simplicity
+Ήταν, όμως, μια συνειδητή επιλογή.
 
-Throughout development, many different ideas and features were considered. Some were implemented, some were reconsidered, and others were left for the future.
+## Η δυσκολία της απλότητας
 
-It was not always easy to decide what belonged in the first version and, more importantly, what should be left out.
+Κατά τη διάρκεια της ανάπτυξης εξετάστηκαν αρκετές διαφορετικές ιδέες και δυνατότητες. Κάποιες υλοποιήθηκαν, κάποιες αναθεωρήθηκαν και άλλες αποφασίστηκε να παραμείνουν για το μέλλον.
 
-Adding features is easy when you have the right technological tools at your disposal. The challenge is recognising when a new feature provides genuine value and when it simply makes a product more complicated.
+Δεν ήταν πάντα εύκολο να αποφασίσω τι έπρεπε να συμπεριληφθεί στην πρώτη έκδοση και, κυρίως, τι έπρεπε να μείνει έξω.
 
-Sigoura had to remain simple to use, even if the technology behind it was not equally simple.
+Είναι εύκολο να προσθέτεις λειτουργίες όταν έχεις στη διάθεσή σου τα κατάλληλα τεχνολογικά εργαλεία. Το δύσκολο είναι να αναγνωρίζεις πότε μια νέα δυνατότητα προσφέρει πραγματική αξία και πότε απλώς κάνει ένα προϊόν πιο περίπλοκο.
 
-The same principle applied to its appearance. I wanted a calm and welcoming environment, without unnecessary information, intimidating graphics or a constant sense of danger.
+Το Σίγουρα; έπρεπε να παραμείνει απλό στη χρήση, ακόμη και αν η τεχνολογία πίσω από αυτό δεν ήταν εξίσου απλή.
 
-People already have a concern when they open the application. There is no need to give them another one.
+Το ίδιο ίσχυε και για την εμφάνισή του. Ήθελα ένα ήρεμο και φιλικό περιβάλλον, χωρίς περιττές πληροφορίες, εκφοβιστικά γραφικά ή ένα συνεχές αίσθημα κινδύνου.
 
-## The role of artificial intelligence
+Ο χρήστης έχει ήδη μια ανησυχία όταν ανοίγει την εφαρμογή. Δεν χρειάζεται να του δημιουργήσουμε άλλη μία.
 
-Sigoura was developed with the assistance of artificial intelligence.
+## Ο ρόλος της τεχνητής νοημοσύνης
 
-The application itself, however, does not use artificial intelligence to analyse content. Checks are performed locally using defined rules and reference data.
+Το Σίγουρα; αναπτύχθηκε με τη βοήθεια της τεχνητής νοημοσύνης.
 
-## Why Sigoura will never tell you that you are completely safe
+Η ίδια η εφαρμογή, ωστόσο, δεν χρησιμοποιεί τεχνητή νοημοσύνη για την ανάλυση του περιεχομένου. Οι έλεγχοι πραγματοποιούνται τοπικά, βάσει καθορισμένων κανόνων και δεδομένων αναφοράς.
 
-One of the most important considerations in designing the application was how its results would be communicated.
+## Γιατί το Σίγουρα; δεν θα σου πει ποτέ ότι είσαι απόλυτα ασφαλής
 
-The absence of known scam indicators is not proof of safety. Just as recognising a bank's genuine web address does not prove that a message actually came from that bank.
+Ένα από τα σημαντικότερα ζητήματα κατά τον σχεδιασμό της εφαρμογής ήταν ο τρόπος με τον οποίο παρουσιάζονται τα αποτελέσματα.
 
-I did not want to create an application that would replace human judgement or provide a false sense of security.
+Η απουσία γνωστών ενδείξεων απάτης δεν αποτελεί απόδειξη ασφάλειας. Όπως και η αναγνώριση μιας πραγματικής διεύθυνσης τράπεζας δεν αποδεικνύει ότι ένα μήνυμα προέρχεται πράγματι από την τράπεζα.
 
-Sigoura looks for warning signs, explains what it finds and encourages independent verification when necessary.
+Δεν ήθελα να δημιουργήσω μια εφαρμογή που θα αντικαθιστά την κρίση του ανθρώπου ή θα του προσφέρει μια ψευδή αίσθηση ασφάλειας.
 
-It is an educational and awareness tool, not a guarantee of protection.
+Το Σίγουρα; αναζητά προειδοποιητικά σημάδια, εξηγεί τι εντόπισε και ενθαρρύνει την ανεξάρτητη επιβεβαίωση όπου χρειάζεται.
 
-## Why open source?
+Είναι ένα βοηθητικό εργαλείο ενημέρωσης, όχι μια εγγύηση προστασίας.
 
-I believe in the philosophy of open-source software.
+## Γιατί ανοιχτός κώδικας;
 
-The idea that someone can create something, share it with others and allow them to study it, learn from it or build something even better is, to me, one of the most interesting aspects of the technology community.
+Πιστεύω στη φιλοσοφία του ανοιχτού λογισμικού.
 
-That is why I chose to make Sigoura's source code available as open-source software.
+Η ιδέα ότι κάποιος μπορεί να δημιουργήσει κάτι, να το μοιραστεί με άλλους και εκείνοι να το μελετήσουν, να μάθουν από αυτό ή να δημιουργήσουν κάτι ακόμη καλύτερο, είναι για μένα ένα από τα πιο ενδιαφέροντα χαρακτηριστικά της κοινότητας της τεχνολογίας.
 
-I want those who are interested to be able to understand how it works, examine the decisions behind it and, if they wish, contribute to its future development.
+Γι' αυτό επέλεξα ο κώδικας του Σίγουρα; να διατεθεί ως ανοιχτό λογισμικό.
 
-Transparency is particularly valuable, I believe, for an application concerned with privacy and security.
+Θέλω όσοι ενδιαφέρονται να μπορούν να κατανοήσουν πώς λειτουργεί, να εξετάσουν τις επιλογές που έγιναν και, εφόσον το επιθυμούν, να συμβάλουν στη μελλοντική του εξέλιξη.
 
-## What comes next
+Ειδικά για μια εφαρμογή που ασχολείται με ζητήματα ιδιωτικότητας και ασφάλειας, θεωρώ ότι η διαφάνεια έχει ιδιαίτερη αξία.
 
-Sigoura was not designed to remain in its original form forever.
+## Το επόμενο βήμα
 
-There are ideas for its future development and features that could be introduced, provided they offer genuine value and respect the principles on which the application was built.
+Το Σίγουρα; δεν σχεδιάστηκε ως ένα προϊόν που πρέπει να παραμείνει για πάντα στην πρώτη του μορφή.
 
-What I want to remain unchanged is its original purpose.
+Υπάρχουν ιδέες για τη μελλοντική του εξέλιξη και δυνατότητες που θα μπορούσαν να προστεθούν, εφόσον προσφέρουν πραγματική αξία και σέβονται τις αρχές πάνω στις οποίες δημιουργήθηκε.
 
-To be a simple, free and useful tool for people.
+Αυτό που θέλω να παραμείνει αναλλοίωτο είναι ο αρχικός του σκοπός.
 
-Because, ultimately, technology gains its true value when it offers something meaningful to others.
+Να είναι ένα απλό, δωρεάν και χρήσιμο εργαλείο για τους ανθρώπους.
 
-**Sigoura.**
+Γιατί, τελικά, η τεχνολογία αποκτά πραγματική αξία όταν προσφέρει κάτι ουσιαστικό στους άλλους.
 
-**Before you tap, check.**
+**Σίγουρα;**
+
+**Πριν πατήσεις, έλεγξε.**
+
+---
+
+[← Επιστροφή στο README](../README.md)

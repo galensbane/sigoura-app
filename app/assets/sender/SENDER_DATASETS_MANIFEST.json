@@ -1,0 +1,22 @@
+{
+  "manifestVersion": "1.0.0",
+  "datasets": [
+    {
+      "datasetId": "sigoura_gr_sender_domains_v1",
+      "version": "1.1.0",
+      "schemaVersion": "1.0.0",
+      "registryVersion": "1.3.0",
+      "localPath": "app/assets/sender/gr_sender_domains.v1.json",
+      "sha256": "faeb44279905af5531a46135549a3f3c19a4b5a5d7f439786f1646b5b07055f2",
+      "retrievedAt": "2026-12-06",
+      "licenseId": "CC-BY-4.0",
+      "redistributionStatus": "OWNER_ACCEPTED_GATE_5_AMENDMENT",
+      "upstream": "Operators' own primary HTTPS pages listed per entry (no third-party lists, message corpora, DNS or SPF lookups).",
+      "meaning": "A documented email domain is a domain at which the organization's own primary source publishes email addresses. It is not a verified mailbox, an authenticated sender, or authorized sending infrastructure (ADR-016 item 5).",
+      "licenseScope": "The project's compilation only (CC BY 4.0). No rights are granted in third-party names, trade marks, domain names or source pages. Owner risk acceptance under the Gate 5 amendment (ADR-024); not a qualified legal clearance.",
+      "stalenessDays": 180,
+      "reviewCadence": "quarterly",
+      "notes": "Bundled separately from the frozen engine assets and DATASETS_MANIFEST.json. Candidate domains were evaluated with the frozen engine (0.5.1-phase2b) and none produced HIGH_RISK. Considered and omitted for lack of a published address on the operator's own pages: aade, dei, elta. Version 1.0.1 was a metadata-only reissue binding the dataset to registry 1.2.0 (registry Stage A+B migration). Version 1.1.0 (registry Stage C, owner-accepted) binds the dataset to registry 1.3.0 and adds nine published_contact domains, for 14 records; the five original records, their sources and verification dates are unchanged. The Stage C review confirmed that all 14 documented domains stay standalone CAUTION with engine 0.6.0-phase3."
+    }
+  ]
+}

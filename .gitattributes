@@ -1,0 +1,5 @@
+# Enforce deterministic LF byte representation for hash-pinned offline datasets,
+# conformance test vectors, and provenance manifests across Windows, Linux, and macOS.
+packages/sigoura_engine/data/** text eol=lf
+packages/sigoura_engine/test/conformance/vectors/** text eol=lf
+app/assets/** text eol=lf

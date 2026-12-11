@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "1.2.0",
+  "registryVersion": "policy-test-1.2.0",
+  "country": "GR",
+  "generatedAt": "2026-11-30",
+  "entries": [
+    {
+      "id": "levelco",
+      "category": "telecom",
+      "displayNameEl": "Λέβελκο Τηλεπικοινωνίες",
+      "displayNameEn": "Levelco Telecom",
+      "exactHosts": [
+        "account.levelco.gr",
+        "levelco.gr",
+        "levelcotv.gr",
+        "www.levelco.gr"
+      ],
+      "impersonationTargetHosts": [
+        "levelco.gr"
+      ],
+      "fullHostOnlyTargetHosts": [
+        "levelcotv.gr"
+      ],
+      "messageClaimHosts": [
+        "levelco.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Levelco Plus"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Synthetic policy fixture source",
+          "url": "https://account.levelco.gr/about",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synth-bank",
+      "category": "banking",
+      "displayNameEl": "Συνθετική Τράπεζα",
+      "displayNameEn": "Synth Bank",
+      "exactHosts": [
+        "ebanking.synthbank.gr",
+        "sbank.gr",
+        "synthbank.gr",
+        "synthcredit.gr",
+        "www.synthbank.gr"
+      ],
+      "impersonationTargetHosts": [
+        "ebanking.synthbank.gr",
+        "sbank.gr",
+        "synthbank.gr",
+        "synthcredit.gr",
+        "www.synthbank.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "ebanking.synthbank.gr",
+        "sbank.gr",
+        "synthbank.gr",
+        "synthcredit.gr",
+        "www.synthbank.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Synth Bank",
+        "Συνθετική Τράπεζα"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Synthetic policy fixture source",
+          "url": "https://ebanking.synthbank.gr/about",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synthgov",
+      "category": "government",
+      "displayNameEl": "Συνθετική Πύλη",
+      "displayNameEn": "Synthgov Portal",
+      "exactHosts": [
+        "synthgov.gr"
+      ],
+      "impersonationTargetHosts": [
+        "synthgov.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [
+        "synthgov.gr"
+      ],
+      "protectedBrandTokens": [],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Synthetic policy fixture source",
+          "url": "https://synthgov.gr/about",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synthmail",
+      "category": "technology-accounts",
+      "displayNameEl": "Synthmail",
+      "displayNameEn": "Synthmail",
+      "exactHosts": [
+        "webmail.synthmail.gr"
+      ],
+      "impersonationTargetHosts": [],
+      "fullHostOnlyTargetHosts": [
+        "webmail.synthmail.gr"
+      ],
+      "messageClaimHosts": [],
+      "senderClaimEligible": false,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Synthetic policy fixture source",
+          "url": "https://webmail.synthmail.gr/about",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    },
+    {
+      "id": "synthshop",
+      "category": "retail",
+      "displayNameEl": "Synthshop",
+      "displayNameEn": "Synthshop",
+      "exactHosts": [
+        "www.synthshop.gr"
+      ],
+      "impersonationTargetHosts": [],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [],
+      "senderClaimEligible": false,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Synthetic policy fixture source",
+          "url": "https://www.synthshop.gr/about",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "synthetic_fixture"
+        }
+      ]
+    }
+  ]
+}

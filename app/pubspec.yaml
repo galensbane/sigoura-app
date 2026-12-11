@@ -1,0 +1,32 @@
+name: sigoura_app
+description: >-
+  Sigoura (Σίγουρα;) — Privacy-first, offline-first Greek anti-scam risk
+  awareness assistant.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  sigoura_engine:
+    path: ../packages/sigoura_engine
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/engine/public_suffix_list.dat
+    - assets/engine/confusables_latin_greek_cyrillic.tsv
+    - assets/engine/ruleset.v1.json
+    - assets/engine/gr_trusted_domains.v1.json
+    - assets/sender/gr_sender_domains.v1.json

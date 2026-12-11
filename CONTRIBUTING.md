@@ -1,36 +1,36 @@
-# Contributing to Sigoura
+# Συνεισφορά στο Σίγουρα;
 
-**English** | [Ελληνικά](CONTRIBUTING.el.md)
+**Ελληνικά** &nbsp;|&nbsp; [English](CONTRIBUTING.en.md)
 
-Thank you for your interest in Sigoura, a free, non-commercial app that helps people recognize warning signs of scams before they act. Developers, translators, accessibility specialists and users with practical feedback are all welcome.
+Ευχαριστούμε για το ενδιαφέρον σας για το Σίγουρα;, μια δωρεάν, μη εμπορική εφαρμογή που βοηθά τους ανθρώπους να αναγνωρίζουν ενδείξεις απάτης πριν ενεργήσουν. Είναι ευπρόσδεκτοι προγραμματιστές, μεταφραστές, ειδικοί προσβασιμότητας και χρήστες με πρακτικά σχόλια.
 
-## Ways to help
+## Πώς μπορείτε να βοηθήσετε
 
-- Report bugs, including missed scams and false warnings.
-- Improve accessibility, usability and the Greek or English text.
-- Propose corrections to the reference data, with a primary source (see below).
-- Contribute focused code changes and tests.
-- Improve the documentation.
+- Αναφέροντας σφάλματα, μαζί με απάτες που δεν εντοπίστηκαν και λανθασμένες προειδοποιήσεις.
+- Βελτιώνοντας την προσβασιμότητα, τη χρηστικότητα και τα ελληνικά ή αγγλικά κείμενα.
+- Προτείνοντας διορθώσεις στα δεδομένα αναφοράς, με πρωτογενή πηγή (δείτε παρακάτω).
+- Συνεισφέροντας στοχευμένες αλλαγές κώδικα και δοκιμές.
+- Βελτιώνοντας την τεκμηρίωση.
 
-For larger changes, please open an issue to discuss the idea first. Opening an issue does not mean a proposal will be adopted.
+Για μεγαλύτερες αλλαγές, ανοίξτε πρώτα ένα ζήτημα (issue) για συζήτηση. Το άνοιγμα ενός ζητήματος δεν σημαίνει ότι η πρόταση θα υιοθετηθεί.
 
-## Use synthetic examples only
+## Μόνο συνθετικά παραδείγματα
 
-Never post real messages, sender addresses, personal information, passwords, one-time codes, screenshots with private data or live suspicious links. Do not open a suspicious link to prepare a report. Write a made-up example that shows the same pattern.
+Μη δημοσιεύετε ποτέ πραγματικά μηνύματα, διευθύνσεις αποστολέων, προσωπικά στοιχεία, συνθηματικά, κωδικούς μίας χρήσης, στιγμιότυπα με ιδιωτικά δεδομένα ή ενεργούς ύποπτους συνδέσμους. Μην ανοίγετε ύποπτο σύνδεσμο για να ετοιμάσετε μια αναφορά. Γράψτε ένα επινοημένο παράδειγμα που δείχνει το ίδιο μοτίβο.
 
-## Reporting bugs
+## Αναφορά σφαλμάτων
 
-Use the public issue tracker for ordinary, non-sensitive problems. [[PENDING: public issue tracker URL]] Please include:
+Για συνηθισμένα, μη ευαίσθητα προβλήματα χρησιμοποιήστε τη δημόσια λίστα ζητημάτων (Issues) αυτού του αποθετηρίου. Αν δεν έχετε λογαριασμό GitHub, μπορείτε να στείλετε email στο mntamoulakis.dev@gmail.com. Περιλάβετε:
 
-- the app version, platform and operating-system version;
-- what you did, what you expected and what happened;
-- for detection issues, the ruleset and reference-data versions shown in the app.
+- την έκδοση της εφαρμογής, την πλατφόρμα και την έκδοση του λειτουργικού·
+- τι κάνατε, τι περιμένατε και τι συνέβη·
+- για θέματα ανίχνευσης, τις εκδόσεις των κανόνων και των δεδομένων αναφοράς που δείχνει η εφαρμογή.
 
-Suspected security or privacy problems must **not** go to a public issue. Follow [SECURITY.md](SECURITY.md).
+Πιθανά προβλήματα ασφάλειας ή ιδιωτικότητας **δεν** αναφέρονται σε δημόσιο ζήτημα. Ακολουθήστε το [SECURITY.md](SECURITY.md).
 
-## Running the checks
+## Εκτέλεση των ελέγχων
 
-The repository has two parts: `packages/sigoura_engine/` (the detection engine, pure Dart) and `app/` (the Flutter app). Each command block below starts independently from the root of your checkout:
+Ο πηγαίος κώδικας αποτελείται από δύο μέρη: `packages/sigoura_engine/` (ο μηχανισμός ανάλυσης, σε καθαρή Dart) και `app/` (η εφαρμογή Flutter). Κάθε ομάδα εντολών ξεκινά ανεξάρτητα από τον βασικό φάκελο του αντιγράφου σας:
 
 ```sh
 cd packages/sigoura_engine
@@ -49,47 +49,52 @@ flutter analyze --fatal-infos
 flutter test
 ```
 
-Some tests use the project reference datasets; see "Reference data" below. Installing development tools needs internet access; this is separate from the app, which runs its checks offline. In your pull request, report the checks you actually ran and any that failed or that you could not run.
+Ορισμένες δοκιμές χρησιμοποιούν τα δεδομένα αναφοράς του έργου· δείτε την ενότητα «Δεδομένα αναφοράς». Η εγκατάσταση των εργαλείων ανάπτυξης χρειάζεται σύνδεση στο διαδίκτυο· αυτό δεν αφορά την εφαρμογή, που κάνει τους ελέγχους χωρίς σύνδεση. Στο pull request αναφέρετε τους ελέγχους που πραγματικά εκτελέσατε και όσους απέτυχαν ή δεν μπορέσατε να εκτελέσετε.
 
-## Submitting changes
+## Υποβολή αλλαγών
 
-1. Fork the repository and create a focused branch.
-2. Keep the change to its stated purpose. Avoid unrelated formatting, dependency upgrades or rewrites.
-3. Add or update tests. For a reproducible bug, add a test that fails before your fix.
-4. Keep Greek and English user-facing text consistent, and update the documentation when behaviour changes.
-5. Open a pull request that explains the problem, the change, how you tested it and any trade-offs.
+1. Δημιουργήστε ένα fork του αποθετηρίου και ένα ξεχωριστό branch για την αλλαγή σας.
+2. Περιορίστε την αλλαγή στον σκοπό της. Αποφύγετε άσχετες αλλαγές μορφοποίησης, αναβαθμίσεις εξαρτήσεων ή αναδιαρθρώσεις.
+3. Προσθέστε ή ενημερώστε δοκιμές. Για ένα σφάλμα που αναπαράγεται, προσθέστε δοκιμή που αποτυγχάνει πριν από τη διόρθωση.
+4. Κρατήστε συνεπή τα ελληνικά και αγγλικά κείμενα της εφαρμογής και ενημερώστε την τεκμηρίωση όταν αλλάζει η συμπεριφορά.
+5. Ανοίξτε ένα pull request που εξηγεί το πρόβλημα, την αλλαγή, πώς τη δοκιμάσατε και τυχόν συμβιβασμούς.
 
-Never include secrets, private logs, personal data or unrelated files.
+Μη συμπεριλαμβάνετε ποτέ μυστικά κλειδιά, ιδιωτικά αρχεία καταγραφής, προσωπικά δεδομένα ή άσχετα αρχεία.
 
-## Principles every change must respect
+## Αρχές που πρέπει να τηρεί κάθε αλλαγή
 
-- Checks stay on the device: no network communication, runtime AI, telemetry, accounts or saving of what users check.
-- The app never opens, follows or resolves content that users enter.
-- No wording or colour may suggest that a message is guaranteed safe. An unknown address is not proof of fraud, and a recognized or documented address is not proof that a message or sender is genuine.
-- The official app stays free and non-commercial.
-- Ideas from the [Roadmap](ROADMAP.md) need discussion and review before anyone implements them.
+- Οι έλεγχοι γίνονται στη συσκευή: χωρίς επικοινωνία μέσω δικτύου, τεχνητή νοημοσύνη κατά τη λειτουργία, τηλεμετρία, λογαριασμούς ή αποθήκευση όσων ελέγχουν οι χρήστες.
+- Η εφαρμογή δεν ανοίγει, δεν ακολουθεί και δεν επιλύει ποτέ περιεχόμενο που εισάγουν οι χρήστες.
+- Καμία διατύπωση ή χρώμα δεν πρέπει να υπονοεί ότι ένα μήνυμα είναι σίγουρα ασφαλές. Μια άγνωστη διεύθυνση δεν αποδεικνύει απάτη και μια αναγνωρισμένη ή καταγεγραμμένη διεύθυνση δεν αποδεικνύει ότι ένα μήνυμα ή ένας αποστολέας είναι γνήσιος.
+- Η επίσημη εφαρμογή παραμένει δωρεάν και μη εμπορική.
+- Οι ιδέες της [Πορείας εξέλιξης](ROADMAP.md) χρειάζονται συζήτηση και αξιολόγηση πριν υλοποιηθούν.
 
-## Reference data
+## Δεδομένα αναφοράς
 
-Proposed corrections must name the exact address or fact, the organization's own primary source and the date you checked it. Do not assume that a website domain is also used for email, and do not propose broad trust for whole domains.
+Οι προτεινόμενες διορθώσεις πρέπει να αναφέρουν την ακριβή διεύθυνση ή το στοιχείο, την πρωτογενή πηγή του ίδιου του φορέα και την ημερομηνία που την ελέγξατε. Μη θεωρείτε ότι ένα domain ιστοσελίδας χρησιμοποιείται και για email και μην προτείνετε γενική εμπιστοσύνη σε ολόκληρα domains.
 
-The reference datasets are not covered by the Apache License 2.0. Redistribution terms have not yet been established. See [NOTICE](NOTICE). [[PENDING: how dataset contributions are accepted and licensed]]
+Η συλλογή των δεδομένων αναφοράς του έργου διατίθεται με την [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), όχι με την Apache License 2.0. Η άδεια δεν παραχωρεί δικαιώματα σε ονόματα, εμπορικά σήματα, ονόματα τομέα ή σελίδες πηγών τρίτων. Δείτε το [NOTICE](NOTICE). Προτείνετε διορθώσεις μέσω ζητήματος (issue) ή email.
 
-## Licensing of contributions
+## Άδεια των συνεισφορών
 
-Unless you state otherwise:
+Εκτός αν δηλώσετε διαφορετικά:
 
-- contributions to the **source code and detection rules** are provided under the [Apache License 2.0](LICENSE), as described in its section 5;
-- contributions to the **technical documentation** (README files, ROADMAP, CHANGELOG, CONTRIBUTING, SECURITY, BRANDING) are provided under [CC BY 4.0](LICENSE-DOCS.md).
+- οι συνεισφορές στον **πηγαίο κώδικα και στους κανόνες ανάλυσης** παρέχονται με την [Apache License 2.0](LICENSE), όπως περιγράφει η ενότητα 5 της άδειας·
+- οι συνεισφορές στα **δεδομένα αναφοράς** παρέχονται με την [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)·
+- οι συνεισφορές στην **τεχνική τεκμηρίωση** (αρχεία README, ROADMAP, CHANGELOG, CONTRIBUTING, SECURITY, BRANDING) παρέχονται με την [CC BY 4.0](LICENSE-DOCS.md).
 
-Only submit work you have the right to contribute. Do not include third-party code, data, fonts or images unless their licence allows it, and keep required notices in [NOTICE](NOTICE). The project's name, logo, app icon, artwork and promotional media are not open to contributions under these licences; please discuss any proposal first (see [Branding](BRANDING.md)).
+Υποβάλλετε μόνο έργο για το οποίο έχετε δικαίωμα. Μη συμπεριλαμβάνετε κώδικα, δεδομένα, γραμματοσειρές ή εικόνες τρίτων, εκτός αν το επιτρέπει η άδειά τους, και διατηρείτε τις απαιτούμενες αναφορές στο [NOTICE](NOTICE). Το όνομα, το λογότυπο, το εικονίδιο της εφαρμογής, το εικαστικό και το προωθητικό υλικό του έργου δεν δέχονται συνεισφορές με αυτές τις άδειες· συζητήστε πρώτα κάθε πρόταση (δείτε την [Ταυτότητα του έργου](BRANDING.md)).
 
-## Review and conduct
+## Αξιολόγηση και συμπεριφορά
 
-Contributions are reviewed for relevance, correctness, security, privacy, accessibility and maintainability. Passing automated checks helps, but does not guarantee acceptance. The project is maintained on a best-effort basis, without fixed response times.
+Οι συνεισφορές αξιολογούνται ως προς τη συνάφεια, την ορθότητα, την ασφάλεια, την ιδιωτικότητα, την προσβασιμότητα και τη συντηρησιμότητα. Η επιτυχία στους αυτοματοποιημένους ελέγχους βοηθά, αλλά δεν εξασφαλίζει την αποδοχή. Το έργο συντηρείται όσο το επιτρέπουν οι δυνατότητές του, χωρίς σταθερούς χρόνους απόκρισης.
 
-Be respectful and constructive. Discuss the issue, not the person. Harassment, discrimination, spam, malicious content and sharing other people's private information are not accepted.
+Να είστε ευγενικοί και εποικοδομητικοί. Συζητήστε το θέμα, όχι το πρόσωπο. Η παρενόχληση, οι διακρίσεις, τα ανεπιθύμητα μηνύματα, το κακόβουλο περιεχόμενο και η δημοσιοποίηση ιδιωτικών στοιχείων άλλων δεν γίνονται αποδεκτά.
 
-Thank you for helping make Sigoura more useful and trustworthy within its limits.
+Ευχαριστούμε που βοηθάτε το Σίγουρα; να γίνει πιο χρήσιμο και αξιόπιστο, μέσα στα όριά του.
 
-**Before you tap, check.**
+**Πριν πατήσεις, έλεγξε.**
+
+---
+
+[← Επιστροφή στο README](README.md)

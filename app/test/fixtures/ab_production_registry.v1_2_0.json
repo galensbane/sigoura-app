@@ -1,0 +1,2526 @@
+{
+  "schemaVersion": "1.2.0",
+  "registryVersion": "1.2.0",
+  "country": "GR",
+  "generatedAt": "2026-12-06",
+  "entries": [
+    {
+      "id": "aade",
+      "category": "government",
+      "displayNameEl": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων (ΑΑΔΕ)",
+      "displayNameEn": "Independent Authority for Public Revenue (AADE)",
+      "exactHosts": [
+        "aade.gr",
+        "myaade.gov.gr",
+        "www.aade.gr",
+        "www1.aade.gr"
+      ],
+      "impersonationTargetHosts": [
+        "aade.gr",
+        "myaade.gov.gr",
+        "www.aade.gr",
+        "www1.aade.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "aade.gr",
+        "myaade.gov.gr",
+        "www.aade.gr",
+        "www1.aade.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "myAADE",
+        "Ανεξάρτητη Αρχή Δημοσίων Εσόδων"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "AADE digital safety guidance",
+          "url": "https://aade.gr/exypiretisi-enimerosi/asfaleia-psifiakon-dedomenon/asfaleia-psifiakon-ypiresion-kai-synallagon",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "myAADE landing and redirect",
+          "url": "https://myaade.gov.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "AADE main website",
+          "url": "https://www.aade.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "myAADE destination",
+          "url": "https://www1.aade.gr/aadeapps3/myaade/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "acs-courier",
+      "category": "courier",
+      "displayNameEl": "ACS Ταχυδρομικές Υπηρεσίες",
+      "displayNameEn": "ACS Courier",
+      "exactHosts": [
+        "acscourier.gr",
+        "acscourier.net",
+        "www.acscourier.gr",
+        "www.acscourier.net"
+      ],
+      "impersonationTargetHosts": [
+        "acscourier.gr",
+        "acscourier.net",
+        "www.acscourier.gr",
+        "www.acscourier.net"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "acscourier.gr",
+        "acscourier.net",
+        "www.acscourier.gr",
+        "www.acscourier.net"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "ACS Courier"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "ACS bare Greek redirect",
+          "url": "https://acscourier.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "ACS bare .net redirect",
+          "url": "https://acscourier.net/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "ACS www Greek redirect named in the fraud advisory",
+          "url": "https://www.acscourier.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "ACS public shipment tracking",
+          "url": "https://www.acscourier.net/el/grigori-prosvasi/mi-eggegrammenoi-xristes/anazitisi-apostolwn/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "ACS customer notice naming the digital-assistant entry point",
+          "url": "https://www.acscourier.net/en/important-updates/frauds-using-the-acs-brand-1622026/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        }
+      ]
+    },
+    {
+      "id": "alpha-bank",
+      "category": "banking",
+      "displayNameEl": "Alpha Bank",
+      "displayNameEn": "Alpha Bank",
+      "exactHosts": [
+        "alpha.gr",
+        "secure.alpha.gr",
+        "www.alpha.gr"
+      ],
+      "impersonationTargetHosts": [
+        "alpha.gr",
+        "secure.alpha.gr",
+        "www.alpha.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "alpha.gr",
+        "secure.alpha.gr",
+        "www.alpha.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Alpha Bank",
+        "myAlpha Web"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Alpha Bank personal and business login links",
+          "url": "https://www.alpha.gr/en/personal/support-center/faqs-about-e-banking/e-banking-security",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Alpha Bank security guidance",
+          "url": "https://www.alpha.gr/en/personal/support-center/security-tips/faqs-about-data-breach-attempts",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Alpha Bank bare domain redirect",
+          "url": "https://alpha.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "bank-of-greece",
+      "category": "financial-authority",
+      "displayNameEl": "Τράπεζα της Ελλάδος",
+      "displayNameEn": "Bank of Greece",
+      "exactHosts": [
+        "www.bankofgreece.gr"
+      ],
+      "impersonationTargetHosts": [
+        "www.bankofgreece.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "www.bankofgreece.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Bank of Greece",
+        "Τράπεζα της Ελλάδος"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Bank of Greece impersonation notice",
+          "url": "https://www.bankofgreece.gr/en/useful-links/terms-of-use/alert-of-malicious-use-of-the-name-emblem-logo-and-other-details-or-features-of-the-bank-of-greece",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        }
+      ]
+    },
+    {
+      "id": "box-now",
+      "category": "courier",
+      "displayNameEl": "BOX NOW",
+      "displayNameEn": "BOX NOW",
+      "exactHosts": [
+        "boxnow.gr",
+        "returns.boxnow.gr",
+        "steiledema.boxnow.gr",
+        "track.boxnow.gr",
+        "www.boxnow.gr"
+      ],
+      "impersonationTargetHosts": [
+        "boxnow.gr",
+        "returns.boxnow.gr",
+        "steiledema.boxnow.gr",
+        "track.boxnow.gr",
+        "www.boxnow.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "boxnow.gr",
+        "returns.boxnow.gr",
+        "steiledema.boxnow.gr",
+        "track.boxnow.gr",
+        "www.boxnow.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "BOX NOW"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "BOX NOW Greek consumer website",
+          "url": "https://boxnow.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "BOX NOW English consumer website",
+          "url": "https://boxnow.gr/en/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "BOX NOW identifies sending and returns endpoints",
+          "url": "https://boxnow.gr/media/PDF/BOX%20NOW%20-%20Media%20pack%20-%20GR_%202026.pdf",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "BOX NOW consumer returns service",
+          "url": "https://returns.boxnow.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "BOX NOW consumer sending service",
+          "url": "https://steiledema.boxnow.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "BOX NOW dedicated tracking host",
+          "url": "https://track.boxnow.gr/track",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "BOX NOW public shipment tracking on www",
+          "url": "https://www.boxnow.gr/track",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "chaniabank",
+      "category": "banking",
+      "displayNameEl": "Συνεταιριστική Τράπεζα Χανίων",
+      "displayNameEn": "Cooperative Bank of Chania",
+      "exactHosts": [
+        "chaniabank.gr",
+        "www.chaniabank.gr"
+      ],
+      "impersonationTargetHosts": [
+        "chaniabank.gr",
+        "www.chaniabank.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "chaniabank.gr",
+        "www.chaniabank.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Τράπεζα Χανίων"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Chania Bank corporate identity",
+          "url": "https://www.chaniabank.gr/omilos/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "HBA connected members",
+          "url": "https://www.hba.gr/Association/Members?type=ConnectedMembers",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "trade_association"
+        },
+        {
+          "title": "Cooperative Bank of Chania bare domain redirect",
+          "url": "https://chaniabank.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "crediabank",
+      "category": "banking",
+      "displayNameEl": "CrediaBank",
+      "displayNameEn": "CrediaBank",
+      "exactHosts": [
+        "crediabank.com",
+        "www.crediabank.com"
+      ],
+      "impersonationTargetHosts": [
+        "crediabank.com",
+        "www.crediabank.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "crediabank.com",
+        "www.crediabank.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "CrediaBank"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "CrediaBank customer notice",
+          "url": "https://www.crediabank.com/en/group/press-office/2026/crediabank-announcement-important-notice/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "CrediaBank name change notice",
+          "url": "https://www.crediabank.com/media/2nzbgmkt/20250819_eng_announcement_change-company-name.pdf",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "HBA regular members",
+          "url": "https://www.hba.gr/Association/Members?type=RegularMembers",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "trade_association"
+        },
+        {
+          "title": "CrediaBank bare domain redirect",
+          "url": "https://crediabank.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "deddie",
+      "category": "utility",
+      "displayNameEl": "Διαχειριστής Ελληνικού Δικτύου Διανομής Ηλεκτρικής Ενέργειας (ΔΕΔΔΗΕ)",
+      "displayNameEn": "Hellenic Electricity Distribution Network Operator (HEDNO)",
+      "exactHosts": [
+        "deddie.gr",
+        "www.deddie.gr"
+      ],
+      "impersonationTargetHosts": [
+        "deddie.gr",
+        "www.deddie.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "deddie.gr",
+        "www.deddie.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "HEDNO",
+        "ΔΕΔΔΗΕ"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "HEDNO website terms and operator identity",
+          "url": "https://www.deddie.gr/el/oroi-kai-proypotheseis/oroi-chrisis-istoselidas/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "HEDNO English service terms",
+          "url": "https://www.deddie.gr/en/terms-and-conditions/terms-of-use-information-on-the-processing-of-personal-data-when-using-the-my-deddie-services-application-for-the-request-for-new-connection-to-the-low-voltage-network/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "Hellenic Electricity Distribution Network Operator (HEDNO) bare domain redirect",
+          "url": "https://deddie.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "dei",
+      "category": "utility",
+      "displayNameEl": "Δημόσια Επιχείρηση Ηλεκτρισμού (ΔΕΗ)",
+      "displayNameEn": "Public Power Corporation (PPC)",
+      "exactHosts": [
+        "dei.gr",
+        "ebill.dei.gr",
+        "mydei.dei.gr",
+        "www.dei.gr"
+      ],
+      "impersonationTargetHosts": [
+        "dei.gr",
+        "ebill.dei.gr",
+        "mydei.dei.gr",
+        "www.dei.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "dei.gr",
+        "ebill.dei.gr",
+        "mydei.dei.gr",
+        "www.dei.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Public Power Corporation",
+        "Δημόσια Επιχείρηση Ηλεκτρισμού"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "PPC legacy eBill redirect to myDEI",
+          "url": "https://ebill.dei.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "PPC legacy eBill consumer terms",
+          "url": "https://ebill.dei.gr/TermsAndConditions.aspx",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "PPC current myDEI service",
+          "url": "https://mydei.dei.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "PPC Greek site terms",
+          "url": "https://www.dei.gr/el/oroi-proypotheseis-xrisis/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "PPC myDEI account and billing service entry",
+          "url": "https://www.dei.gr/en/mydei/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "PPC English site terms",
+          "url": "https://www.dei.gr/en/terms-of-use/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "Public Power Corporation (PPC) bare domain redirect",
+          "url": "https://dei.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "dhl",
+      "category": "courier",
+      "displayNameEl": "DHL",
+      "displayNameEn": "DHL",
+      "exactHosts": [
+        "del.dhl.com",
+        "delivery.dhl.com",
+        "dhl.com",
+        "mydhl.express.dhl",
+        "www.dhl.com"
+      ],
+      "impersonationTargetHosts": [
+        "del.dhl.com",
+        "delivery.dhl.com",
+        "dhl.com",
+        "mydhl.express.dhl",
+        "www.dhl.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "del.dhl.com",
+        "delivery.dhl.com",
+        "dhl.com",
+        "mydhl.express.dhl",
+        "www.dhl.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "DHL Express"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "DHL Greece notification and delivery service terms",
+          "url": "https://del.dhl.com/terms-of-use.xhtml?ctrycode=gr&langcode=el",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "DHL public apex redirect",
+          "url": "https://dhl.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "DHL Greek public consumer site",
+          "url": "https://www.dhl.com/gr-el/home.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "DHL Greece advisory identifies its notification host",
+          "url": "https://www.dhl.com/gr-en/home/footer/fraud-awareness.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "DHL public portal links verify MyDHL+ and On Demand Delivery",
+          "url": "https://www.dhl.com/gr-en/home/login.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "MyDHL+ Greece consumer shipping and tracking endpoint",
+          "url": "https://www.dhl.com/gr-en/home/redirect/express/portal.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "DHL Greece On Demand Delivery handoff",
+          "url": "https://www.dhl.com/gr-en/home/redirect/express/schedule-on-demand-delivery.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "DHL Greece tracking",
+          "url": "https://www.dhl.com/gr-en/home/tracking.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "dias",
+      "category": "payments",
+      "displayNameEl": "ΔΙΑΣ – Διατραπεζικά Συστήματα",
+      "displayNameEn": "DIAS Interbanking Systems",
+      "exactHosts": [
+        "dias.com.gr",
+        "www.dias.com.gr"
+      ],
+      "impersonationTargetHosts": [
+        "dias.com.gr",
+        "www.dias.com.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "dias.com.gr",
+        "www.dias.com.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "IRIS Payments",
+        "Διατραπεζικά Συστήματα"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "DIAS and IRIS Payments",
+          "url": "https://www.dias.com.gr/el/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "DIAS corporate identity",
+          "url": "https://www.dias.com.gr/en/about-us/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "DIAS Interbanking Systems bare domain redirect",
+          "url": "https://dias.com.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "dypa",
+      "category": "government",
+      "displayNameEl": "Δημόσια Υπηρεσία Απασχόλησης (ΔΥΠΑ)",
+      "displayNameEn": "Public Employment Service (DYPA)",
+      "exactHosts": [
+        "dypa.gov.gr",
+        "www.dypa.gov.gr"
+      ],
+      "impersonationTargetHosts": [
+        "dypa.gov.gr",
+        "www.dypa.gov.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "dypa.gov.gr",
+        "www.dypa.gov.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Δημόσια Υπηρεσία Απασχόλησης"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "DYPA consumer FAQ and website address",
+          "url": "https://www.dypa.gov.gr/faq",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Gov.gr DYPA organization page",
+          "url": "https://www.gov.gr/org/dypa/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_directory"
+        },
+        {
+          "title": "Public Employment Service (DYPA) bare domain redirect",
+          "url": "https://dypa.gov.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "e-efka",
+      "category": "government",
+      "displayNameEl": "Ηλεκτρονικός Εθνικός Φορέας Κοινωνικής Ασφάλισης (e-ΕΦΚΑ)",
+      "displayNameEn": "Electronic National Social Security Fund (e-EFKA)",
+      "exactHosts": [
+        "e-efka.gov.gr",
+        "www.e-efka.gov.gr"
+      ],
+      "impersonationTargetHosts": [
+        "e-efka.gov.gr",
+        "www.e-efka.gov.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "e-efka.gov.gr",
+        "www.e-efka.gov.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "e-EFKA",
+        "e-ΕΦΚΑ"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "e-EFKA phishing announcement",
+          "url": "https://www.e-efka.gov.gr/el/anakoinoseis/anakoinosi-341",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Gov.gr e-EFKA organization page",
+          "url": "https://www.gov.gr/org/efka",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_directory"
+        },
+        {
+          "title": "Electronic National Social Security Fund (e-EFKA) bare domain redirect",
+          "url": "https://e-efka.gov.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "elta",
+      "category": "courier",
+      "displayNameEl": "Ελληνικά Ταχυδρομεία (ΕΛΤΑ)",
+      "displayNameEn": "Hellenic Post (ELTA)",
+      "exactHosts": [
+        "elta.gr",
+        "itemsearch.elta.gr",
+        "www.elta.gr"
+      ],
+      "impersonationTargetHosts": [
+        "elta.gr",
+        "itemsearch.elta.gr",
+        "www.elta.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "elta.gr",
+        "itemsearch.elta.gr",
+        "www.elta.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Hellenic Post",
+        "Ελληνικά Ταχυδρομεία"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Growthfund Hellenic Post portfolio page and website link",
+          "url": "https://growthfund.gr/en/sector/postal-services/elta-hellenic-post/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "public_shareholder"
+        },
+        {
+          "title": "ELTA tracking service",
+          "url": "https://itemsearch.elta.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "EETT universal postal service designation",
+          "url": "https://www.eett.gr/parochoi/tachydromikes-ypiresies/katholiki-ypiresia/ypochreoseis/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "regulator"
+        },
+        {
+          "title": "ELTA official consumer website",
+          "url": "https://www.elta.gr/en",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Hellenic Post (ELTA) bare domain redirect",
+          "url": "https://elta.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "elta-courier",
+      "category": "courier",
+      "displayNameEl": "ΕΛΤΑ Courier",
+      "displayNameEn": "ELTA Courier",
+      "exactHosts": [
+        "www.elta-courier.gr"
+      ],
+      "impersonationTargetHosts": [
+        "www.elta-courier.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "www.elta-courier.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "ELTA Courier",
+        "ΕΛΤΑ Courier"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Growthfund postal portfolio identity",
+          "url": "https://growthfund.gr/sector/tachydromikes-ypiresies/elta/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "public_shareholder"
+        },
+        {
+          "title": "ELTA Courier website terms identify operator and host",
+          "url": "https://www.elta-courier.gr/terms_of_use",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "enerwave",
+      "category": "utility",
+      "displayNameEl": "Enerwave",
+      "displayNameEn": "Enerwave",
+      "exactHosts": [
+        "elpedison.gr",
+        "enerwave.gr",
+        "my.enerwave.gr",
+        "www.elpedison.gr",
+        "www.enerwave.gr"
+      ],
+      "impersonationTargetHosts": [
+        "elpedison.gr",
+        "enerwave.gr",
+        "my.enerwave.gr",
+        "www.elpedison.gr",
+        "www.enerwave.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "elpedison.gr",
+        "enerwave.gr",
+        "my.enerwave.gr",
+        "www.elpedison.gr",
+        "www.enerwave.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "ELPEDISON",
+        "Enerwave"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Legacy Elpedison apex redirects to Enerwave",
+          "url": "https://elpedison.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Enerwave apex redirect",
+          "url": "https://enerwave.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "myEnerwave customer account",
+          "url": "https://my.enerwave.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Legacy Elpedison www redirects to Enerwave",
+          "url": "https://www.elpedison.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Enerwave Greek site and direct customer portal link",
+          "url": "https://www.enerwave.gr/el/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Enerwave online bill payment",
+          "url": "https://www.enerwave.gr/el/pages/online-payments-page/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Enerwave website terms",
+          "url": "https://www.enerwave.gr/el/plirofories/oroi-proypotheseis-chrisis/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "HELLENiQ ENERGY announcement of the Elpedison rebrand",
+          "url": "https://www.helleniqenergy.com/en/media/press-releases/welcoming-new-wave-energy-elpedison-becomes-enerwave",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_parent"
+        }
+      ]
+    },
+    {
+      "id": "eopyy",
+      "category": "health",
+      "displayNameEl": "Εθνικός Οργανισμός Παροχής Υπηρεσιών Υγείας (ΕΟΠΥΥ)",
+      "displayNameEn": "National Organization for Healthcare Services Provision (EOPYY)",
+      "exactHosts": [
+        "eopyy.gov.gr",
+        "www.eopyy.gov.gr"
+      ],
+      "impersonationTargetHosts": [
+        "eopyy.gov.gr",
+        "www.eopyy.gov.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "eopyy.gov.gr",
+        "www.eopyy.gov.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "EOPYY",
+        "ΕΟΠΥΥ"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "EOPYY misleading SMS and call notice",
+          "url": "https://eopyy.gov.gr/el/arthra/anakoinosi-shetika-me-paraplanitika-sms-i-tilefonikes-kliseis/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "EOPYY email impersonation notice",
+          "url": "https://www.eopyy.gov.gr/el/arthra/anakoinosi-ekstrateia-eksapatisis-meso-e-mail/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        }
+      ]
+    },
+    {
+      "id": "eurobank",
+      "category": "banking",
+      "displayNameEl": "Τράπεζα Eurobank",
+      "displayNameEn": "Eurobank",
+      "exactHosts": [
+        "ebanking.eurobank.gr",
+        "eurobank.gr",
+        "www.eurobank.gr"
+      ],
+      "impersonationTargetHosts": [
+        "ebanking.eurobank.gr",
+        "eurobank.gr",
+        "www.eurobank.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "ebanking.eurobank.gr",
+        "eurobank.gr",
+        "www.eurobank.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Eurobank"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Eurobank security guidance and direct e-Banking address",
+          "url": "https://www.eurobank.gr/en/security-center/prostasia-apo-diadiktuakes-apates/apates-sms-email",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "HBA regular members",
+          "url": "https://www.hba.gr/Association/Members?type=RegularMembers",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "trade_association"
+        },
+        {
+          "title": "Eurobank bare domain redirect",
+          "url": "https://eurobank.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "eyath",
+      "category": "utility",
+      "displayNameEl": "Εταιρεία Ύδρευσης και Αποχέτευσης Θεσσαλονίκης (ΕΥΑΘ)",
+      "displayNameEn": "Thessaloniki Water Supply and Sewerage Company (EYATH)",
+      "exactHosts": [
+        "eyath.gr",
+        "portal.eyath.gr",
+        "www.eyath.gr"
+      ],
+      "impersonationTargetHosts": [
+        "eyath.gr",
+        "portal.eyath.gr",
+        "www.eyath.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "eyath.gr",
+        "portal.eyath.gr",
+        "www.eyath.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "EYATH",
+        "ΕΥΑΘ"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "EYATH bare domain redirect",
+          "url": "https://eyath.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "EYATH customer portal",
+          "url": "https://portal.eyath.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "EYATH public website",
+          "url": "https://www.eyath.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "EYATH company identity",
+          "url": "https://www.eyath.gr/about/?lang=en",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "EYATH customer portal guide and direct link",
+          "url": "https://www.eyath.gr/myeyathportal/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "EYATH bill payment and debt information",
+          "url": "https://www.eyath.gr/payments-debts/?lang=en",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "eydap",
+      "category": "utility",
+      "displayNameEl": "Εταιρεία Ύδρευσης και Αποχέτευσης Πρωτευούσης (ΕΥΔΑΠ)",
+      "displayNameEn": "Athens Water Supply and Sewerage Company (EYDAP)",
+      "exactHosts": [
+        "www.eydap.gr"
+      ],
+      "impersonationTargetHosts": [
+        "www.eydap.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "www.eydap.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "EYDAP",
+        "ΕΥΔΑΠ"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "EYDAP consumer and billing website",
+          "url": "https://www.eydap.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        }
+      ]
+    },
+    {
+      "id": "fedex",
+      "category": "courier",
+      "displayNameEl": "FedEx",
+      "displayNameEn": "FedEx",
+      "exactHosts": [
+        "fedex.com",
+        "www.fedex.com"
+      ],
+      "impersonationTargetHosts": [
+        "fedex.com",
+        "www.fedex.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "fedex.com",
+        "www.fedex.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "FedEx"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "FedEx global entry redirect",
+          "url": "https://fedex.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "FedEx Greece consumer website",
+          "url": "https://www.fedex.com/el-gr/home.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "FedEx Greece Delivery Manager",
+          "url": "https://www.fedex.com/el-gr/shipping-tools/deliverymanager.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "FedEx Greece tracking service",
+          "url": "https://www.fedex.com/el-gr/tracking.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "FedEx Greece conditions of carriage",
+          "url": "https://www.fedex.com/en-gr/conditions-of-carriage/july-2025.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "geniki-taxydromiki",
+      "category": "courier",
+      "displayNameEl": "Γενική Ταχυδρομική",
+      "displayNameEn": "Geniki Taxydromiki",
+      "exactHosts": [
+        "taxydromiki.com",
+        "www.taxydromiki.com"
+      ],
+      "impersonationTargetHosts": [
+        "taxydromiki.com",
+        "www.taxydromiki.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "taxydromiki.com",
+        "www.taxydromiki.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Geniki Taxydromiki",
+        "Γενική Ταχυδρομική"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Geniki Taxydromiki Greek consumer website",
+          "url": "https://taxydromiki.com/en/home/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Geniki Taxydromiki website terms",
+          "url": "https://taxydromiki.com/en/oroi-kai-proypotheseis-tis-istoselidas-tis-genikis-tahydromikis/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "Geniki Taxydromiki public tracking service",
+          "url": "https://taxydromiki.com/en/track/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Greek eCommerce Association member identification",
+          "url": "https://www.greekecommerce.gr/greca-member/geniki-taxydromiki/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "trade_association"
+        },
+        {
+          "title": "Geniki Taxydromiki legacy www redirect",
+          "url": "https://www.taxydromiki.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "gov-gr",
+      "category": "government",
+      "displayNameEl": "Ενιαία Ψηφιακή Πύλη (gov.gr)",
+      "displayNameEn": "Single Digital Gateway (gov.gr)",
+      "exactHosts": [
+        "docs.gov.gr",
+        "my.gov.gr",
+        "wallet.gov.gr",
+        "www.gov.gr"
+      ],
+      "impersonationTargetHosts": [
+        "docs.gov.gr",
+        "my.gov.gr",
+        "wallet.gov.gr",
+        "www.gov.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "docs.gov.gr",
+        "my.gov.gr",
+        "wallet.gov.gr",
+        "www.gov.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Gov.gr Wallet",
+        "gov.gr"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Gov.gr digital document service",
+          "url": "https://docs.gov.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Gov.gr Wallet operator FAQ",
+          "url": "https://wallet.gov.gr/faq/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Gov.gr official portal",
+          "url": "https://www.gov.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_portal"
+        },
+        {
+          "title": "Gov.gr government document validity service",
+          "url": "https://www.gov.gr/ipiresies/polites-kai-kathemerinoteta/psephiaka-eggrapha-gov-gr/elegkhos-egkurotetas-eggraphon-gov-gr",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "government_portal"
+        },
+        {
+          "title": "Gov.gr citizen inbox and official link",
+          "url": "https://www.gov.gr/ipiresies/polites-kai-kathemerinoteta/stoikheia-polite-kai-tautopoietika-eggrapha/thurida-polite",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_portal"
+        },
+        {
+          "title": "Gov.gr Wallet service listing",
+          "url": "https://www.gov.gr/upourgeia/upourgeio-psephiakes-diakuberneses/psephiakes-diakuberneses/epharmoge-gia-kinetes-suskeues-gov-gr-wallet",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_portal"
+        },
+        {
+          "title": "Digital Governance Ministry gov.gr impersonation warning",
+          "url": "https://www.mindigital.gr/archives/6725",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_security_guidance"
+        }
+      ]
+    },
+    {
+      "id": "hellenic-police",
+      "category": "government",
+      "displayNameEl": "Ελληνική Αστυνομία",
+      "displayNameEn": "Hellenic Police",
+      "exactHosts": [
+        "astynomia.gr",
+        "www.astynomia.gr"
+      ],
+      "impersonationTargetHosts": [
+        "astynomia.gr",
+        "www.astynomia.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "astynomia.gr",
+        "www.astynomia.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Hellenic Police",
+        "Ελληνική Αστυνομία"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Hellenic Police official website",
+          "url": "https://www.astynomia.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Hellenic Police dated impersonation warning",
+          "url": "https://www.astynomia.gr/2026/06/22/22-06-2026-enimerosi-schetika-me-apatilo-e-mail-phising-pou-diakineitai-me-psevdi-chrisi-stoicheion-tis-ethnikis-monadas-europol-kai-tis-ellinikis-astynomias/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Gov.gr Hellenic Police organization page",
+          "url": "https://www.gov.gr/org/astynomia",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_directory"
+        },
+        {
+          "title": "Hellenic Police bare domain redirect",
+          "url": "https://astynomia.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "heron",
+      "category": "utility",
+      "displayNameEl": "ΗΡΩΝ",
+      "displayNameEn": "HERON",
+      "exactHosts": [
+        "heron.gr",
+        "my.heron.gr",
+        "mypayment.heron.gr",
+        "www.heron.gr"
+      ],
+      "impersonationTargetHosts": [
+        "heron.gr",
+        "my.heron.gr",
+        "mypayment.heron.gr",
+        "www.heron.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "heron.gr",
+        "my.heron.gr",
+        "mypayment.heron.gr",
+        "www.heron.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "myΗΡΩΝ",
+        "ΗΡΩΝ ΕΝΕΡΓΕΙΑΚΗ"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "HERON consumer site and direct account link",
+          "url": "https://heron.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "HERON operator and website terms",
+          "url": "https://heron.gr/oroi-xrisis/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "myHERON consumer account and contracts",
+          "url": "https://my.heron.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "HERON direct bill-payment portal",
+          "url": "https://mypayment.heron.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "GEK TERNA November 2026 presentation on planned utility combination",
+          "url": "https://www.gekterna.com/wp-content/uploads/2026/11/GEKTERNA_Corporate_Presentation_November_2026.pdf",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_parent"
+        },
+        {
+          "title": "HERON www to apex redirect",
+          "url": "https://www.heron.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "ministry-digital-governance",
+      "category": "government",
+      "displayNameEl": "Υπουργείο Ψηφιακής Διακυβέρνησης",
+      "displayNameEn": "Ministry of Digital Governance",
+      "exactHosts": [
+        "mindigital.gr",
+        "www.mindigital.gr"
+      ],
+      "impersonationTargetHosts": [
+        "mindigital.gr",
+        "www.mindigital.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "mindigital.gr",
+        "www.mindigital.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Ministry of Digital Governance",
+        "Υπουργείο Ψηφιακής Διακυβέρνησης"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Ministry of Digital Governance website",
+          "url": "https://www.mindigital.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Ministry gov.gr impersonation warning",
+          "url": "https://www.mindigital.gr/archives/6725",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "government_security_guidance"
+        },
+        {
+          "title": "Ministry of Digital Governance bare domain redirect",
+          "url": "https://mindigital.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "national-bank-of-greece",
+      "category": "banking",
+      "displayNameEl": "Εθνική Τράπεζα της Ελλάδος",
+      "displayNameEn": "National Bank of Greece",
+      "exactHosts": [
+        "ebanking.nbg.gr",
+        "nbg.gr",
+        "www.nbg.gr"
+      ],
+      "impersonationTargetHosts": [
+        "ebanking.nbg.gr",
+        "nbg.gr",
+        "www.nbg.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "ebanking.nbg.gr",
+        "nbg.gr",
+        "www.nbg.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "National Bank of Greece",
+        "Εθνική Τράπεζα"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "HBA regular members",
+          "url": "https://www.hba.gr/Association/Members?type=RegularMembers",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "trade_association"
+        },
+        {
+          "title": "NBG consumer fraud-awareness guidance",
+          "url": "https://www.nbg.gr/en/footer/everything-you-need-for-the-security-of-your-transactions",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "NBG Internet Banking and personal login link",
+          "url": "https://www.nbg.gr/en/individuals/daily-transactions/digital-banking/internet-banking",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "National Bank of Greece bare domain redirect",
+          "url": "https://nbg.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "nea-attiki-odos",
+      "category": "tolls",
+      "displayNameEl": "Νέα Αττική Οδός",
+      "displayNameEn": "Nea Attiki Odos",
+      "exactHosts": [
+        "epass.naodos.gr",
+        "naodos.gr",
+        "www.naodos.gr"
+      ],
+      "impersonationTargetHosts": [
+        "epass.naodos.gr",
+        "naodos.gr",
+        "www.naodos.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "epass.naodos.gr",
+        "naodos.gr",
+        "www.naodos.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Νέα Αττική Οδός"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Nea Attiki Odos e-PASS enrollment",
+          "url": "https://epass.naodos.gr/WebRequest",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Nea Attiki Odos e-PASS service",
+          "url": "https://www.naodos.gr/diodia-e-pass/thelo-na-apoktiso-e-pass/h-syskeui/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Nea Attiki Odos e-PASS app and account guidance",
+          "url": "https://www.naodos.gr/odigies-engrafis-stin-efarmogi-my-e-pass/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Nea Attiki Odos bare domain redirect",
+          "url": "https://naodos.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "nea-odos",
+      "category": "tolls",
+      "displayNameEl": "Νέα Οδός",
+      "displayNameEn": "Nea Odos",
+      "exactHosts": [
+        "fastpass.gr",
+        "neaodos.gr",
+        "www.fastpass.gr",
+        "www.neaodos.gr"
+      ],
+      "impersonationTargetHosts": [
+        "fastpass.gr",
+        "neaodos.gr",
+        "www.fastpass.gr",
+        "www.neaodos.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "fastpass.gr",
+        "neaodos.gr",
+        "www.fastpass.gr",
+        "www.neaodos.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Fast Pass Νέα Οδός"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Fast Pass bare domain redirect",
+          "url": "https://fastpass.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Nea Odos Fast Pass consumer site",
+          "url": "https://www.fastpass.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Nea Odos operator names its Fast Pass site and payment service",
+          "url": "https://www.neaodos.gr/services/fastpass/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Nea Odos bare domain redirect",
+          "url": "https://neaodos.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "nova",
+      "category": "telecom",
+      "displayNameEl": "Nova",
+      "displayNameEn": "Nova",
+      "exactHosts": [
+        "nova.gr"
+      ],
+      "impersonationTargetHosts": [
+        "nova.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "nova.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Nova Account"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Nova Greece consumer website",
+          "url": "https://nova.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Nova Greece website terms identify operator",
+          "url": "https://nova.gr/politikes-oroi/oroi-xrisis",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "nrg",
+      "category": "utility",
+      "displayNameEl": "nrg",
+      "displayNameEn": "nrg",
+      "exactHosts": [
+        "mynrg.gr",
+        "nrg.gr",
+        "www.mynrg.gr",
+        "www.nrg.gr"
+      ],
+      "impersonationTargetHosts": [
+        "mynrg.gr",
+        "nrg.gr",
+        "www.mynrg.gr",
+        "www.nrg.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "mynrg.gr",
+        "nrg.gr",
+        "www.mynrg.gr",
+        "www.nrg.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "NRG Supply and Trading",
+        "mynrg"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "myNRG bare redirect",
+          "url": "https://mynrg.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "nrg apex redirect",
+          "url": "https://nrg.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Motor Oil notice on the proposed HERON and nrg combination",
+          "url": "https://www.moh.gr/announcement/announcement-of-business-developments-agreement-between-motor-oil-and-gek-terna-for-the-establishment-of-a-joint-venture/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_parent"
+        },
+        {
+          "title": "myNRG account host",
+          "url": "https://www.mynrg.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "nrg consumer website",
+          "url": "https://www.nrg.gr/el",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "nrg links its customer account portal",
+          "url": "https://www.nrg.gr/el/nrgpayment/mynrg",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "nrg online payment terms and operating entity",
+          "url": "https://www.nrg.gr/el/oroi-pliromis",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "oasa",
+      "category": "transport",
+      "displayNameEl": "Οργανισμός Αστικών Συγκοινωνιών Αθηνών (ΟΑΣΑ)",
+      "displayNameEn": "Athens Urban Transport Organisation (OASA)",
+      "exactHosts": [
+        "athenacard.gr",
+        "www.athenacard.gr",
+        "www.oasa.gr"
+      ],
+      "impersonationTargetHosts": [
+        "athenacard.gr",
+        "www.athenacard.gr",
+        "www.oasa.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "athenacard.gr",
+        "www.athenacard.gr",
+        "www.oasa.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Ath.ena Card",
+        "ΟΑΣΑ"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "OASA ATH.ENA Card bare site",
+          "url": "https://athenacard.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "OASA ATH.ENA Card site with www",
+          "url": "https://www.athenacard.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "OASA official website and SMS warning index",
+          "url": "https://www.oasa.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "OASA website terms",
+          "url": "https://www.oasa.gr/%CF%8C%CF%81%CE%BF%CE%B9-%CF%87%CF%81%CE%AE%CF%83%CE%B7%CF%82/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "OASA SMS impersonation advisory",
+          "url": "https://www.oasa.gr/blog/%E2%9A%A0%EF%B8%8F-%CF%80%CF%81%CE%BF%CF%83%CE%BF%CF%87%CE%AE-%CF%83%CE%B5-%CF%80%CE%B1%CF%81%CE%B1%CF%80%CE%BB%CE%B1%CE%BD%CE%B7%CF%84%CE%B9%CE%BA%CE%AC-%CE%BC%CE%B7%CE%BD%CF%8D%CE%BC%CE%B1%CF%84/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "OASA identifies and links ATH.ENA Card account service",
+          "url": "https://www.oasa.gr/en/passenger-service/tools/ath-ena-card-app/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "oasth",
+      "category": "transport",
+      "displayNameEl": "Οργανισμός Αστικών Συγκοινωνιών Θεσσαλονίκης (ΟΑΣΘ)",
+      "displayNameEn": "Thessaloniki Urban Transport Organization (OASTH)",
+      "exactHosts": [
+        "www.oasth.gr"
+      ],
+      "impersonationTargetHosts": [
+        "www.oasth.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "www.oasth.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "OASTH",
+        "ΟΑΣΘ",
+        "Οργανισμός Αστικών Συγκοινωνιών Θεσσαλονίκης"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "OASTH public passenger website",
+          "url": "https://www.oasth.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "OASTH passenger rights and obligations",
+          "url": "https://www.oasth.gr/exypiretisi/kanonismos-dikaiomaton-kai-ypochreoseon-epivaton/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "OASTH website and operator terms",
+          "url": "https://www.oasth.gr/oroi-chrisis-istoselidas-o-a-s-th/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "paypal",
+      "category": "payments",
+      "displayNameEl": "PayPal",
+      "displayNameEn": "PayPal",
+      "exactHosts": [
+        "paypal.com",
+        "www.paypal.com"
+      ],
+      "impersonationTargetHosts": [
+        "paypal.com",
+        "www.paypal.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "paypal.com",
+        "www.paypal.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "PayPal"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "PayPal global apex redirect",
+          "url": "https://paypal.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "PayPal Greece phishing advisory",
+          "url": "https://www.paypal.com/gr/cshelp/article/how-do-i-spot-a-fake-fraudulent-or-phishing-paypal-email-or-website---help164?locale.x=en_GR",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "PayPal Greek consumer site",
+          "url": "https://www.paypal.com/gr/home",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "PayPal Greek-market user agreement and EU operator",
+          "url": "https://www.paypal.com/gr/legalhub/paypal/useragreement-full?locale.x=en_GR",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "PayPal Greek account sign-in",
+          "url": "https://www.paypal.com/gr/signin",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "piraeus-bank",
+      "category": "banking",
+      "displayNameEl": "Τράπεζα Πειραιώς",
+      "displayNameEn": "Piraeus Bank",
+      "exactHosts": [
+        "ebanking.piraeusbank.gr",
+        "piraeusbank.gr",
+        "www.ebanking.piraeusbank.gr",
+        "www.piraeusbank.gr"
+      ],
+      "impersonationTargetHosts": [
+        "ebanking.piraeusbank.gr",
+        "piraeusbank.gr",
+        "www.ebanking.piraeusbank.gr",
+        "www.piraeusbank.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "ebanking.piraeusbank.gr",
+        "piraeusbank.gr",
+        "www.ebanking.piraeusbank.gr",
+        "www.piraeusbank.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Piraeus Bank",
+        "Τράπεζα Πειραιώς"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Piraeus e-banking customer registration endpoint",
+          "url": "https://ebanking.piraeusbank.gr/register/en",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Piraeus winbank transaction security website",
+          "url": "https://www.ebanking.piraeusbank.gr/sites/idiwtes/en/Pages/Structure/Security.aspx",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "HBA regular members",
+          "url": "https://www.hba.gr/Association/Members?type=RegularMembers",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "trade_association"
+        },
+        {
+          "title": "Piraeus bank customer cyber-security and banking site",
+          "url": "https://www.piraeusbank.gr/en/individuals/digital-solutions/piraeus-e-banking",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Piraeus Bank bare domain redirect",
+          "url": "https://piraeusbank.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "protergia",
+      "category": "utility",
+      "displayNameEl": "Protergia",
+      "displayNameEn": "Protergia",
+      "exactHosts": [
+        "account.protergia.gr",
+        "protergia.gr",
+        "www.protergia.gr"
+      ],
+      "impersonationTargetHosts": [
+        "account.protergia.gr",
+        "protergia.gr",
+        "www.protergia.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "account.protergia.gr",
+        "protergia.gr",
+        "www.protergia.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Protergia",
+        "myProtergia"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Protergia consumer account portal",
+          "url": "https://account.protergia.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Protergia apex redirect",
+          "url": "https://protergia.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Protergia home and operator-published account link",
+          "url": "https://www.protergia.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Protergia public payment page",
+          "url": "https://www.protergia.gr/eksuphrethsh-pelatwn/online-plirwmi-logariasmou/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Protergia legacy Volterra customer migration guide",
+          "url": "https://www.protergia.gr/en/customer-service/faqs-volterra/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Protergia website terms identify METLEN operator",
+          "url": "https://www.protergia.gr/oroi-xrisis/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "revolut",
+      "category": "banking",
+      "displayNameEl": "Revolut",
+      "displayNameEn": "Revolut",
+      "exactHosts": [
+        "app.revolut.com",
+        "help.revolut.com",
+        "revolut.com",
+        "www.revolut.com"
+      ],
+      "impersonationTargetHosts": [
+        "app.revolut.com",
+        "help.revolut.com",
+        "revolut.com",
+        "www.revolut.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "app.revolut.com",
+        "help.revolut.com",
+        "revolut.com",
+        "www.revolut.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Revolut"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Revolut personal web app",
+          "url": "https://app.revolut.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Revolut Greece support and unsolicited-link guidance",
+          "url": "https://help.revolut.com/en-GR/help/security-logging-in/how-do-i-protect-myself-from-fraudsters/fraud-education-phishing-smishing/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Revolut apex public redirection",
+          "url": "https://revolut.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Revolut Greece consumer website and direct login link",
+          "url": "https://www.revolut.com/en-GR/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Revolut Greece personal account operator",
+          "url": "https://www.revolut.com/en-GR/legal/terms/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "Revolut Greece website terms",
+          "url": "https://www.revolut.com/en-GR/legal/website-terms-and-conditions/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "skroutz",
+      "category": "marketplace",
+      "displayNameEl": "Skroutz",
+      "displayNameEn": "Skroutz",
+      "exactHosts": [
+        "help.skroutz.gr",
+        "skroutz.gr",
+        "www.skroutz.gr"
+      ],
+      "impersonationTargetHosts": [
+        "help.skroutz.gr",
+        "skroutz.gr",
+        "www.skroutz.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "help.skroutz.gr",
+        "skroutz.gr",
+        "www.skroutz.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Skroutz"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Skroutz published customer impersonation guidance",
+          "url": "https://corporate.skroutz.gr/people/security-at-skroutz-pos-lynoume-to-provlima-tis-asfaleias-se-scale-ekatommyrion-christon/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Skroutz customer care and order support",
+          "url": "https://help.skroutz.gr/hc/en-us/articles/360019507237-How-to-contact-Skroutz-Customer-Care",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Skroutz bare marketplace redirect",
+          "url": "https://skroutz.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Skroutz marketplace and purchase entry point",
+          "url": "https://www.skroutz.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Skroutz supplemental shopping terms link its branded help centre",
+          "url": "https://www.skroutz.gr/ecommerce/terms",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "speedex",
+      "category": "courier",
+      "displayNameEl": "SPEEDEX Ταχυμεταφορές",
+      "displayNameEn": "SPEEDEX Courier",
+      "exactHosts": [
+        "www.speedex.gr"
+      ],
+      "impersonationTargetHosts": [
+        "www.speedex.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "www.speedex.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "SPEEDEX"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "SPEEDEX customer site and tracking entry point",
+          "url": "https://www.speedex.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        }
+      ]
+    },
+    {
+      "id": "stasy",
+      "category": "transport",
+      "displayNameEl": "Σταθερές Συγκοινωνίες (ΣΤΑΣΥ)",
+      "displayNameEn": "Athens Urban Rail Transport (STASY)",
+      "exactHosts": [
+        "stasy.gr",
+        "www.stasy.gr"
+      ],
+      "impersonationTargetHosts": [
+        "stasy.gr",
+        "www.stasy.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "stasy.gr",
+        "www.stasy.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Athens Urban Rail Transport",
+        "Σταθερές Συγκοινωνίες"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "STASY Greek official website",
+          "url": "https://www.stasy.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "STASY English official website",
+          "url": "https://www.stasy.gr/en/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Athens Urban Rail Transport (STASY) bare domain redirect",
+          "url": "https://stasy.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "telekom-greece",
+      "category": "telecom",
+      "displayNameEl": "Telekom Ελλάδας (ΟΤΕ)",
+      "displayNameEn": "Telekom Greece (OTE)",
+      "exactHosts": [
+        "cosmote.gr",
+        "my.cosmote.gr",
+        "my.telekom.gr",
+        "telekom.gr",
+        "www.cosmote.gr",
+        "www.telekom.gr"
+      ],
+      "impersonationTargetHosts": [
+        "cosmote.gr",
+        "my.cosmote.gr",
+        "my.telekom.gr",
+        "telekom.gr",
+        "www.cosmote.gr",
+        "www.telekom.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "cosmote.gr",
+        "my.cosmote.gr",
+        "my.telekom.gr",
+        "telekom.gr",
+        "www.cosmote.gr",
+        "www.telekom.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "COSMOTE",
+        "My Telekom"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "COSMOTE bare public domain redirect",
+          "url": "https://cosmote.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Legacy My COSMOTE self-service redirect",
+          "url": "https://my.cosmote.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Telekom customer eBill service",
+          "url": "https://my.telekom.gr/selfcare/jsp/ebillActivationMobileAnonymous.jsp",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Telekom retail bill payment service",
+          "url": "https://my.telekom.gr/selfcare/jsp/pay_ebill.jsp",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "Telekom bare public domain redirect",
+          "url": "https://telekom.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "Legacy COSMOTE home redirects to Telekom",
+          "url": "https://www.cosmote.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Telekom Greek consumer rebrand notice",
+          "url": "https://www.telekom.gr/new-era/en/index.html",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "OTE Telekom rebrand site terms",
+          "url": "https://www.telekom.gr/new-era/terms-of-use.html",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_terms"
+        }
+      ]
+    },
+    {
+      "id": "ups",
+      "category": "courier",
+      "displayNameEl": "UPS",
+      "displayNameEn": "UPS",
+      "exactHosts": [
+        "ups.com",
+        "www.ups.com"
+      ],
+      "impersonationTargetHosts": [
+        "ups.com",
+        "www.ups.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "ups.com",
+        "www.ups.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "UPS My Choice",
+        "United Parcel Service"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "UPS global apex redirect",
+          "url": "https://ups.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        },
+        {
+          "title": "UPS Greece public consumer site",
+          "url": "https://www.ups.com/gr/el/home",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "UPS Greece My Choice consumer delivery management",
+          "url": "https://www.ups.com/gr/el/track/ups-my-choice",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        },
+        {
+          "title": "UPS Greece website terms",
+          "url": "https://www.ups.com/gr/en/support/shipping-support/legal-terms-conditions/website-terms-of-use",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "UPS Greece shipment tracking support",
+          "url": "https://www.ups.com/gr/en/support/tracking-support",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_service"
+        }
+      ]
+    },
+    {
+      "id": "vendora",
+      "category": "marketplace",
+      "displayNameEl": "Vendora",
+      "displayNameEn": "Vendora",
+      "exactHosts": [
+        "support.vendora.gr",
+        "vendora.gr",
+        "www.vendora.gr"
+      ],
+      "impersonationTargetHosts": [
+        "support.vendora.gr",
+        "vendora.gr",
+        "www.vendora.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "support.vendora.gr",
+        "vendora.gr",
+        "www.vendora.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Vendora"
+      ],
+      "verifiedAt": "2026-11-30",
+      "verificationSources": [
+        {
+          "title": "Vendora support fraud guidance",
+          "url": "https://support.vendora.gr/knowledge-base/scams/?lang=en",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_security_guidance"
+        },
+        {
+          "title": "Vendora customer terms and operator identity",
+          "url": "https://support.vendora.gr/knowledge-base/terms-of-use/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_terms"
+        },
+        {
+          "title": "Vendora Greek marketplace",
+          "url": "https://vendora.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Vendora www redirect to its Greek marketplace",
+          "url": "https://www.vendora.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "viva-com",
+      "category": "payments",
+      "displayNameEl": "Viva.com",
+      "displayNameEn": "Viva.com",
+      "exactHosts": [
+        "viva.com",
+        "www.viva.com"
+      ],
+      "impersonationTargetHosts": [
+        "viva.com",
+        "www.viva.com"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "viva.com",
+        "www.viva.com"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Viva.com"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Viva.com Greek payments and banking website",
+          "url": "https://www.viva.com/el-gr",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Viva.com English site and legacy portal links",
+          "url": "https://www.viva.com/en-eu",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Viva.com bare domain redirect",
+          "url": "https://viva.com/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    },
+    {
+      "id": "vodafone-greece",
+      "category": "telecom",
+      "displayNameEl": "Vodafone Ελλάδας",
+      "displayNameEn": "Vodafone Greece",
+      "exactHosts": [
+        "vodafone.gr",
+        "www.vodafone.gr"
+      ],
+      "impersonationTargetHosts": [
+        "vodafone.gr",
+        "www.vodafone.gr"
+      ],
+      "fullHostOnlyTargetHosts": [],
+      "messageClaimHosts": [
+        "vodafone.gr",
+        "www.vodafone.gr"
+      ],
+      "senderClaimEligible": true,
+      "authorizedSubdomainSuffixes": [],
+      "protectedBrandTokens": [
+        "Vodafone"
+      ],
+      "verifiedAt": "2026-11-29",
+      "verificationSources": [
+        {
+          "title": "Provider identities from ADAE",
+          "url": "https://adae.gov.gr/enimerosi/piges-pliroforisis-gia-tin-asfaleia-tis-epikoinonias/paroxoi-ypiresion-ilektronikon-epikoinonion",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "regulator"
+        },
+        {
+          "title": "Vodafone Greece consumer site",
+          "url": "https://www.vodafone.gr/",
+          "verifiedAt": "2026-11-29",
+          "sourceType": "operator_website"
+        },
+        {
+          "title": "Vodafone Greece bare domain redirect",
+          "url": "https://vodafone.gr/",
+          "verifiedAt": "2026-11-30",
+          "sourceType": "operator_redirect"
+        }
+      ]
+    }
+  ]
+}

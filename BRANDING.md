@@ -1,61 +1,63 @@
-# Sigoura — Project identity and official distribution
+# Σίγουρα; — Ταυτότητα του έργου και επίσημη διανομή
 
-**English** | [Ελληνικά](BRANDING.el.md)
+**Ελληνικά** &nbsp;|&nbsp; [English](BRANDING.en.md)
 
-**Open source code. A recognizable project identity. Trustworthy official distribution.**
+**Ανοικτός κώδικας. Αναγνωρίσιμη ταυτότητα έργου. Αξιόπιστη επίσημη διανομή.**
 
-## What is open, and what is not
+## Τι είναι ανοικτό και τι όχι
 
-| Material | Terms |
+| Υλικό | Όροι |
 | --- | --- |
-| Project source code and detection rules | [Apache License 2.0](LICENSE): use, modify and redistribute, including commercially, under its terms |
-| Technical documentation | [CC BY 4.0](LICENSE-DOCS.md): reuse with attribution |
-| Third-party software and data | Their own licences; see [NOTICE](NOTICE) |
-| Project reference datasets | Redistribution terms have not yet been established. See [NOTICE](NOTICE). |
-| Names, logo, app icon, artwork, promotional media | Not licensed under Apache 2.0 or CC BY 4.0 (see below) |
+| Πηγαίος κώδικας και κανόνες ανάλυσης του έργου | [Apache License 2.0](LICENSE): χρήση, τροποποίηση και αναδιανομή, και για εμπορικούς σκοπούς, σύμφωνα με τους όρους της |
+| Τεχνική τεκμηρίωση | [CC BY 4.0](LICENSE-DOCS.md): επαναχρησιμοποίηση με αναφορά προέλευσης |
+| Λογισμικό και δεδομένα τρίτων | Οι δικές τους άδειες· δείτε το [NOTICE](NOTICE) |
+| Σύνολα δεδομένων αναφοράς του έργου | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) για τη συλλογή του έργου· δεν παραχωρούνται δικαιώματα σε ονόματα, σήματα ή πηγές τρίτων. Δείτε το [NOTICE](NOTICE). |
+| Ονόματα, λογότυπο, εικονίδιο εφαρμογής, εικαστικό και προωθητικό υλικό | Δεν παραχωρούνται με την Apache 2.0 ή την CC BY 4.0 (δείτε παρακάτω) |
 
-The official Sigoura app is free and non-commercial. That is a commitment about how this project distributes its own app. It is not an extra condition on either licence.
+Η επίσημη εφαρμογή Σίγουρα; είναι δωρεάν και μη εμπορική. Αυτή είναι δέσμευση για τον τρόπο που το έργο διαθέτει τη δική του εφαρμογή. Δεν αποτελεί πρόσθετο όρο σε καμία από τις δύο άδειες.
 
-## Two different questions: names and artwork
+## Δύο διαφορετικά ζητήματα: ονόματα και εικαστικό υλικό
 
-**Names (trademark policy).** "Sigoura", "Σίγουρα;" and the tagline identify the official project. Apache License 2.0 section 6 does not grant permission to use them, except as needed to describe where the work comes from. Accurate references, such as "based on Sigoura", and the attribution the licences require are welcome, as long as they do not suggest that a version is official, endorsed or affiliated with the project.
+**Ονόματα (πολιτική εμπορικών σημάτων).** Τα «Sigoura», «Σίγουρα;» και το σύνθημα αναγνωρίζουν το επίσημο έργο. Η ενότητα 6 της Apache License 2.0 δεν παραχωρεί άδεια χρήσης τους, πέρα από όσο χρειάζεται για να περιγραφεί η προέλευση του έργου. Οι ακριβείς αναφορές, όπως «βασίζεται στο Sigoura», και η αναφορά προέλευσης που απαιτούν οι άδειες είναι ευπρόσδεκτες, εφόσον δεν υπονοούν ότι μια έκδοση είναι επίσημη, εγκεκριμένη ή συνδεδεμένη με το έργο.
 
-**Artwork (copyright).** The logo, the app icon, illustrations, the wordmark and promotional images, audio and video are creative works. They are not licensed under Apache 2.0 or CC BY 4.0, even where a file sits inside the source tree. Copying or adapting them needs separate permission. [[PENDING: whether, and on what terms, the icon and artwork files are included in the public source, after clearance]]
+**Εικαστικό υλικό (πνευματική ιδιοκτησία).** Το λογότυπο, το εικονίδιο της εφαρμογής, οι εικονογραφήσεις, η γραφιστική απόδοση του ονόματος και οι προωθητικές εικόνες, ήχοι και βίντεο είναι δημιουργικά έργα. Δεν παραχωρούνται με την Apache 2.0 ή την CC BY 4.0, ακόμη κι όταν ένα αρχείο βρίσκεται μέσα στον πηγαίο κώδικα. Η αντιγραφή ή προσαρμογή τους χρειάζεται ξεχωριστή άδεια.
 
-The official app keeps its approved app icon.
+Η επίσημη εφαρμογή διατηρεί το εγκεκριμένο εικονίδιό της.
 
-## Independent versions and forks
+## Ανεξάρτητες εκδόσεις και forks
 
-If you distribute a modified version of the app:
+Αν διανέμετε τροποποιημένη έκδοση της εφαρμογής:
 
-- use your own name, icon and app identifier, so people are not confused;
-- make clear who publishes it and that it is a modified version;
-- do not present it as the official app or as approved or supported by the project.
+- χρησιμοποιήστε δικό σας όνομα, εικονίδιο και αναγνωριστικό εφαρμογής, ώστε να μη δημιουργείται σύγχυση·
+- δηλώστε με σαφήνεια ποιος την εκδίδει και ότι πρόκειται για τροποποιημένη έκδοση·
+- μην την παρουσιάζετε ως την επίσημη εφαρμογή ή ως εγκεκριμένη ή υποστηριζόμενη από το έργο.
 
-These are guidelines to prevent confusion. They do not restrict the rights the Apache License 2.0 or CC BY 4.0 grant; the licences and applicable law apply.
+Πρόκειται για οδηγίες που αποτρέπουν τη σύγχυση. Δεν περιορίζουν τα δικαιώματα που παρέχουν η Apache License 2.0 ή η CC BY 4.0· ισχύουν οι άδειες και η εφαρμοστέα νομοθεσία.
 
-The privacy, offline and behaviour statements in Sigoura's documentation describe the official releases. They do not automatically apply to other versions, whose publishers are responsible for their own changes and statements.
+Οι δηλώσεις της τεκμηρίωσης του Σίγουρα; για ιδιωτικότητα, λειτουργία χωρίς σύνδεση και συμπεριφορά αφορούν τις επίσημες εκδόσεις. Δεν ισχύουν αυτόματα για άλλες εκδόσεις, των οποίων οι εκδότες ευθύνονται για τις δικές τους αλλαγές και δηλώσεις.
 
-## Where to get the official app
+## Πού θα βρείτε την επίσημη εφαρμογή
 
-The official website will list the publisher and the official links to the App Store, to Google Play once Android is available, and to the source code. Before installing:
+Η επίσημη ιστοσελίδα αναφέρει τον εκδότη και τους επίσημους συνδέσμους για το App Store, για το Google Play όταν διατεθεί η έκδοση Android, και για το επίσημο αποθετήριο του έργου. Πριν από την εγκατάσταση:
 
-- use only the official links;
-- check that the publisher shown in the store matches the publisher on the official website;
-- remember that a similar name or icon does not make an app official.
+- χρησιμοποιείτε μόνο τους επίσημους συνδέσμους·
+- ελέγχετε ότι ο εκδότης που εμφανίζει το κατάστημα είναι ο ίδιος με αυτόν της επίσημης ιστοσελίδας·
+- θυμηθείτε ότι ένα παρόμοιο όνομα ή εικονίδιο δεν κάνει μια εφαρμογή επίσημη.
 
-The project will never ask you to install an app or file from a link in a message.
+Το έργο δεν θα σας ζητήσει ποτέ να εγκαταστήσετε εφαρμογή ή αρχείο από σύνδεσμο σε μήνυμα.
 
-Publisher and author: Michael Ntamoulakis (mntamoulakis.dev@gmail.com).
+Εκδότης και δημιουργός: Michael Ntamoulakis (mntamoulakis.dev@gmail.com).
 
-[[PENDING: official website address and verified store and source links — do not publish until verified]]
+## Αναφορά πιθανής πλαστής έκδοσης
 
-## Reporting a suspected fake
+Αν βρείτε εφαρμογή, σελίδα λήψης ή μήνυμα που παρουσιάζεται ψευδώς ως το επίσημο Σίγουρα;, στείλτε email στο **mntamoulakis.dev@gmail.com** (δείτε το [SECURITY.md](SECURITY.md)). Μην το εγκαταστήσετε και μη στείλετε προσωπικά στοιχεία. Τα νόμιμα forks και η νόμιμη επαναχρησιμοποίηση δεν αποτελούν πλαστοπροσωπία.
 
-If you find an app, download page or message that falsely claims to be the official Sigoura, email **mntamoulakis.dev@gmail.com** (see [SECURITY.md](SECURITY.md)). Do not install it and do not send personal information. Legitimate forks and lawful reuse are not impersonation.
+## Φορείς που αναφέρονται στην εφαρμογή
 
-## Organizations mentioned in the app
+Το Σίγουρα; είναι ανεξάρτητο. Δεν συνδέεται με τους φορείς των οποίων τα ονόματα ή οι διευθύνσεις υπάρχουν στα δεδομένα αναφοράς του ούτε έχει την έγκρισή τους. Τα ονόματα και τα σήματά τους ανήκουν στους δικαιούχους τους και χρησιμοποιούνται μόνο για την αναγνώρισή τους.
 
-Sigoura is independent. It is not affiliated with or endorsed by the organizations whose names or addresses appear in its reference data. Their names and marks belong to their owners and are used only to identify them.
+**Πριν πατήσεις, έλεγξε.**
 
-**Before you tap, check.**
+---
+
+[← Επιστροφή στο README](README.md)
