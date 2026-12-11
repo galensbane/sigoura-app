@@ -35,12 +35,22 @@ No accounts. No advertisements. No subscriptions. No paid features.
 | Clear results | Three assessment levels with practical guidance in plain language. |
 | Accessibility and languages | The interface is available in two languages: Greek and English. Text checks support Greek, Greeklish and English. Designed for larger font sizes and for use with screen readers, in light and dark appearance. Screen-reader use has not yet been fully verified on physical devices. |
 
+> [!WARNING]
+> **Be careful before copying!**
+>
+> Do not tap a suspicious link to copy it. Instead, copy the entire message without touching the link and paste it into Sigoura. This allows the app to examine both the message text and the links it contains.
+>
+> **If you cannot copy the message without opening the link, do not proceed.**
+
 ## How it works
 
-1. Copy the suspicious message or email text **without opening any links**. For an email, you can also copy the sender address.
+1. Copy the entire suspicious message or email text **without tapping any links it contains**. For an email, you can also copy the sender address.
 2. Open Sigoura and paste or type the content into the matching field.
 3. Run the check to review the detected warning signs and suggested next steps.
 4. Confirm any unexpected request exclusively through official contact details that you find yourself, not those provided in the message.
+
+> [!NOTE]
+> **Planned for version 2: sharing to Sigoura.** Sharing messages and links directly to Sigoura from the operating system's Share menu is planned for version 2, to reduce the need for manual copying and pasting. It is not available in version 1. It will be offered only if it passes the required feasibility, privacy and security checks, and it may not work with every messaging app. See the [roadmap](ROADMAP.en.md).
 
 The result falls into one of three levels:
 

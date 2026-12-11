@@ -59,6 +59,8 @@ Changes will be evaluated against their practical benefit, reliability, privacy 
 
 Some capabilities were deliberately excluded from Version 1 because they require further engineering, validation and, where applicable, legal and privacy assessment.
 
+**Planned: sharing to Sigoura.** Direct sharing of messages and links to Sigoura from the operating system's Share menu (the iOS Share Extension and Android system sharing in the table below) is planned for Version 2. Its goal is to reduce manual copying and pasting, the step in which a suspicious link can be opened by accident. It is not available in Version 1, it will be offered only after the feasibility, privacy and security assessment described below, and it may not work with every messaging app.
+
 | Candidate | Potential user benefit | Why it was deferred |
 | --- | --- | --- |
 | Android system sharing | Send selected content to Sigoura directly from compatible apps. | Native integration, untrusted input handling and lifecycle validation. |
