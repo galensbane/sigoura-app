@@ -54,7 +54,7 @@ dart analyze --fatal-infos
 dart test
 ```
 
-The release was built with the Dart SDK included in Flutter 3.41.4 (Dart 3.11.1). Run the tests on a checkout with LF line endings (on Windows, for example, clone with `git config core.autocrlf false`); several fixtures are pinned by SHA-256 and CRLF conversion makes those checks fail.
+The App Store build 1.0.0 (1) was built with Flutter 3.41.5. The automated tests run with the Dart SDK included in Flutter 3.41.4 (Dart 3.11.1). Run the tests on a checkout with LF line endings (on Windows, for example, clone with `git config core.autocrlf false`); several fixtures are pinned by SHA-256 and CRLF conversion makes those checks fail.
 
 The tests use synthetic test cases and historical reference-data fixtures that pin earlier behaviour. The suite also includes conformance subsets from official sources: the Public Suffix List test file, Unicode IDNA test vectors and WHATWG URL test vectors (see `test/conformance/`). Passing them confirms defined behaviour, not real-world detection accuracy.
 

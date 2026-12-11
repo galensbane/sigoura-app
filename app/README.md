@@ -42,7 +42,7 @@ flutter analyze --fatal-infos
 flutter test
 ```
 
-The release was built with Flutter 3.41.4 (stable), which includes Dart 3.11.1.
+The App Store build 1.0.0 (1) was built with Flutter 3.41.5 (stable). The automated tests run with Flutter 3.41.4, which includes Dart 3.11.1.
 
 - Debug and test builds can use a clearly marked synthetic development registry; release and profile builds verify the bundled production reference data and stop checks if verification fails.
 - The bundled reference data files are required to build and run the app. They are licensed under CC BY 4.0, not under the Apache License 2.0; see the root [NOTICE](../NOTICE).
