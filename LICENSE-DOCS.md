@@ -10,6 +10,8 @@ Copyright 2026 Michael Ntamoulakis.
 
 **Καλύπτει τα αρχεία:** `README.md`, `README.en.md`, `ROADMAP.md`, `ROADMAP.en.md`, `CONTRIBUTING.md`, `CONTRIBUTING.en.md`, `SECURITY.md`, `SECURITY.en.md`, `BRANDING.md`, `BRANDING.en.md`, `LICENSE-DOCS.md`, `app/README.md` και `packages/sigoura_engine/README.md`.
 
+Καλύπτει επίσης το επεξηγηματικό κείμενο των `docs/REFERENCE_COVERAGE.md` και `docs/REFERENCE_COVERAGE.en.md`. Οι κατάλογοι φορέων, ονομάτων host και domains αποστολέα σε αυτά τα έγγραφα προέρχονται από τα σύνολα δεδομένων αναφοράς του έργου και διατίθενται χωριστά, όπως περιγράφεται στο `NOTICE`.
+
 **Δεν καλύπτει:**
 
 - τον πηγαίο κώδικα και τους κανόνες ανάλυσης (Apache License 2.0, δείτε το `LICENSE`)·
@@ -35,6 +37,8 @@ Copyright 2026 Michael Ntamoulakis.
 The technical documentation of Sigoura is licensed under the **Creative Commons Attribution 4.0 International licence (CC BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
 
 **Covered files:** `README.md`, `README.en.md`, `ROADMAP.md`, `ROADMAP.en.md`, `CONTRIBUTING.md`, `CONTRIBUTING.en.md`, `SECURITY.md`, `SECURITY.en.md`, `BRANDING.md`, `BRANDING.en.md`, `LICENSE-DOCS.md`, `app/README.md` and `packages/sigoura_engine/README.md`.
+
+It also covers the explanatory text of `docs/REFERENCE_COVERAGE.md` and `docs/REFERENCE_COVERAGE.en.md`. The lists of organizations, hostnames and sender domains in those documents are derived from the project reference datasets and are licensed separately, as described in `NOTICE`.
 
 **Not covered:**
 

@@ -96,6 +96,12 @@ Sigoura helps you notice known warning signs. It cannot certify that a message, 
 
 **No result proves that a message is safe.** When in doubt, contact the organization directly through official details you find yourself.
 
+## Reference coverage
+
+The app's reference data (organization registry 1.3.0 and sender domains 1.1.0) covers 89 organizations operating in Greece, in 17 categories, with 238 exact hostnames, plus 14 documented email sender domains. Coverage is limited and may not reflect later changes. Recognizing a hostname does not mean that a message is safe.
+
+Full list: [Reference coverage](docs/REFERENCE_COVERAGE.en.md)
+
 ## Platform availability
 
 The initial release of Sigoura targets iPhone users in Greece.
